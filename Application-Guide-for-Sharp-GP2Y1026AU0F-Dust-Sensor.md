@@ -55,10 +55,16 @@ The fixed “a” coefficient in the example code is used to convert output volt
 For practical applications, you should determine a suitable value for the coefficient yourself by measuring different dust density levels and comparing the results against higher accuracy reference equipment such as a TSI DUSTRACK II Aerosol Monitor.
 
 ## References
-* http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf
-* http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf
-* http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php
-* http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.448.6904&rep=rep1&type=pdf
-* https://www.iaarc.org/publications/fulltext/isarc2014_submission_50.pdf
-* https://www.ama-science.org/proceedings/getFile/ZwD2BD==
-* https://www.tandfonline.com/doi/pdf/10.1080/02786826.2015.1100710
+* [Sharp GP2Y1026AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf)
+*[Sharp GP2Y1010AU0F Application Note](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf)
+* [Sharp Dust Sensors Lineup](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php)
+* [Investigating the Use of Commodity Dust Sensors
+for the Embedded Measurement
+of Particulate Matter](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.448.6904&rep=rep1&type=pdf)
+* [Comparative Experimental Evaluation of Dust Sensors for
+Environmental Monitoring on Construction Sites ](https://www.iaarc.org/publications/fulltext/isarc2014_submission_50.pdf)
+* [Measurement of PM2.5 Concentrations in Indoor Air Using
+Low-Cost Sensors and Arduino Platforms](https://www.ama-science.org/proceedings/getFile/ZwD2BD==)
+* [Laboratory Evaluation and Calibration of Three
+Low-Cost Particle Sensors for Particulate Matter
+Measurement](https://www.tandfonline.com/doi/pdf/10.1080/02786826.2015.1100710)
