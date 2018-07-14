@@ -7,9 +7,5 @@ For each sensor, you will find a demo program (sketch) for use with Arduino and 
 Everything in this repository is based on information which is already publicly available through various datasheets, specifications, and documents published by Sharp or their suppliers and distributors. I'm basically just summarizing things to help electronics hobbyists, researchers, and engineers get started more efficiently. I'll also be focusing more on the newer sensor models.
 
 ## Sensors
-* [Sharp GP2Y1026AU0F Dust Sensor - Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-GP2Y1026AU0F-Dust-Sensor)
-* [Sharp GP2Y1026AU0F Dust Sensor - Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino)
-
-## In progress...
-* Sharp GP2Y1030AU0F Dust Sensor - Application Guide
-* Sharp GP2Y1030AU0F Dust Sensor - Demo Source Code
+* Sharp GP2Y1026AU0F Dust Sensor - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-GP2Y1026AU0F-Dust-Sensor) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino)
+* Sharp GP2Y1030AU0F Dust Sensor - Application Guide | Demo Source Code
