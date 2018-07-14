@@ -4,3 +4,4 @@ Designed for use in commerical air purifiers, Sharp Corporation dust sensors hav
 
 ## How do Sharp dust sensors work?
 Sharp dust sensors operate on the principle of light scattering. A photo-detector and LED emitter oppose each other at an angle within the rectangular package of the sensor which has a dust through hole on either side. Air containing dust particles flows into the sensor chamber and causes the light from the LED emitter to be scattered towards the photo-detector. The dust sensor outputs a voltage value which varies according to the intensity of light scattered which in turn corresponds to the level of dust in the sensor chamber. The actual dust density (or dust concentration) can then be calculated from the output voltage value using a linear relation.
+
