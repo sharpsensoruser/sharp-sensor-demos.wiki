@@ -55,8 +55,10 @@ The fixed “a” coefficient in the example code is used to convert output volt
 For practical applications, you should determine a suitable value for the coefficient yourself by measuring different dust density levels and comparing the results against higher accuracy reference equipment such as a TSI DUSTRACK II Aerosol Monitor.
 
 ## References
-* http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php
 * http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf
 * http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf
+* http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php
 * http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.448.6904&rep=rep1&type=pdf
 * https://www.iaarc.org/publications/fulltext/isarc2014_submission_50.pdf
+* https://www.ama-science.org/proceedings/getFile/ZwD2BD==
+* https://www.tandfonline.com/doi/pdf/10.1080/02786826.2015.1100710
