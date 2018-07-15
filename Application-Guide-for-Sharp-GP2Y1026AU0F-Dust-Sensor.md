@@ -28,6 +28,8 @@ GP2Y1026AU0F includes a built-in **LED pulse drive circuit**. This eliminates th
 
 ![arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_circuit.png)
 
+### UART Specification
+
 In the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino), you will see that the regular hardware serial port is used only for printing output to the Arduino **Serial Monitor** at 9600 baud. The actual UART data from the dust sensor’s **TxD** terminal is received through a **software serial port** connected to Arduino **Pin 10** running at 2400 baud.
 
 Instead of using a software serial port, you can use the regular hardware serial port (Arduino RX0 pin instead of Pin 10) but make sure the sensor TxD terminal is disconnected during uploading to Arduino or else the upload will fail. Another option is to use Serial1 on Arduino Mega 2560 for communicating with the dust sensor.
@@ -35,8 +37,6 @@ Instead of using a software serial port, you can use the regular hardware serial
 The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD terminal. According to the specification, it produces a 7-byte data frame as follows:
 
 ![data frame](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_dataframe.png)
-
-### UART Specification
 
 Thus it takes 70ms to output a data frame which is equivalent to **14** frames per second. However, the dust sensor MCU applies **averaging** to the data readings in order to reduce noise and so the output voltage values only change about **once per second**. This means that you will see a lot of consecutive frames with an identical set of bytes (and voltage).
 
