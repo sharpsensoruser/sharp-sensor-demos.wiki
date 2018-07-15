@@ -38,11 +38,11 @@ The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD termi
 
 Thus it takes 70ms to output a data frame which is equivalent to **14** frames per second. However, the dust sensor MCU applies **averaging** to the data readings in order to reduce noise and so the output voltage values only change about **once per second**. This means that you will see a lot of consecutive frames with an identical set of bytes (and voltage).
 
-### Arduino Sketch (example/demo source code)
+### Arduino Sketch (demo source code)
 
 The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino) shows how to read in a data frame, verify the checksum, and calculate the output voltage. A linear calibration coefficient is then applied which converts the output voltage into a dust density value.
 
-### Arduino Serial Monitor output
+### Example Serial Monitor output
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1026AU0F dust sensor as displayed on the Arduino Serial Monitor.
 
 ![serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_monitor.png)
