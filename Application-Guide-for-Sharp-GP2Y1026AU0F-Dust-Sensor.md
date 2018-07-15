@@ -40,19 +40,16 @@ Thus it takes 70ms to output a data frame which is equivalent to **14** frames p
 
 ### Arduino Sketch (demo source code)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino) shows how to read in a data frame, verify the checksum, and calculate the output voltage. A linear calibration coefficient is then applied which converts the output voltage into a dust density value.
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino) shows how to read in a data frame, verify the checksum, and calculate the output voltage. A linear calibration coefficient "a" is then applied which converts the output voltage into a dust density value. This coefficient is set by default to approximate the following graph from the GP2Y1026AU0F [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf).
+
+![output voltage vs dust density graph](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_graph.png)
+
+For practical applications, you should determine a suitable value for the coefficient yourself by measuring different dust density levels and comparing the results against higher accuracy reference equipment such as a TSI DUSTRACK II Aerosol Monitor. For example, on a graph, plot output voltage from the sensor on the Y axis versus dust density on the X axis as measured using a reference dust monitor. Then calculate the slope of the graph. The coefficient will be different depending on the reference dust monitor used and the type of particulate matter you are testing with. By default, "a" is set to correspond to a sensitivity of 0.35V per change in dust density of 100ug/m3.
 
 ### Example Serial Monitor output
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1026AU0F dust sensor as displayed on the Arduino Serial Monitor.
 
 ![serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_monitor.png)
-
-### Linear calibration coefficient
-The fixed “a” coefficient in the example code is used to convert output voltage from the sensor into a dust density value. In the code, the coefficient value is set to approximate the following graph from the GP2Y1026AU0F [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf).
-
-![output voltage vs dust density graph](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_graph.png)
-
-For practical applications, you should determine a suitable value for the coefficient yourself by measuring different dust density levels and comparing the results against higher accuracy reference equipment such as a TSI DUSTRACK II Aerosol Monitor.
 
 ## References
 * [Sharp GP2Y1026AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf)
