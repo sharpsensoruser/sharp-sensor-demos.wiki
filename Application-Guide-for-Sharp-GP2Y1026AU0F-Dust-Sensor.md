@@ -36,6 +36,8 @@ The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD termi
 
 ![data frame](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_dataframe.png)
 
+### UART Specification
+
 Thus it takes 70ms to output a data frame which is equivalent to **14** frames per second. However, the dust sensor MCU applies **averaging** to the data readings in order to reduce noise and so the output voltage values only change about **once per second**. This means that you will see a lot of consecutive frames with an identical set of bytes (and voltage).
 
 ### Arduino Sketch (demo source code)
