@@ -1,6 +1,6 @@
 # Application Guide for Sharp GP2Y1026AU0F Dust Sensor
 ## Overview
-<img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_imgd.png"></img>
+<img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_imgg.png"></img>
 Designed for use in commercial air purifiers, Sharp Corporation dust sensors have proven popular over the years with electronics hobbyists and researchers interested in building air quality and pollution monitors. In particular, Sharp’s **GP2Y1010AU0F** dust sensor model is the subject of many electronics projects due to its low cost and ease of availability through components distributors. Since the introduction of GP2Y1010AU0F, Sharp has released newer models such as **GP2Y1026AU0F** and **GP2Y1030AU0F** which offer improvements in design and function. Sharp GP2Y1026AU0F is a digital UART sensor featuring a built-in LED pulse drive circuit and **microcomputer** (MCU) which handles some of the processing you would normally need to provide yourself such as offset calibration, temperature correction, and averaging of data values to minimize noise.
 
 ## How do Sharp dust sensors work?
