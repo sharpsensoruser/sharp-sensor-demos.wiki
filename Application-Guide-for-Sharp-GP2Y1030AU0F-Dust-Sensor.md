@@ -11,7 +11,7 @@ Sharp dust sensors operate on the principle of **light scattering**. A photo-det
 ![dust sensor principles](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_dustsensorprinciples.png)
 
 ### Particle counting method
-Sharp dust sensors generally output a voltage value that varies with the intensity of the scattered light. However, GP2Y1030AU0F works differently in that it uses the **particle counting method**. By analyzing the signal of the scattered light and using an internal algorithm, it is possible to count the number of particles that flow through the sensor. In particular, GP2Y1030AU0F can separately count the number of particles that are less than 2.5 microns in size, and the number of particles that are greater than 2.5 microns in size (which will be referred to as PM10 in this document). It is important to note that GP2Y1030AU0F does not physically separate the incoming particles into two different streams.
+Sharp dust sensors generally output a voltage value that varies with the intensity of the scattered light. However, GP2Y1030AU0F works differently in that it uses the **particle counting method**. By analyzing the signal of the scattered light and using an internal algorithm, it is possible to count the number of particles that flow through the sensor. In particular, GP2Y1030AU0F can separately count the number of particles that are less than 2.5 microns in size, and the number of particles that are greater than 2.5 microns in size (which will be referred to as PM10 in this document). It is important to note though that GP2Y1030AU0F does not physically separate the incoming particles into two different streams.
 
 
 ## Key concepts and terminology
