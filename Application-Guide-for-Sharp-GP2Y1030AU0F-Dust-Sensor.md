@@ -14,7 +14,7 @@ Sharp dust sensors generally output a voltage value that varies with the intensi
 ## Key concepts and terminology
 ![key concepts](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_keyconcepts.png)
 
-## Comparing GP2Y1010AU0F and GP2Y1026AU0F 
+## Comparing GP2Y1026AU0F and GP2Y1030AU0F 
 ![compare GP2Y1010AU0F and GP2Y1026AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_comparespec.png)
 
 You can find the detailed specifications for both dust sensor models [here](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php).
