@@ -27,6 +27,8 @@ The GP2Y1030AU0F specification indicates that airflow must be provided to the se
 ## Sensor maintenance
 GP2Y1030AU0F is the only Sharp dust sensor with a removable panel to allow for internal cleaning. This is a good way to prevent large dust pieces from accumulating inside the sensor permanently and affecting its performance.
 
+![sensor and fan](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_panel.png)
+
 Sharp also advises to use a **coarse mesh filter** in your application design to prevent large dust particles from entering the Sharp sensor in the first place.
 
 ## GP2Y1030AU0F connector cable
