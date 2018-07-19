@@ -19,32 +19,35 @@ Sharp dust sensors generally output a voltage value that varies with the intensi
 
 You can find the detailed specifications for both dust sensor models [here](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php).
 
-## Airflow requirement
+## Airflow design requirement
 The GP2Y1030AU0F specification indicates that airflow must be provided to the sensor in order for the particle counting to work properly. The sensor will not work if there is only still air. If your application is an air purifier or an air conditioner, you might be able to use the system’s natural airflow for this purpose. Otherwise, you can look at adding a mini 20x20mm or 25x25mm external fan. The GP2Y1030AU0F sensor has a black, plastic side on which the model number is printed. You can attach a fan to this side of the sensor in order to provide airflow into the **dust through hole** with a speed (at point **b** in the figure below) speed of 0.5 m/s to 3.0 m/s.
 ![sensor and fan](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_airflow.png)
 
-The GP2Y1030AU0F dust sensor does not include any built-in fan or internal resistor heating element to supply **airflow** to the sensor. Therefore, it is necessary to design in some airflow into your application yourself. The GP2Y1030AU0F specification indicates that airflow must be provided to the sensor at point (b) in the figure below with a speed of 0.5 m/s to 3.0 m/s. If your application is an air purifier or an air conditioner, you might be able to use the system’s natural airflow for this purpose. Otherwise, you can look at adding a mini 20x20mm or 25x25mm external fan (e.g., a Sunon fan). It is also advisable to use a **coarse mesh filter** in your application design to prevent large dust particles from entering the Sharp sensor and accumulating inside. While a light vacuum can be used to remove large dust pieces which may be attached inside the sensor, your application design may preclude such kind of maintenance access to the sensor.
+## Sensor maintenance
+GP2Y1030AU0F is the only Sharp dust sensor with a removable panel to allow for internal cleaning. This is a good way to prevent large dust pieces from accumulating inside the sensor permanently and affecting its performance.
 
-## GP2Y1026AU0F connector cable
-Sharp GP2Y1026AU0F uses the same type of **6-pin connector** as the GP2Y1010AU0F model. Earlier iterations of the GP2Y1010AU0F sensor used the JST (Japan Solderless Terminal) connector **S6B-ZR-SM4A**. But all newer production versions of both sensors now use JCTC connector **11501W90-6P-S-HF** which should be compatible with the old JST connector. What this all means is if you have an old cable harness for GP2Y1010AU0F, the cable should work just fine with GP2Y1026AU0F as well. The following table and figure shows the pin assignments for GP2Y1026AU0F.
+Sharp also advises to use a **coarse mesh filter** in your application design to prevent large dust particles from entering the Sharp sensor in the first place.
 
-![connector pin assignments](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_connectorpins.png)
+## GP2Y1030AU0F connector cable
+Sharp GP2Y1030AU0F uses the same type of **6-pin connector** as the popular GP2Y1010AU0F model. Earlier iterations of the GP2Y1010AU0F sensor used the JST (Japan Solderless Terminal) connector **S6B-ZR-SM4A**. But all newer production versions of both sensors now use JCTC connector **11501W90-6P-S-HF** which should be compatible with the old JST connector. What this all means is if you have an old cable harness for GP2Y1010AU0F, the cable should work just fine with GP2Y1030AU0F as well. The following table and figure shows the pin assignments for GP2Y1030AU0F.
 
-## Using GP2Y1026AU0F with Arduino
+![connector pin assignments](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_connectorpins.png)
+
+## Using GP2Y1030AU0F with Arduino
 ### Arduino Circuit
-GP2Y1026AU0F includes a built-in **LED pulse drive circuit**. This eliminates the need for an external circuit and allows you to connect the Sharp sensor directly to your **Arduino** board. The pulse drive circuit also helps to extend the lifetime of the sensor under continuous operation. Although the Sharp sensor has a **RxD** terminal, you don’t need to send it any commands in order to begin receiving serial UART data from the sensor’s **TxD** terminal. Simply connect the sensor to your Arduino board as shown in the figure below. This example uses Arduino **Uno** but it should work the same with Arduino **Mega 2560**.
+GP2Y1030AU0F includes a built-in **LED pulse drive circuit**. This eliminates the need for an external circuit and allows you to connect the Sharp sensor directly to your **Arduino** board. The pulse drive circuit also helps to extend the lifetime of the sensor under continuous operation. Although the Sharp sensor has a **RxD** terminal, you don’t need to send it any commands in order to begin receiving serial UART data from the sensor’s **TxD** terminal. Simply connect the sensor to your Arduino board as shown in the figure below. This example uses Arduino **Uno** but it should work the same with Arduino **Mega 2560**.
 
-![arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_circuit.png)
+![arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_circuit.png)
 
 ### UART Specification
 
-In the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino), you will see that the regular hardware serial port is used only for printing output to the Arduino **Serial Monitor** at 9600 baud. The actual UART data from the dust sensor’s **TxD** terminal is received through a **software serial port** connected to Arduino **Pin 10** running at 2400 baud.
+In the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino), you will see that the regular hardware serial port is used only for printing output to the Arduino **Serial Monitor** at 9600 baud. The actual UART data from the dust sensor’s **TxD** terminal is received through a **software serial port** connected to Arduino **Pin 10** running at 2400 baud.
 
-Instead of using a software serial port, you can use the regular hardware serial port (Arduino RX0 pin instead of Pin 10) but make sure the sensor TxD terminal is disconnected during uploading to Arduino or else the upload will fail. Another option is to use Serial1 on Arduino Mega 2560 for communicating with the dust sensor.
+If you are using Arduino Mega 2560, which has additional hardware serial ports, you can use Serial1 instead of the software serial port for communicating with the dust sensor.
 
-The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD terminal. According to the specification, it produces a 7-byte data frame as follows:
+The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD terminal. According to the specification, it produces a 10-byte sequence of frames as follows:
 
-![data frame](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_dataframe.png)
+![data frame](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_dataframe.png)
 
 Thus it takes 70ms to output a data frame which is equivalent to **14** frames per second. However, the dust sensor MCU applies **averaging** to the data readings in order to reduce noise and so the output voltage values only change about **once per second**. This means that you will see a lot of consecutive frames with an identical set of bytes (and voltage).
 
