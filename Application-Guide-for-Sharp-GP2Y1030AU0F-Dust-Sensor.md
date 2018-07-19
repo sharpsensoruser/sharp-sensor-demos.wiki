@@ -48,15 +48,15 @@ In the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/
 
 If you are using Arduino Mega 2560, which has additional hardware serial ports, you can use Serial1 instead of the software serial port for communicating with the dust sensor.
 
-The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD terminal. According to the specification, it produces a 10-byte sequence of frames as follows:
+The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD terminal. According to the specification, it produces a 10-byte record of frames as follows:
 
 ![data frame](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_dataframe.png)
 
-Thus it takes 70ms to output a data frame which is equivalent to **14** frames per second. However, the dust sensor MCU applies **averaging** to the data readings in order to reduce noise and so the output voltage values only change about **once per second**. This means that you will see a lot of consecutive frames with an identical set of bytes (and voltage).
+Thus it takes 100ms to output a single record which is equivalent to **10** records per second. However, the specification indicates that data is only updated about once per second.
 
 ### Arduino Sketch (demo source code)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo.ino) shows how to read in a data frame, verify the checksum, and calculate the **output voltage**. A linear calibration **coefficient "a"** is then applied which converts the output voltage into a **dust density** value. The "a" coefficient is set by default to approximate the following graph from the GP2Y1026AU0F [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf).
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) shows how to read in a data frame, verify the checksum, and calculate the **output voltage**. A linear calibration **coefficient "a"** is then applied which converts the output voltage into a **dust density** value. The "a" coefficient is set by default to approximate the following graph from the GP2Y1026AU0F [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf).
 
 ![output voltage vs dust density graph](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_graph.png)
 
