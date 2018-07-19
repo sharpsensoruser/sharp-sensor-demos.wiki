@@ -1,7 +1,5 @@
 # Application Guide for Sharp GP2Y1030AU0F Dust Sensor
 
-*** WORK IN PROGRESS ***
-
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_img.png"></img>
 **GP2Y1030AU0F** is one of the newer models in Sharp's lineup of PM (particulate matter) **dust sensors**. Designed for use in commercial air purifiers, GP2Y1030AU0F is a digital **UART** sensor featuring a built-in microcomputer (MCU) with the ability to output particle counts for different ranges of dust sizes. Sharp GP2Y1030AU0F also incorporates a built-in LED pulse drive circuit, automatic temperature correction, and has a removable cover which allows for some internal cleaning.
@@ -17,7 +15,7 @@ Sharp dust sensors generally output a voltage value that varies with the intensi
 ![key concepts](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_keyconcepts.png)
 
 ## Comparing GP2Y1010AU0F and GP2Y1026AU0F 
-![compare GP2Y1010AU0F and GP2Y1026AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_comparespec.png)
+![compare GP2Y1010AU0F and GP2Y1026AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_comparespec.png)
 
 You can find the detailed specifications for both dust sensor models [here](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php).
 
