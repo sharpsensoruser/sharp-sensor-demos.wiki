@@ -4,14 +4,14 @@
 
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_img.png"></img>
-**GP2Y1030AU0F** is one of the newer models in Sharp's lineup of PM (particulate matter) **dust sensors**. Designed for use in commercial air purifiers, GP2Y1030AU0F is a digital **UART** sensor featuring a built-in microcomputer (MCU) with the ability to output particle counts for **PM2.5** and **PM10** separately. Sharp GP2Y1030AU0F also incorporates a built-in LED pulse drive circuit, automatic temperature correction, and has a removable cover which allows for some internal cleaning.
+**GP2Y1030AU0F** is one of the newer models in Sharp's lineup of PM (particulate matter) **dust sensors**. Designed for use in commercial air purifiers, GP2Y1030AU0F is a digital **UART** sensor featuring a built-in microcomputer (MCU) with the ability to output particle counts for different ranges of dust sizes. Sharp GP2Y1030AU0F also incorporates a built-in LED pulse drive circuit, automatic temperature correction, and has a removable cover which allows for some internal cleaning.
 
 ## How do Sharp dust sensors work?
 Sharp dust sensors operate on the principle of **light scattering**. A photo-detector and LED emitter oppose each other at an angle within the rectangular package of the sensor which has a **dust through hole** on either side. Air containing dust particles flows into the sensor chamber and causes the light from the LED emitter to be scattered towards the photo-detector. The more dust there is inside the sensor chamber, the greater the intensity of the scattered light. 
 ![dust sensor principles](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_dustsensorprinciples.png)
 
 ### Particle counting method
-Sharp dust sensors generally output a voltage value that varies with the intensity of the scattered light. However, GP2Y1030AU0F works differently in that it uses the **particle counting method**. By analyzing the signal of the scattered light and using an internal algorithm, it is possible to count the number of particles that flow through the sensor. In particular, GP2Y1030AU0F can separately count the number of particles that are less than 2.5 microns in size, and the number of particles that are greater than 2.5 microns in size (which will be referred to as **PM10** in this document). It is important to note though that GP2Y1030AU0F does not physically separate the incoming particles into two different streams.
+Sharp dust sensors generally output a voltage value that varies with the intensity of the scattered light. However, GP2Y1030AU0F works differently in that it uses the **particle counting method**. By analyzing the signal of the scattered light and using an internal algorithm, it is possible to count the number of particles that flow through the sensor. In particular, GP2Y1030AU0F can separately count the number of particles that are less than 2.5 microns in size, and the number of particles that are greater than 2.5 microns in size. It is important to note though that GP2Y1030AU0F does not physically separate the incoming particles into two different streams.
 
 ## Key concepts and terminology
 ![key concepts](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_keyconcepts.png)
