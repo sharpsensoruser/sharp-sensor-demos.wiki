@@ -3,7 +3,7 @@
 *** WORK IN PROGRESS ***
 
 ## Overview
-<img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_imgc.png"></img>
+<img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_img.png"></img>
 **GP2Y1030AU0F** is one of the newer models in Sharp's lineup of PM (particulate matter) **dust sensors**. Designed for use in commercial air purifiers, GP2Y1030AU0F is a digital **UART** sensor featuring a built-in microcomputer (MCU) with the ability to output particle counts for **PM2.5** and **PM10** separately. Sharp GP2Y1030AU0F also features automatic temperature correction via sensor IC circuit, and has a removable cover which allows for some internal cleaning.
 
 ## How do Sharp dust sensors work?
