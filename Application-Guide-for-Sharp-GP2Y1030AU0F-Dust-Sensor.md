@@ -20,7 +20,6 @@ Sharp dust sensors generally output a voltage value that varies with the intensi
 You can find the detailed specifications for both dust sensor models [here](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php).
 
 ## Airflow design requirement
-<img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_airflow.png"></img>
 The GP2Y1030AU0F specification indicates that airflow must be provided to the sensor in order for the particle counting to work properly. The sensor will not work if there is only still air. If your application is an air purifier or an air conditioner, you might be able to use the system’s natural airflow for this purpose. Otherwise, you can look at adding a mini 20x20mm or 25x25mm external fan. The GP2Y1030AU0F sensor has a black, plastic side on which the Sharp model number is printed. You can attach a fan to this side of the sensor in order to provide airflow into the **dust through hole** with a speed (at point **b** in the figure below) of 0.5 m/s to 3.0 m/s. Most fans have a CFM (cubic feet per minute) rating but there are some [converters](http://www.comairrotron.com/airflow-unit-conversion) which you may be able to use to convert to units of m/s.
 
 ![sensor and fan](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_airflow.png)
