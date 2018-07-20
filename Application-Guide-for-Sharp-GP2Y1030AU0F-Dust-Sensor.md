@@ -62,7 +62,7 @@ The first two data frames are used to identify the start of a sequence. This is 
 
 ### Arduino Sketch (demo source code)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) shows how to read in a sequence of data frames, verify the **checksum**, and calculate the raw particle counts. The code also computes a **moving average** of the last 10 counts in order to produce more stable results. This averaging is recommended by Sharp in their **Application Note** for the GP2Y1030AU0F dust sensor (which is a companion document to the specification). This note also describes the further step of calculating **dust density** (or dust/mass concentration) from the particle counts.
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) shows how to read in a sequence of data frames, verify the **checksum**, and calculate the raw **particle counts**. The code also computes a **moving average** of the last 10 counts in order to produce more stable results. This averaging is recommended by Sharp in their **Application Note** for the GP2Y1030AU0F dust sensor (which is a companion document to the specification). This note also describes the further step of calculating **dust density** (or dust/mass concentration) from the particle counts.
 
 ### Dust density formulas
 Sharp instructs users to determine their own **formulas** for converting a particle count to dust density by using a **reference dust monitor** (such as a TSI DustTrack II 8530 device), measuring different levels of dust in your own environment, and then plotting the results on a graph as follows:
