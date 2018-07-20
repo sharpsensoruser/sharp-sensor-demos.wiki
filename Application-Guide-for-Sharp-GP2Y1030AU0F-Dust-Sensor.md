@@ -74,7 +74,7 @@ From the graph, derive a formula **y = f(x)** which best fits the plotted points
 
 ![graph to determine formula](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_formula.png)
 
-The GP2Y1030AU0F application note lists several examples of formulas for different types of dust particles, different sizes of particles, and various models of reference dust monitors. However, these are just examples and you should conduct your own testing in order to derive formulas suitable for your application and test environment. The demo source code implements some of these formulas, but again, this is just for demonstration purposes and they are not guaranteed to be accurate for your application.
+The GP2Y1030AU0F application note lists several examples of formulas for different types of dust particles, different sizes of particles, and various models of reference dust monitors. However, these are just examples and you should conduct your own testing in order to derive formulas suitable for your own application and test environment. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) implements some of these formulas, but again, this is just for demonstration purposes and they are not guaranteed to be accurate for your application.
 
 ### Example Serial Monitor output
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1010AU0F dust sensor as displayed on the Arduino Serial Monitor.
