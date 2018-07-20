@@ -56,9 +56,9 @@ Thus it takes 100ms to output a complete sequence of data frames which is equiva
 
 The first two data frames are used to identify the start of a sequence. This is followed by data frames containing the raw **particle counts** as follows:
 
-* PM_A refers to the count of particles that are less than 2.5 microns in size.
-* PM_B refers to the count of particles that are greater than 2.5 microns in size.
-* PM_C refers to the count of all particles regardless of particle size.
+* **PM_A** refers to the count of particles that are less than 2.5 microns in size.
+* **PM_B** refers to the count of particles that are greater than 2.5 microns in size.
+* **PM_C** refers to the count of all particles regardless of particle size.
 
 ### Arduino Sketch (demo source code)
 
