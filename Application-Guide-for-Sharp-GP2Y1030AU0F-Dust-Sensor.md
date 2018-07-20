@@ -46,15 +46,15 @@ GP2Y1030AU0F includes a built-in **LED pulse drive circuit**. This eliminates th
 
 In the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino), you will see that the regular hardware serial port is used only for printing output to the Arduino **Serial Monitor** at 9600 baud. The actual UART data from the dust sensor’s **TxD** terminal is received through a **software serial port** connected to Arduino **Pin 10** running at 2400 baud.
 
-If you are using Arduino Mega 2560, which has additional hardware serial ports, you can use Serial1 instead of the software serial port for communicating with the dust sensor.
+If you are using **Arduino Mega 2560**, which has additional hardware serial ports, you can use **Serial1** instead of the software serial port for communicating with the dust sensor.
 
-The GP2Y1026AU0F dust sensor outputs 1 data frame every **10ms** through its TxD terminal. According to the specification, it produces a sequence of 10 data frames as follows:
+The GP2Y1030AU0F dust sensor outputs 1 **data frame** every **10ms** through its TxD terminal. According to the specification, it produces a sequence of 10 data frames as follows:
 
 ![data frame](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_dataframe.png)
 
-Thus it takes 100ms to output a complete sequence of data frames which is equivalent to **10** sequences per second. However, note that the specification indicates that data is only updated about once per second.
+Thus it takes 100ms to output a complete sequence of data frames which is equivalent to **10** sequences per second. However, note that the specification indicates that data is only updated about **once per second**.
 
-The first two data frames are used to identify the start of a sequence. This is followed by data frames containing the raw particle counts as follows:
+The first two data frames are used to identify the start of a sequence. This is followed by data frames containing the raw **particle counts** as follows:
 
 * PM_A refers to the count of particles that are less than 2.5 microns in size.
 * PM_B refers to the count of particles that are greater than 2.5 microns in size.
@@ -62,19 +62,25 @@ The first two data frames are used to identify the start of a sequence. This is 
 
 ### Arduino Sketch (demo source code)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) shows how to read in a data frame, verify the checksum, and calculate the **output voltage**. A linear calibration **coefficient "a"** is then applied which converts the output voltage into a **dust density** value. The "a" coefficient is set by default to approximate the following graph from the GP2Y1026AU0F [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf).
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) shows how to read in a sequence of data frames, verify the **checksum**, and calculate the raw particle counts. The code also computes a **moving average** of the last 10 counts in order to produce more stable results. This averaging is recommended by Sharp in their **Application Note** for the GP2Y1030AU0F dust sensor (which is a companion document to the specification). This note also describes the further step of calculating **dust density** (or dust/mass concentration) from the particle counts.
 
-![output voltage vs dust density graph](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_graph.png)
+### Dust density formulas
+Sharp instructs users to determine their own **formulas** for converting a particle count to dust density by using a **reference dust monitor** (such as a TSI DustTrack II 8530 device), measuring different levels of dust in your own environment, and then plotting the results on a graph as follows:
 
-For practical applications, you should determine a suitable value for the coefficient yourself by measuring different dust density levels and comparing the results against higher accuracy reference equipment such as a TSI DUSTRACK II Aerosol Monitor. For example, on a graph, plot output voltage from the sensor on the Y axis versus dust density on the X axis which you measure simultaneously using a reference dust monitor. Then calculate the coefficient based on the slope of the graph. The coefficient will be different depending on the reference dust monitor used and the type of particulate matter you are testing with.
+* Plot particle counts (averaged) from the Sharp GP2Y1030AU0F dust sensor on the X-axis.
+* Plot the corresponding dust density (ug/m3) on the Y-axis as measured by the reference dust monitor.
+
+From the graph, derive a formula **y = f(x)** which best fits the plotted points, where **x** is a particle count, and **y** is the corresponding dust density.
+
+![graph to determine formula](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_formula.png)
 
 ### Example Serial Monitor output
-If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1026AU0F dust sensor as displayed on the Arduino Serial Monitor.
+If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1010AU0F dust sensor as displayed on the Arduino Serial Monitor.
 
-![serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_monitor.png)
+![serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_monitor.png)
 
 ## See also
-* [Sharp GP2Y1026AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf)
+* [Sharp GP2Y1030AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1030AU0F_spec.pdf)
 * [Sharp GP2Y1010AU0F Application Note](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf)
 * [Sharp Dust Sensors Lineup](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php)
 * [Investigating the Use of Commodity Dust Sensors
