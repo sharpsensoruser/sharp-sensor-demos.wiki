@@ -39,10 +39,10 @@ Below is the specification for the JCTC connector terminal.
 ## Where to buy JCTC Connectors?
 
 **Hayakawa Electronics America**
-* Address: 10 Industrial Park Drive,Oxford, Mississippi 38655, USA
-* Tel: +1-662-234-1410
-* URL: http://www.hayakawaus.com/ 
-* URL: http://hdk-corp.com/bbp02.php?itemid=14
+* **Address**: 10 Industrial Park Drive, Oxford, Mississippi 38655, USA
+* **Tel**: +1-662-234-1410
+* **URL**: http://www.hayakawaus.com/ 
+* **URL**: http://hdk-corp.com/bbp02.php?itemid=14
 
 ## See also
 
