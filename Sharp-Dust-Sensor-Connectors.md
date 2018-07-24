@@ -44,3 +44,6 @@ Below is the specification for the JCTC connector terminal.
 * URL: http://www.hayakawaus.com/ 
 * URL: http://hdk-corp.com/bbp02.php?itemid=14
 
+# References
+
+* [Sharp Dust Sensors Lineup](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php)
