@@ -12,11 +12,11 @@ However, since the beginning of 2018, Sharp has been effecting a running change 
 
 All Sharp dust sensor models currently in production now use the 6-pin **11501W90-6P-S-HF** connector made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx). If you happen to have an old JST cable harness (mating connector/plug with cable) for a Sharp dust sensor, it should still work with the new JCTC connectors because JCTC has guaranteed compatibility with JST. The following Sharp dust sensors use the JCTC connector:
 
-* GP2Y1010AU0F - Popular analog output model
-* GP2Y1014AU0F - Higher accuracy version of GP2Y1010AU0F
-* GP2Y1026AU0F - Digital UART model with built-in MCU
-* GP2Y1027AU0F - Higher accuracy version of GP2Y1026AU0F
-* GP2Y1030AU0F - Digital UART particle counter model
+* GP2Y1010AU0F - _Popular analog output model_
+* GP2Y1014AU0F - _Higher accuracy version of GP2Y1010AU0F_
+* GP2Y1026AU0F - _Digital UART model with built-in MCU_
+* GP2Y1027AU0F - _Higher accuracy version of GP2Y1026AU0F_
+* GP2Y1030AU0F - _Digital UART particle counter model_
 
 Below is an excerpt from the revised GP2Y1014 specification (September 28, 2017) showing the new JCTC connector.
 
