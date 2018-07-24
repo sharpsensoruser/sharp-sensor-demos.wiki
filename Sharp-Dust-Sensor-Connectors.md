@@ -6,7 +6,7 @@ Sharp dust sensor models which have been in production for a few years, such as 
 
 ![GP2Y1010AU0F old connector spec](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1010au0f_connector.png)
 
-However, since the beginning of 2018, Sharp has been effecting a running change whereby all production models of Sharp dust sensors have switched to using JCTC connectors.
+However, since the beginning of 2018, Sharp has been effecting a running change whereby all production models of Sharp dust sensors have switched to using **JCTC connectors**.
 
 ## JCTC Connector
 
