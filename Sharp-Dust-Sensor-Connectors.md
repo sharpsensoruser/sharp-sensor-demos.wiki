@@ -28,10 +28,19 @@ The JCTC mating connector is part number **11501H00-6P** for the connector housi
 
 ![JCTC mating connector](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/jctc_mating_connector.png)
 
-Below is the specification schematic for the JCTC connector housing.
+Below is the specification for the JCTC connector housing but note that the diagram shows the 8-pin model.
 
 ![JCTC connector housing](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/jctc_connector_housing.png)
 
-Below is the specification schematic for the JCTC connector terminal.
+Below is the specification for the JCTC connector terminal.
 
 ![JCTC connector terminal](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/jctc_connector_terminal.png)
+
+## Where to buy JCTC Connectors?
+
+* **Hayakawa Electronics America**
+* Address: 10 Industrial Park Drive,Oxford, Mississippi 38655 USA
+* Tel: +1-662-234-1410
+* URL: http://www.hayakawaus.com/ 
+* URL: http://hdk-corp.com/bbp02.php?itemid=14
+
