@@ -28,11 +28,11 @@ The JCTC mating connector is part number **11501H00-6P** for the connector housi
 
 ![JCTC mating connector](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/jctc_mating_connector.png)
 
-Below is the specification for the JCTC connector housing but note that the diagram shows the 8-pin model.
+Below is the specification for the JCTC **connector housing** but note that the diagram shows the 8-pin model.
 
 ![JCTC connector housing](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/jctc_connector_housing.png)
 
-Below is the specification for the JCTC connector terminal.
+Below is the specification for the JCTC **connector terminal**.
 
 ![JCTC connector terminal](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/jctc_connector_terminal.png)
 
