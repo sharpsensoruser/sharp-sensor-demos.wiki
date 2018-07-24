@@ -18,7 +18,7 @@ All Sharp dust sensor models currently in production now use the 6-pin **11501W9
 * GP2Y1027AU0F - _Higher accuracy version of GP2Y1026AU0F_
 * GP2Y1030AU0F - _Digital UART particle counter model_
 
-Below is an excerpt from the revised GP2Y1014 specification (September 28, 2017) showing the new JCTC connector.
+Below is an excerpt from the revised GP2Y1014AU0F specification (September 28, 2017) showing the new JCTC connector.
 
 ![GP2Y1014AU0F new connector spec](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_connector.png)
 
