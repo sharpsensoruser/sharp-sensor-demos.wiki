@@ -25,3 +25,7 @@ On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 l
 ![compare PSD with TOF sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_comparepsd.png)
 
 ## TOF Module Specifications
+
+### Module Outline
+
+![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_outline.png)
