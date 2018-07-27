@@ -5,7 +5,7 @@
 
 ![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_tofsensor.png)
 
-The **TOF Module** is more than simply a breakout board for the TOF sensor. The module incorporates a cover lens, has a connector-based design with mounting holes, and provides a digital **UART** interface in addition to I2C. The MTOF171000 module can be used in applications such as:
+The **TOF Module** is more than simply a breakout board for the TOF sensor. The module incorporates a cover lens, has a connector-based design with mounting holes, and provides a digital **UART** interface as an alternative to I2C. The MTOF171000 module can be used in applications such as:
 * Automatic faucets
 * User detection for ATMs and kiosks
 * Robotics obstacle detection
