@@ -43,3 +43,9 @@ The TOF Module is comprised of a sensor board with MCU and a 6-pin connector. Th
 MTOF171000 uses a **6-pin connector** as shown in the figure below.
 
 ![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_connectorpins.png)
+
+### UART Specification
+
+#### Serial Port Protocol Settings
+
+![TOF module serial port protocol settings](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_serialportsettings.png)
