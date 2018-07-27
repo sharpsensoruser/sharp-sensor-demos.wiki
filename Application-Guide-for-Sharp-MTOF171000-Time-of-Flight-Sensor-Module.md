@@ -11,7 +11,7 @@ The **TOF Module** is more than simply a breakout board for the TOF sensor. The 
 * Automatic faucets
 * User detection for ATMs and kiosks
 * Robotics obstacle detection
-* Copier, vending machine, video game machine
+* Copier or vending machines
 * Automatic control of lighting
 * Factory automation
 * Robotic vacuums
