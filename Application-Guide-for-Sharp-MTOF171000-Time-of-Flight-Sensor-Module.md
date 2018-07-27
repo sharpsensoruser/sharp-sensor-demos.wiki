@@ -48,4 +48,12 @@ MTOF171000 uses a **6-pin connector** as shown in the figure below.
 
 #### Serial Port Protocol Settings
 
+The following are the serial port settings for communicating with the TOF module.
+
 ![TOF module serial port protocol settings](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_serialportsettings.png)
+
+#### Command and Data Transmission Format
+
+Commands and data are transmitted or received from the TOF module using the following format.
+
+![TOF module command and data format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_dataformat.png)
