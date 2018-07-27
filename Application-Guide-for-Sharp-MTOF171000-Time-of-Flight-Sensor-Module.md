@@ -28,6 +28,8 @@ On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 l
 
 ### Module Outline
 
+The TOF Module is comprised of a sensor board with MCU and a 6-pin connector. The sensor board is affixed to a base with two screw holes for mounting purposes. On the other side of the base is the actual TOF sensor which is encased inside a cover.
+
 ![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_outline.png)
 
 ### Module Connector
