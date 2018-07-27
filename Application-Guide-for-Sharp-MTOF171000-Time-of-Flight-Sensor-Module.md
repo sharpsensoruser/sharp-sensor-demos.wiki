@@ -1,7 +1,7 @@
 # Application Guide for Sharp MTOF171000 Time-of-Flight Sensor Module
 
 ## Overview
-**MTOF171000** is the **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 5cm to 120cm. GP2AP01VT10F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
+**MTOF171000** is the upcoming **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 5cm to 120cm. GP2AP01VT10F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
 
 ![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_tofsensor.png)
 
@@ -14,10 +14,14 @@ The **TOF Module** is more than simply a breakout board for the TOF sensor. The 
 * Factory automation
 * Robotic vacuums
 
+_MTOF171000 will be available for sampling in August of 2018_.
+
 ## PSD versus TOF Sensors
 
 Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0A41SK0F and GP2Y0A02YK0F use **PSD** (Position Sensitive Detector) technology to determine the distance to an object. This type of sensor emits an **IR** (Infra-Red) beam of light which reflects off a target object and is received by the sensor's PSD component. The received location on the PSD and the magnitude of the detected signal are used to compute the distance.
 
-On the other hand, Sharp's GP2AP01VT10F time-of-flight sensor uses a **Class 1 laser** with a wavelength of **940nm**. This TOF sensor emits a laser pulse and measures the time it takes for the light to be reflected off a target object and received back at the sensor. The well-known formula, _distance = speed x time_, is then used to compute the absolute distance, where _speed_ equals the **speed-of-light**.
+On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 laser** with a wavelength of **940nm**. This TOF sensor emits a laser pulse and measures the time it takes for the light to be reflected off a target object and received back at the sensor. The well-known formula, _distance = speed x time_, is then used to compute the absolute distance, where _speed_ equals the **speed-of-light**.
 
 ![compare PSD with TOF sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_comparepsd.png)
+
+## TOF Module Specifications
