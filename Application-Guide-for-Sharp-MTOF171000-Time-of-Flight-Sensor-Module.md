@@ -55,3 +55,9 @@ The following are the serial port settings for communicating with the TOF module
 Commands and data are transmitted or received from the TOF module using the following format.
 
 ![TOF module command and data format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_dataformat.png)
+
+### UART Command List
+
+The following table shows the available UART commands which can be transmitted to the TOF module.
+
+![TOF module command list](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_commands.png)
