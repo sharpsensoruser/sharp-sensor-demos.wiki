@@ -65,3 +65,13 @@ The following table shows the available UART commands which can be transmitted t
 Here are some examples of sending various commands, and the received data.
 
 ![TOF module command examples](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_cmdexamples.png)
+
+## Using MTOF171000 with Arduino
+
+### Arduino Circuit
+
+### Example Serial Monitor Output
+
+## See also
+* [GP2AP01VT10F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/TOF%20Sensor/GP2AP01VT10F_Specification(ED-17G005)_final_w_conf%20For%20normal.pdf)
+* [MTOF171000 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/MTOF171000C0%20ToF%20module%20specification_web.pdf)
