@@ -16,8 +16,6 @@ The **TOF Module** is more than simply a breakout board though as it incorporate
 * Factory automation
 * Robotic vacuums
 
-![TOF module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_img.png)
-
 ## PSD versus TOF Sensors
 
 Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0A41SK0F and GP2Y0A02YK0F use **PSD** (Position Sensitive Detector) technology to determine the distance to an object. This type of sensor emits an **IR** (Infra-Red) beam of light which reflects off a target object and is received by the sensor's PSD component. The received location on the PSD and the amplitude of the detected signal are used to compute the distance.
