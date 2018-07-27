@@ -1,7 +1,5 @@
 # Application Guide for Sharp MTOF171000 Time-of-Flight Sensor Module
 
-*** Work In Progress ***
-
 ## Overview
 **MTOF171000** is the **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) distance ranging sensor which is designed to measure absolute distances from 5cm to 120cm. It is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
 
