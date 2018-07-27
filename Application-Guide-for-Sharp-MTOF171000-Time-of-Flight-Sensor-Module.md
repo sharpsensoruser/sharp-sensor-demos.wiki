@@ -61,3 +61,7 @@ Commands and data are transmitted or received from the TOF module using the foll
 The following table shows the available UART commands which can be transmitted to the TOF module.
 
 ![TOF module command list](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_commands.png)
+
+Here are some examples of sending various commands, and the received data.
+
+![TOF module command examples](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_cmdexamples.png)
