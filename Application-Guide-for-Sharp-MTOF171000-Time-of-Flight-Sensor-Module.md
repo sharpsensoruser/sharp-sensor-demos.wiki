@@ -29,3 +29,9 @@ On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 l
 ### Module Outline
 
 ![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_outline.png)
+
+### Module Connector
+
+MTOF171000 uses a **6-pin connector** as shown in the figure below.
+
+![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_connectorpins.png)
