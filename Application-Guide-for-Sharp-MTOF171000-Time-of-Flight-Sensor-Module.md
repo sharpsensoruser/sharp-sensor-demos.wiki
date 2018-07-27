@@ -24,6 +24,10 @@ On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 l
 
 ![compare PSD with TOF sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_comparepsd.png)
 
+### TOF Sensor Eye Safety Considerations
+
+The laser output from the TOF sensor adheres to Class 1 laser safety under all reasonably foreseeable including single faults in compliance with IEC 60825-1:2014. The laser output will remain within Class 1 limits as long as the Sharp recommended device settings are used. The laser output power must not be increased by any means and no optics should be used with the intention of focusing the laser beam.
+
 ## TOF Module Specifications
 
 ### Module Outline
