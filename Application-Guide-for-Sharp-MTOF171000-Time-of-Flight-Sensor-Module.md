@@ -70,6 +70,10 @@ Here are some examples of sending various commands, and the received data.
 
 ### Arduino Circuit
 
+Connect the TOF module to your Arduino board as shown in the figure below. This example uses Arduino Uno but it should work the same with Arduino **Mega 2560**. In this circuit, the hardware serial port is used only for printing output distances to the Arduino Serial Monitor. A software serial port is used for the actual communication with the TOF module (Arduino pins 10 and 11) as shown in the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000_demo.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as Serial1, etc.
+
+![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_circuit.png)
+
 ### Example Serial Monitor Output
 
 ## See also
