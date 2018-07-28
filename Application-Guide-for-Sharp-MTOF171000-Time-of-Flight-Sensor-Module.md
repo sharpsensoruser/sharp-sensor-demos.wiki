@@ -76,7 +76,7 @@ Connect the TOF module to your Arduino board as shown in the figure below. This 
 
 ### Example Serial Monitor Output
 
-If you are switching between different Arduino boards, make sure you go to the Tools menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
+If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
 
 ![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_monitor.png)
 
