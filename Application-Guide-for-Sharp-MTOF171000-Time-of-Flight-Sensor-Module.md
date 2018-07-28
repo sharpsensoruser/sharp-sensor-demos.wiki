@@ -74,6 +74,8 @@ Connect the TOF module to your Arduino board as shown in the figure below. This 
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_circuit.png)
 
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000_demo.ino) shows how to request a distance measurement by sending the **D3** command instruction to the TOF module, process the returned data from the module, and then display the distance on the Serial Monitor.
+
 ### Example Serial Monitor Output
 
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
