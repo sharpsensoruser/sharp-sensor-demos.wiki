@@ -14,7 +14,7 @@ The **TOF Module** is more than simply a breakout board for the TOF sensor. The 
 * Factory automation
 * Robotic vacuums
 
-_MTOF171000 will be available for sampling in August of 2018_.
+_MTOF171000 will be available for sampling in August of 2018 with exact model number **MTOF171000C0**_.
 
 ## PSD versus TOF Sensors
 
@@ -74,7 +74,7 @@ Connect the TOF module to your Arduino board as shown in the figure below. This 
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_circuit.png)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000_demo.ino) shows how to request a distance measurement by sending the **D3** command instruction to the TOF module, process the returned data from the module, and then display the distance on the Serial Monitor.
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000_demo.ino) shows how to request a distance measurement by sending the **D3** command instruction (CMD_RD_MM) to the TOF module, process the returned data from the module, and then display the distance in millimetre units on the Serial Monitor.
 
 ### Example Serial Monitor Output
 
