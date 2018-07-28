@@ -58,11 +58,11 @@ Commands and data are transmitted or received from the TOF module using the foll
 
 ### UART Command List
 
-The following table shows the available UART commands which can be transmitted to the TOF module.
+The following table shows the available UART command instructions which can be transmitted to the TOF module.
 
 ![TOF module command list](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_commands.png)
 
-Here are some examples of sending various commands, and the received data.
+Here are some examples of sending various command instructions, and the received data.
 
 ![TOF module command examples](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_cmdexamples.png)
 
@@ -78,7 +78,7 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 ### Example Serial Monitor Output
 
-If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
+If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
 
 ![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_monitor.png)
 
