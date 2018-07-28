@@ -60,7 +60,7 @@ Command and data bytes are transmitted to (or received from) the TOF module usin
 
 ### UART Command List
 
-The following table shows the available UART command instructions which can be transmitted to the TOF module.
+The following table shows the available UART command instructions which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the **CMD_RD_MM** (0xD3) instruction. The TOF module will return a distance in units of MM = millimetres.
 
 ![TOF module command list](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_commands.png)
 
