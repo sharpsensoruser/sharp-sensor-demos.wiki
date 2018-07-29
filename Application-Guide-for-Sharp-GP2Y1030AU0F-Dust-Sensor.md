@@ -44,7 +44,7 @@ GP2Y1030AU0F includes a built-in **LED pulse drive circuit**. This eliminates th
 
 ### UART Specification
 
-In the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino), you will see that the regular hardware serial port is used only for printing output to the Arduino **Serial Monitor** at 9600 baud. The actual UART data from the dust sensor’s **TxD** terminal is received through a **software serial port** connected to Arduino **Pin 10** running at 2400 baud.
+In the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo/sharp_gp2y1030au0f_demo.ino), you will see that the regular hardware serial port is used only for printing output to the Arduino **Serial Monitor** at 9600 baud. The actual UART data from the dust sensor’s **TxD** terminal is received through a **software serial port** connected to Arduino **Pin 10** running at 2400 baud.
 
 If you are using **Arduino Mega 2560**, which has additional hardware serial ports, you can use **Serial1** instead of the software serial port for communicating with the dust sensor.
 
@@ -62,7 +62,7 @@ The first two data frames are used to identify the start of a sequence. This is 
 
 ### Arduino Sketch (demo source code)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) shows how to read in a sequence of data frames, verify the **checksum**, and calculate the raw **particle counts**. The code also computes a **moving average** of the last 10 counts in order to produce more stable results. This averaging is recommended by Sharp in their **Application Note** for the GP2Y1030AU0F dust sensor (which is a companion document to the specification). This note also describes the further step of calculating **dust density** (or dust/mass concentration) from the particle counts.
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo/sharp_gp2y1030au0f_demo.ino) shows how to read in a sequence of data frames, verify the **checksum**, and calculate the raw **particle counts**. The code also computes a **moving average** of the last 10 counts in order to produce more stable results. This averaging is recommended by Sharp in their **Application Note** for the GP2Y1030AU0F dust sensor (which is a companion document to the specification). This note also describes the further step of calculating **dust density** (or dust/mass concentration) from the particle counts.
 
 ### Dust density formulas
 Sharp instructs users to determine their own **formulas** for converting a particle count to dust density by using a **reference dust monitor** (such as a TSI DustTrak II 8530 device), measuring different levels of dust in your own environment, and then plotting the results on a graph as follows:
@@ -74,7 +74,7 @@ From the graph, derive a formula **y = f(x)** which best fits the plotted points
 
 ![graph to determine formula](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1030au0f_formula.png)
 
-The GP2Y1030AU0F application note lists several examples of formulas for different types of dust particles, different sizes of particles, and various models of reference dust monitors. However, these are just examples and you should conduct your own testing in order to derive formulas suitable for your application and test environment. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo.ino) implements some of these formulas, but again, this is just for demonstration purposes and they are not guaranteed to be accurate for your application.
+The GP2Y1030AU0F application note lists several examples of formulas for different types of dust particles, different sizes of particles, and various models of reference dust monitors. However, these are just examples and you should conduct your own testing in order to derive formulas suitable for your application and test environment. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo/sharp_gp2y1030au0f_demo.ino) implements some of these formulas, but again, this is just for demonstration purposes and they are not guaranteed to be accurate for your application.
 
 ### Example Serial Monitor output
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1030AU0F dust sensor as displayed on the Arduino Serial Monitor.
