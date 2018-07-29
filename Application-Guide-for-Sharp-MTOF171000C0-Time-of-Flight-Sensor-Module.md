@@ -14,7 +14,7 @@ The **TOF Module** is more than simply a breakout board for the TOF sensor. The 
 * Factory automation
 * Robotic vacuums
 
-_MTOF171000C0 will be available for sampling in August of 2018_.
+_MTOF171000C0 samples will be available in August of 2018_.
 
 ## PSD versus TOF Sensors
 
