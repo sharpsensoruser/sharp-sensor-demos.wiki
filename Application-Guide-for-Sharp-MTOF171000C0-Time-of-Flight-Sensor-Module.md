@@ -1,11 +1,11 @@
-# Application Guide for Sharp MTOF171000 Time-of-Flight Sensor Module
+# Application Guide for Sharp MTOF171000C0 Time-of-Flight Sensor Module
 
 ## Overview
-**MTOF171000** is the upcoming **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 5cm to 120cm. GP2AP01VT10F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
+**MTOF171000C0** is the upcoming **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 5cm to 120cm. GP2AP01VT10F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
 
-![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_tofsensor.png)
+![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_tofsensor.png)
 
-The **TOF Module** is more than simply a breakout board for the TOF sensor. The module incorporates a cover lens, has a connector-based design with mounting holes, and provides a digital **UART** interface as an alternative to I2C. The MTOF171000 module can be used in applications such as:
+The **TOF Module** is more than simply a breakout board for the TOF sensor. The module incorporates a cover lens, has a connector-based design with mounting holes, and provides a digital **UART** interface as an alternative to I2C. The MTOF171000C0 module can be used in applications such as:
 * Automatic faucets
 * User detection for ATMs and kiosks
 * Robotics obstacle detection
@@ -14,7 +14,7 @@ The **TOF Module** is more than simply a breakout board for the TOF sensor. The 
 * Factory automation
 * Robotic vacuums
 
-_MTOF171000 will be available for sampling in August of 2018 with exact model number **MTOF171000C0**_.
+_MTOF171000C0 will be available for sampling in August of 2018_.
 
 ## PSD versus TOF Sensors
 
@@ -22,13 +22,13 @@ Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0A41SK0F and GP2Y
 
 On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 laser** with a wavelength of **940nm**. This TOF sensor emits a laser pulse and measures the time it takes for the light to be reflected off a target object and received back at the sensor. The well-known formula, _distance = speed x time_, is then used to compute the absolute distance, where _speed_ equals the **speed-of-light**.
 
-![compare PSD with TOF sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_comparepsd.png)
+![compare PSD with TOF sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_comparepsd.png)
 
 ### TOF Sensor Eye Safety Considerations
 
 As per the [specification/datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/TOF%20Sensor/GP2AP01VT10F_Specification(ED-17G005)_final_w_conf%20For%20normal.pdf) for GP2AP01VT10F, the laser output from the TOF sensor is Class 1 laser safety under all reasonably foreseeable including single faults in compliance with IEC 60825-1:2014. The laser output will remain within Class 1 limits as long as the Sharp recommended device settings are used and the operating conditions specified in the GP2AP01VT10F datasheet are respected. The laser output power must not be increased by any means and no optics should be used with the intention of focusing the laser beam.
 
-![TOF senser Class 1 laser safety](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_lasersafety.png)
+![TOF senser Class 1 laser safety](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_lasersafety.png)
 
 ## TOF Module Specifications
 
@@ -36,13 +36,13 @@ As per the [specification/datasheet](http://www.socle-tech.com/doc/IC%20Channel%
 
 The TOF Module is comprised of a sensor board with MCU and a 6-pin connector. The sensor board is affixed to a base that has two screw holes for application mounting purposes. On the other side of the base is the actual TOF sensor which is encased within a cover.
 
-![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_outline.png)
+![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_outline.png)
 
 ### Module Connector
 
-MTOF171000 uses a **6-pin connector** as shown in the figure below.
+MTOF171000C0 uses a **6-pin connector** as shown in the figure below.
 
-![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_connectorpins.png)
+![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_connectorpins.png)
 
 Pins 5 and 6 are for I2C communication which is not described in this guide.
 
@@ -50,25 +50,25 @@ Pins 5 and 6 are for I2C communication which is not described in this guide.
 
 The following are the serial port settings for communicating with the TOF module through its UART interface.
 
-![TOF module serial port protocol settings](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_serialportsettings.png)
+![TOF module serial port protocol settings](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_serialportsettings.png)
 
 ### UART Command and Data Transmission Format
 
 Command and data bytes are transmitted to (or received from) the TOF module using the following record format.
 
-![TOF module command and data format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_dataformat.png)
+![TOF module command and data format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_dataformat.png)
 
 ### UART Command List
 
 The following table shows the available UART command instructions which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the **CMD_RD_MM** (0xD3) instruction. The TOF module will return a distance in units of MM = millimetres.
 
-![TOF module command list](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_commands.png)
+![TOF module command list](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_commands.png)
 
 Here are some examples of sending various command instructions, and the received data.
 
-![TOF module command examples](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_cmdexamples.png)
+![TOF module command examples](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_cmdexamples.png)
 
-## Using MTOF171000 with Arduino
+## Using MTOF171000C0 with Arduino
 
 ### Arduino Circuit
 
@@ -76,7 +76,7 @@ Connect the TOF module to your Arduino board as shown in the figure below. This 
 
 In the circuit, the hardware serial port is used only for printing output distances to the Arduino Serial Monitor. A **software serial port** is used for the actual communication with the TOF module (Arduino pins 10 and 11) as shown in the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000_demo/sharp_mtof171000_demo.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as **Serial1** for communicating with the TOF module.
 
-![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_circuit.png)
+![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_circuit.png)
 
 The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000_demo/sharp_mtof171000_demo.ino) shows how to request a distance measurement by sending the **D3** command instruction (CMD_RD_MM) to the TOF module, process the returned data from the module, and then display the distance in millimetre units on the Serial Monitor.
 
@@ -86,8 +86,8 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
 
-![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000_monitor.png)
+![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_monitor.png)
 
 ## See also
 * [GP2AP01VT10F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/TOF%20Sensor/GP2AP01VT10F_Specification(ED-17G005)_final_w_conf%20For%20normal.pdf)
-* [MTOF171000 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/MTOF171000C0%20ToF%20module%20specification_web.pdf)
+* [MTOF171000C0 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/MTOF171000C0%20ToF%20module%20specification_web.pdf)
