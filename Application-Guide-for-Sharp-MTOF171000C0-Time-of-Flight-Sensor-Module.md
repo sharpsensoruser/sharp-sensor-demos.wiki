@@ -18,7 +18,7 @@ _MTOF171000C0 will be available for sampling in August of 2018_.
 
 ## PSD versus TOF Sensors
 
-Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0A41SK0F and GP2Y0A02YK0F use **PSD** (Position Sensitive Detector) technology to determine the distance to an object. This type of sensor emits an **IR** (Infra-Red) beam of light which reflects off a target object and is received by the sensor's PSD component. The received location on the PSD and the magnitude of the detected signal are used to compute the distance.
+Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0A41SK0F and GP2Y0A02YK0F use **PSD** (Position Sensitive Detector) technology to determine the distance to an object. This type of sensor emits an **IR** (Infra-Red) beam of light which reflects off a target object and is received back at the sensor's PSD. The received location on the PSD and the magnitude of the detected signal are used to compute the distance.
 
 On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 laser** with a wavelength of **940nm**. This TOF sensor emits a laser pulse and measures the time it takes for the light to be reflected off a target object and received back at the sensor. The well-known formula, _distance = speed x time_, is then used to compute the absolute distance, where _speed_ equals the **speed-of-light**.
 
