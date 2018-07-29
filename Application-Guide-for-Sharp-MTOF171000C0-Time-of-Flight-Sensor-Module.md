@@ -22,6 +22,8 @@ Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0A41SK0F and GP2Y
 
 On the other hand, Sharp's GP2AP01VT10F Time-of-Flight sensor uses a **Class 1 laser** with a wavelength of **940nm**. This TOF sensor emits a laser pulse and measures the time it takes for the light to be reflected off a target object and received back at the sensor. The well-known formula, _distance = speed x time_, is then used to compute the absolute distance, where _speed_ equals the **speed-of-light**.
 
+From the comparison table below, you can see that the key advantage of the TOF sensor is high accuracy throughout its sensing range.
+
 ![compare PSD with TOF sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_comparepsd.png)
 
 ### TOF Sensor Eye Safety Considerations
