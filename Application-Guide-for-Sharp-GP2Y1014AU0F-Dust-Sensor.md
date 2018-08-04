@@ -1,0 +1,53 @@
+# Application Guide for Sharp GP2Y1014AU0F Dust Sensor
+
+***Work In Progress ***
+
+## Overview
+<img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_img.png"></img>
+**GP2Y1014AU0F** is one of the newer models in Sharp's lineup of PM (particulate matter) **dust sensors**. Designed for use in commercial air purifiers, GP2Y1014AU0F is an analog output dust sensor which is similar to the popular **GP2Y1010AU0F** model but with improved accuracy. In terms of Arduino circuit and application source code, these two analog dust sensors are practically interchangeable. You can usually find GP2Y1014AU0F stocked at both Mouser and Digi-Key.
+
+## How do Sharp dust sensors work?
+Sharp dust sensors operate on the principle of **light scattering**. A photo-detector and LED emitter oppose each other at an angle within the rectangular package of the sensor which has a **dust through hole** on either side. Air containing dust particles flows into the sensor chamber and causes the light from the LED emitter to be scattered towards the photo-detector. The more dust there is inside the sensor chamber, the greater the intensity of the scattered light. 
+
+![dust sensor principles](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_dustsensorprinciples.png)
+
+## Key concepts and terminology
+![key concepts](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_keyconcepts.png)
+
+## Comparing GP2Y1010AU0F and GP2Y1014AU0F 
+![compare GP2Y1010AU0F and GP2Y1014AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_comparespec.png)
+
+You can find the detailed specifications for both dust sensor models [here](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php).
+
+## Airflow design recommendation
+The GP2Y1026AU0F dust sensor does not include any built-in fan or internal resistor heating element to supply **airflow** to the sensor (and note that the specification does not indicate any airflow is required). While this can be advantageous in terms of providing flexibility in sensor orientation and positioning, it is recommended in practice to design in at least some airflow into your application so that the sensor can react quicker to changes in dust concentration and thereby provide more accurate results. For example, if your application is an air purifier or an air conditioner, you might be able to use the system’s natural airflow for this purpose. Otherwise, you can look at adding a mini 20x20mm or 25x25mm external fan. It is also advisable to use a **coarse mesh filter** in your application design to prevent large dust particles from entering the Sharp sensor and accumulating inside. While a light vacuum can be used to remove large dust pieces which may be attached inside the sensor, your application design may preclude such kind of maintenance access to the sensor.
+
+## GP2Y1014AU0F connector cable
+Sharp GP2Y1014AU0F uses the same type of **6-pin connector** as the GP2Y1010AU0F model. Earlier iterations of the GP2Y1010AU0F sensor used the JST (Japan Solderless Terminal) connector **S6B-ZR-SM4A**. But all newer production versions of both sensors now use JCTC connector **11501W90-6P-S-HF** which should be compatible with the old JST connector. What this all means is if you have an old cable harness for GP2Y1010AU0F, the cable should work just fine with GP2Y1014AU0F as well. The following table and figure shows the pin assignments for GP2Y1014AU0F.
+
+![connector pin assignments](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_connectorpins.png)
+
+## Using GP2Y1014AU0F with Arduino
+### Arduino Circuit
+This example uses Arduino **Uno** but it should work the same with Arduino **Mega 2560**.
+
+![arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_circuit.png)
+
+### Arduino Sketch (demo source code)
+
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo/sharp_gp2y1014au0f_demo.ino) shows 
+
+### Example Serial Monitor output
+If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1014AU0F dust sensor as displayed on the Arduino Serial Monitor.
+
+![serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_monitor.png)
+
+## See also
+* [Sharp GP2Y1030AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1030AU0F_spec.pdf)
+* [Sharp GP2Y1010AU0F Application Note](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf)
+* [Sharp Dust Sensors Lineup](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php)
+* [Investigating the Use of Commodity Dust Sensorsfor the Embedded Measurement of Particulate Matter](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.448.6904&rep=rep1&type=pdf)
+* [Comparative Experimental Evaluation of Dust Sensors for Environmental Monitoring on Construction Sites ](https://www.iaarc.org/publications/fulltext/isarc2014_submission_50.pdf)
+* [Measurement of PM2.5 Concentrations in Indoor Air Using Low-Cost Sensors and Arduino Platforms](https://www.ama-science.org/proceedings/getFile/ZwD2BD==)
+* [Laboratory Evaluation and Calibration of Three Low-Cost Particle Sensors for Particulate Matter
+Measurement](https://www.tandfonline.com/doi/pdf/10.1080/02786826.2015.1100710)
