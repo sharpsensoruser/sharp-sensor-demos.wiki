@@ -40,14 +40,19 @@ The [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_G
 
 ![LED pulse drive circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1010au0f_ledpulsecircuit.png)
 
-The application note further indicates (see below figure) that the LED should be pulsed on once every 10ms, using a pulse duration or width of 0.32ms. Once the LED is turned on, the application note says to sample the analog output voltage after 0.28ms (or 280 microseconds).
+The application note further indicates (see below figure) that the LED should be pulsed on once every 10ms, using a pulse duration or width of 0.32ms. Once the LED is turned on, the application note says to sample the analog output voltage after 0.28ms (or 280 microseconds) have elapsed.
 
 ![LED pulse drive timing](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1010au0f_ledpulsetiming.png)
 
 ### Arduino Circuit
-This example uses Arduino **Uno** but it should work the same with Arduino **Mega 2560**.
+The following circuit is derived from the [Application Note](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf) for the GP2Y1010AU0F model. This example uses Arduino **Uno** but it should work the same with Arduino **Mega 2560**.
 
 ![arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_circuit.png)
+
+The key connections to note are:
+
+* The dust sensor LED terminal is connected to Arduino digital pin 7 which will be used to pulse the sensor LED on or off.
+* The dust sensor Vo terminal is connected to Arduino analog pin 5 which will be used to read the output voltage from the sensor.
 
 ### Arduino Sketch (demo source code)
 
