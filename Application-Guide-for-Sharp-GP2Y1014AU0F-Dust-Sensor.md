@@ -51,8 +51,8 @@ The following circuit is derived from the [Application Note](http://www.sharp-wo
 
 The key connections to note are:
 
-* The dust sensor LED terminal is connected to Arduino digital pin 7 which will be used to pulse the sensor LED on or off.
-* The dust sensor Vo terminal is connected to Arduino analog pin 5 which will be used to read the output voltage from the sensor.
+* The dust sensor **LED** terminal is connected to Arduino digital **pin 7** which will be used to pulse the sensor LED on or off.
+* The dust sensor **Vo** terminal is connected to Arduino analog **pin 5** which will be used to read the output voltage from the sensor.
 
 ### Arduino Sketch (demo source code)
 
