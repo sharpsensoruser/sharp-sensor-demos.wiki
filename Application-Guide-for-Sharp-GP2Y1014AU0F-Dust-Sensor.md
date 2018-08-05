@@ -27,6 +27,10 @@ Sharp GP2Y1014AU0F uses the same type of **6-pin connector** as the GP2Y1010AU0F
 
 ![connector pin assignments](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_connectorpins.png)
 
+Here's a picture of GP2Y1014AU0F with its connector cable attached:
+
+![connector with cable](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_connectorcable.png)
+
 ## Using GP2Y1014AU0F with Arduino
 ### Arduino Circuit
 This example uses Arduino **Uno** but it should work the same with Arduino **Mega 2560**.
