@@ -15,6 +15,9 @@ Sharp dust sensors operate on the principle of **light scattering**. A photo-det
 ![key concepts](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_keyconcepts.png)
 
 ## Comparing GP2Y1010AU0F and GP2Y1014AU0F 
+
+Below is a comparison between GP2Y1010AU0F and GP2Y1014AU0F with some key differences highlighted:
+
 ![compare GP2Y1010AU0F and GP2Y1014AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_comparespec.png)
 
 You can find the detailed specifications for both dust sensor models [here](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php).
