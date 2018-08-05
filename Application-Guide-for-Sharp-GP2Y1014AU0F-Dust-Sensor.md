@@ -16,7 +16,7 @@ Sharp dust sensors operate on the principle of **light scattering**. A photo-det
 
 ## Comparing GP2Y1010AU0F and GP2Y1014AU0F 
 
-Below is a comparison between GP2Y1010AU0F and GP2Y1014AU0F with some key differences highlighted:
+Below is a comparison between GP2Y1010AU0F and GP2Y1014AU0F with some key differences highlighted.
 
 ![compare GP2Y1010AU0F and GP2Y1014AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_comparespec.png)
 
@@ -35,6 +35,11 @@ Here's a picture of GP2Y1014AU0F with its connector cable attached:
 ![connector with cable](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_connectorcable.png)
 
 ## Using GP2Y1014AU0F with Arduino
+### LED Pulse Drive Circuit
+The [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y1014AU0F.pdf) for GP2Y1014AU0F isn't very clear about how to hook up the sensor. A better example can be found in the [Application Note for the GP2Y1010AU0F model](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf). Both GP2Y1010AU0F and GP2Y1014AU0F require the same circuit consisting of a resistor (150 ohms) and a capacitor (220 uF) designed to pulse the LED on and off instead of running it continuously. The LED degrades in intensity over time and pulsing the LED helps to extend its lifetime. The figure below from Sharp's application note (section 6-1) shows an example circuit.
+
+![LED pulse drive circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1010au0f_ledpulsecircuit.png)
+
 ### Arduino Circuit
 This example uses Arduino **Uno** but it should work the same with Arduino **Mega 2560**.
 
