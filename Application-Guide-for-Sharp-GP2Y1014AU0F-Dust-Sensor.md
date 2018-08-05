@@ -30,7 +30,7 @@ Sharp GP2Y1014AU0F uses the same type of **6-pin connector** as the GP2Y1010AU0F
 
 ![connector pin assignments](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_connectorpins.png)
 
-Here's a picture of GP2Y1014AU0F with its connector cable attached:
+Below is a picture of GP2Y1014AU0F with its connector cable attached.
 
 ![connector with cable](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_connectorcable.png)
 
