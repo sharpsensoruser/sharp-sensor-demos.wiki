@@ -64,7 +64,7 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 ![Dust density formula from Sharp](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_dustdensity.png)
 
-You can adjust the Voc and K values in the source code so that your results correlate better against more accurate reference equipment such as a TSI DustTrak II Monitor.
+You can adjust the **Voc** and **K** values in the source code so that your results correlate better against more accurate reference equipment such as a TSI DustTrak II Monitor.
 
 ### Example Serial Monitor output
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1014AU0F dust sensor as displayed on the Arduino Serial Monitor.
