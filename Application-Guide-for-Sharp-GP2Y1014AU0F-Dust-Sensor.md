@@ -59,7 +59,7 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 * Turn the dust sensor LED off.
 * Compute an **average voltage** reading based on the last **100 samples**. Using averaging gives more stable results but note that this is just a simple average that is computed every time 100 samples have been read. Since the LED pulse cycle is **10ms**, this means an average voltage reading is generated about once per second.
 * Convert the average voltage reading to a value in **Volts**.
-* Dynamically adjust the **Voc** value (the output voltage under zero dust conditions).
+* Dynamically adjust the **Voc** value (the output voltage under zero dust conditions). The Voc value is used for **offset correction**.
 * Calculate the **dust density** in units of ug/m3 using the formula below from Sharp.
 
 ![Dust density formula from Sharp](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_dustdensity.png)
