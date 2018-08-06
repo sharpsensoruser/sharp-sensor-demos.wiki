@@ -36,7 +36,7 @@ The [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_G
 
 ![LED pulse drive circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1010au0f_ledpulsecircuit.png)
 
-The application note further indicates (see below figure) that the LED should be pulsed on once every 10ms, using a pulse duration or width of 0.32ms. Once the LED is turned on, the application note says to sample the resulting analog output voltage after 0.28ms (or 280 microseconds) have elapsed from the moment the LED is switched on.
+The application note further indicates (see below figure) that the LED should be pulsed on once every **10ms**, using a pulse duration or width of **0.32ms**. Once the LED is turned on, the application note says to sample the resulting analog output voltage after **0.28ms** (or 280 microseconds) have elapsed from the moment the LED is switched on.
 
 ![LED pulse drive timing](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1010au0f_ledpulsetiming.png)
 
