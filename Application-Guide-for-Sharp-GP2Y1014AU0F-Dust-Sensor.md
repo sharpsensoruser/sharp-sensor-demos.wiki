@@ -1,7 +1,5 @@
 # Application Guide for Sharp GP2Y1014AU0F Dust Sensor
 
-***Work In Progress ***
-
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_img.png"></img>
 **GP2Y1014AU0F** is one of the newer models in Sharp's lineup of PM (particulate matter) **dust sensors**. Designed for use in commercial air purifiers, GP2Y1014AU0F is an **analog output** dust sensor which is similar to the popular **GP2Y1010AU0F** model but with improved accuracy. In terms of Arduino circuit and application source code, these two analog dust sensors are more or less interchangeable. You can usually find GP2Y1014AU0F in stock at various components distributors.
@@ -15,8 +13,6 @@ Sharp dust sensors operate on the principle of **light scattering**. A photo-det
 ![key concepts](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_keyconcepts.png)
 
 ## Comparing GP2Y1010AU0F and GP2Y1014AU0F 
-
-Below is a comparison between GP2Y1010AU0F and GP2Y1014AU0F with some key differences highlighted.
 
 ![compare GP2Y1010AU0F and GP2Y1014AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_comparespec.png)
 
