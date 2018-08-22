@@ -1,7 +1,7 @@
 # Application Guide for Sharp MTOF171000C0 Time-of-Flight Sensor Module
 
 ## Overview
-**MTOF171000C0** is the new **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 5cm to 120cm. GP2AP01VT10F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
+**MTOF171000C0** is the new **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 2cm to 120cm. GP2AP01VT10F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
 
 ![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_tofsensor.png)
 
