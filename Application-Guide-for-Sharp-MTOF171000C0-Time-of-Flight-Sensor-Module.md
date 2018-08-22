@@ -14,7 +14,7 @@ The **TOF Module** is more than simply a breakout board for the TOF sensor. The 
 * Factory automation
 * Robotic vacuums
 
-_MTOF171000C0 samples will be available in August of 2018_.
+_MTOF171000C0 samples are available starting in August of 2018_.
 
 ## PSD versus TOF Sensors
 
@@ -36,7 +36,7 @@ The Sharp TOF sensor uses a [Class 1 Laser](https://en.wikipedia.org/wiki/Laser_
 
 ### Module Outline
 
-The TOF Module is comprised of a sensor board with MCU and a 6-pin connector. The sensor board is affixed to a base that has two screw holes for application mounting purposes. On the other side of the base is the actual TOF sensor which is encased within a cover.
+The TOF Module is comprised of a sensor board with MCU and a 6-pin connector. The sensor board is affixed to a base that has two screw holes for application mounting purposes. On the other side of the base is the actual TOF sensor which is encased behind an oval cover and lens.
 
 ![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_outline.png)
 
@@ -47,6 +47,12 @@ MTOF171000C0 uses a **6-pin connector** as shown in the figure below.
 ![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_connectorpins.png)
 
 Pins 5 and 6 are for I2C communication which is not described in this guide.
+
+### Field of View (FOV)
+
+The MTOF171000C0 cover lens gives it a Field-of-View (FOV) of **25 degrees**, which is suitable for a wide range of applications such as user or object detection. 
+
+Also available is the **MTOF171010C0** model with a narrow FOV of **7 degrees**. This model is more suited to ranging applications in a more confined space.
 
 ### Serial Port Protocol Settings
 
@@ -84,12 +90,12 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 ### Example Serial Monitor Output
 
-(Work in Progress)
-
 If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
 
 ![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_monitor.png)
 
 ## See also
+* [TOF Module Product Page](http://www.socle-tech.com/Socle_ToF_Module%20.php)
+* [MTOF171000C0 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/MTOF171000C0%20ToF%20module%20specification_0817.pdf)
+* [MTOF171000C0 Application Note](http://www.socle-tech.com/doc/IC%20Channel%20Product/ToF%20Module%20MTOF171000C0%20Application%20Notes_0817.pdf)
 * [GP2AP01VT10F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/TOF%20Sensor/GP2AP01VT10F_Specification(ED-17G005)_final_w_conf%20For%20normal.pdf)
-* [MTOF171000C0 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/MTOF171000C0%20ToF%20module%20specification_web.pdf)
