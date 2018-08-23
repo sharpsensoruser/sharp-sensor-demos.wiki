@@ -66,6 +66,8 @@ Command and data bytes are transmitted to (or received from) the TOF module usin
 
 ![TOF module command and data format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_dataformat.png)
 
+Note that the checksum is computed by adding the bytes from CMD to DATn, and then taking the lower 8 bits of the sum.
+
 ### UART Command List
 
 The following table shows the available UART command instructions which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the **CMD_RD_MM** (0xD3) instruction. The TOF module will return a distance in units of MM = millimetres using the Data Transmission Format described in the previous section.
