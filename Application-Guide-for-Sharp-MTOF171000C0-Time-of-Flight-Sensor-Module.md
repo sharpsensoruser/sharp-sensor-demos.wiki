@@ -52,7 +52,7 @@ Pins 5 and 6 are for I2C communication which is not described in this guide. You
 
 The MTOF171000C0 cover lens gives it a Field-of-View (FOV) of **25 degrees**, which is suitable for a wide range of applications such as user or object detection. 
 
-Also available is the **MTOF171010C0** model with a narrow FOV of **7 degrees**. This model is more suited to ranging applications in a more confined space.
+Also available is the **MTOF171010C0** model with a narrow FOV of **7 degrees**. This model is applicable to ranging applications in a more confined space.
 
 ### Serial Port Protocol Settings
 
