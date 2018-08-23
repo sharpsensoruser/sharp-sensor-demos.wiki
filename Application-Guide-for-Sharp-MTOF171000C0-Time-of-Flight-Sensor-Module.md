@@ -88,6 +88,8 @@ In the circuit, the hardware serial port is used only for printing output distan
 
 The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000c0_demo/sharp_mtof171000c0_demo.ino) shows how to request a distance measurement by sending the **D3** command instruction (CMD_RD_MM) to the TOF module, process the returned data from the module, and then display the distance in millimetre units on the Serial Monitor.
 
+![Arduino circuit photo](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_circuitphoto.png)
+
 ### Example Serial Monitor Output
 
 If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
