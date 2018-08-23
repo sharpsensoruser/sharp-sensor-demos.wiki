@@ -42,11 +42,11 @@ The TOF Module is comprised of a sensor board with MCU and a 6-pin connector. Th
 
 ### Module Connector
 
-MTOF171000C0 uses a **6-pin connector** as shown in the figure below.
+MTOF171000C0 uses a **6-pin connector** (model JCTC 11002) as shown in the figure below.
 
 ![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_connectorpins.png)
 
-Pins 5 and 6 are for I2C communication which is not described in this guide.
+Pins 5 and 6 are for I2C communication which is not described in this guide. You can find more information about the I2C interface from the [MTOF171000C0 Application Notes](http://www.socle-tech.com/doc/IC%20Channel%20Product/ToF%20Module%20MTOF171000C0%20Application%20Notes_0817.pdf).
 
 ### Field of View (FOV)
 
