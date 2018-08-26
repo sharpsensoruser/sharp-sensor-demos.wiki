@@ -7,7 +7,11 @@
 
 ![MWS module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_img.png)
 
-This MWS module is a compact, next-generation model with the following features:
+DC6S4ZN3101 is currently available as samples for evaluation and is scheduled to go into mass production in late 2018 or early 2019.
+
+### Features
+
+The MWS module is a compact, next-generation model with the following features:
 
 * Operating frequency of 24GHz-ISM-Band
 * Supply voltage is 3.3V
@@ -16,9 +20,7 @@ This MWS module is a compact, next-generation model with the following features:
 * Built-in RF circuit, analog signal processing, and MCU
 * Digital UART interface
 
-DC6S4ZN3101 is currently available as samples for evaluation and is scheduled to go into mass production in late 2018 or early 2019.
-
-## Applications
+### Applications
 * General motion sensing for industrial and security applications
 * User detection for ATMs and kiosks
 * Automatic control of lighting
