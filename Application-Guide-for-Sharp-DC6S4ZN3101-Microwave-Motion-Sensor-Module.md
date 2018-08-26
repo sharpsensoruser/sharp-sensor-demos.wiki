@@ -11,17 +11,17 @@ _DC6S4ZN3101 is currently available as samples for evaluation and is scheduled t
 
 ### Features
 
-The MWS module is a compact, next-generation model with the following features:
+Sharp's MWS module is a compact, next-generation model with the following features:
 
 * Operating frequency of 24GHz-ISM-Band
 * Supply voltage is 3.3V
 * Detect direction and speed of moving objects or persons
 * Wide angle detection area
 * Detect body motion and walking speed up to 5km/h
+* Resists the effects of ambient light and temperature
+* Sensor module can be completely enclosed within a resin casing
 * Built-in RF circuit, analog signal processing, and MCU
 * Digital UART interface
-
-The sensor module can be completely enclosed within a resin casing and is resistant to the effects of ambient light and temperature.
 
 ### Applications
 * General motion sensing for home security and industrial applications
