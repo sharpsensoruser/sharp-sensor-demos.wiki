@@ -24,10 +24,12 @@ Sharp's MWS module is a compact, next-generation model with the following featur
 * Digital UART interface
 
 ### Applications
-* General motion sensing for home security and industrial applications
+* General motion sensing for home and building security
 * Human presence or absence detection
+* Automatic doors opening and closing
 * User detection for ATMs and kiosks
 * Automatic control of lighting
+* Washroom facilities automation
 * Detecting hand or arm movement
 
 ## How does the Sharp Microwave Sensor work?
@@ -41,3 +43,5 @@ Sharp uses the following example of sending out radio waves to determine the spe
 Although microwave sensors are a relatively new technology, microwaves are actually just a type of **radio frequency (RF)** wave with a very high frequency. Sharp Corporation has a lot of experience with RF technology. They have been developing RF products such as TV tuners and LNB devices for many years.
 
 ## Compare PIR Sensors with MWS
+
+Passive Infra-Red (PIR) or pyroelectric sensors are commonly used as motion detectors. Instead of directly replacing PIR sensors, you would want to use MWS sensors in applications and scenarios that can take advantage of their strengths such as resistance to environmental effects.
