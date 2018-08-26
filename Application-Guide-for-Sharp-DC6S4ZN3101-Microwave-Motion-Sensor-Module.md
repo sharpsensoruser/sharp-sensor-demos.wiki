@@ -44,7 +44,7 @@ Although microwave sensors are a relatively new technology, microwaves are actua
 
 ## Compare PIR Sensors with MWS
 
-Passive Infra-Red (PIR) or pyroelectric sensors are commonly used for motion detection. Instead of directly replacing PIR sensors, you would want to use MWS sensors in applications and scenarios that can take advantage of their strengths, such as good resistance to environmental effects and the ability to be completely hidden within a resin case without the need for a cover or hole.
+Passive Infra-Red (**PIR**) or pyroelectric sensors are commonly used for motion detection. Instead of directly replacing PIR sensors, you would want to use MWS sensors in applications and scenarios that can take advantage of their strengths, such as good resistance to environmental effects and the ability to be completely hidden within a resin case without the need for a cover or hole.
 
 ![Compare PIR with MWS](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_compare.png)
 
@@ -58,15 +58,15 @@ The Sharp MWS Module is available as a demo kit consisting of:
 2. UART-to-USB converter board which connects the MWS Module to a Windows PC
 3. MWS Demo Software (consisting of a PC Waveform display program)
 
-Also required is a Mini USB Type B cable for connecting the USB board to your Windows PC. This cable is _not included_ in the demo kit, and your Windows PC must be running **Windows 7 or higher** (Windows XP will not work). If you have a Mac, look into dual-boot options or try using virtual machine software such as Parallels Desktop.
+Also required is a **Mini USB Type B cable** for connecting the USB board to your Windows PC. This cable is _not included_ in the demo kit, and your Windows PC must be running **Windows 7 or higher** (Windows XP will not work). If you have a Mac, look into dual-boot options or try using virtual machine software such as Parallels Desktop.
 
 ![Sharp MWS Demo Kit contents](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokita.png)
 
-The MWS Demo Kit is very good way to get familiar with the capabilities of the sensor module. You can use it for demo purposes or as a development tool to help you when you are coding directly against the UART specification (see the Arduino section for more details).
+Sharp's MWS Demo Kit is a very good way to get familiar with the capabilities of the sensor module. You can use it for demonstration purposes or as a development tool to help you when you are coding directly against the UART specification (see the Arduino section for more details).
 
 ### Setting up the MWS Demo Kit
 
-Once you've unpacked the demo kit, follow these setup steps:
+Once you've unpacked the demo kit and verified the contents, follow these setup steps:
 
 1. Connect the USB board to your PC using the Mini USB cable.
 2. Open the **Control Panel** in Windows and go to the **Device Manager**. 
