@@ -75,3 +75,10 @@ Once you've unpacked the demo kit and verified the contents, follow these setup 
 ![Demo Kit setup](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitb.png)
 
 If you don't see the COM port, try installing the USB FTDI drivers: http://www.ftdichip.com/Drivers/VCP.htm
+
+### Starting the MWS Demo Program
+
+1. On your Windows PC, go to the **Sharp MWS Demo Software** folder.
+2. Run the application **MicroWave_sample.exe**.
+
+![Starting the MWS Demo program](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitc.png)
