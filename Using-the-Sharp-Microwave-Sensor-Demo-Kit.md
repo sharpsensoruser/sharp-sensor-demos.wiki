@@ -57,9 +57,9 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 ## Monitoring I and Q Signal Waveforms
 
 * The MWS Module generates I and Q signals.
-* The MWS Viewer program is PC waveform analysis software that lets you monitor the I and Q signal waveforms as well as communicate with the MWS by using UART commands.
+* The MWS Viewer program is PC waveform analysis software that lets you monitor the I and Q signal waveforms as well as communicate with the sensor by using UART commands.
 * Based on principle of Doppler Shift, the I and Q waves will be out of phase depending on whether a person is approaching or moving away from the sensor. So the phase shift can be used to determine direction of motion.
-* In addition, depending on whether person is moving closer or further away, the amplitude of the I and Q signals will change. When the amplitude exceeds a threshold, an alarm is triggered. The MWS module has built-in support for thresholds and alarms in UART mode.
+* In addition, depending on whether person is moving closer or further away, the amplitude of the I and Q signals will change. When the amplitude exceeds a threshold, an alarm is triggered. The MWS Module has built-in support for thresholds and alarms in UART mode.
 
 ## Thresholds and Alarms
 
