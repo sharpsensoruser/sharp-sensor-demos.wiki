@@ -65,6 +65,6 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 * The MWS sample program displays the I and Q signal waveforms.
 * It also displays 4 alarms (only 1 alarm is audible) corresponding to 4 thresholds.
-* Each threshold corresponds to I/Q signal amplitude which in turn corresponds to human distance from sensor.
+* Each threshold corresponds to I/Q signal amplitude which in turn corresponds to human distance from the sensor.
 
 
