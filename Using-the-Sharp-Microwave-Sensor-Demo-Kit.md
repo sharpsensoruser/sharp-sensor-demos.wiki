@@ -49,7 +49,22 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 ## Using the MWS Viewer Program
 
-* The MWS Module produces UART output as well as optional digital Hi/Low output.
+* The MWS Module DC6S4ZN3101 produces UART output as well as optional digital Hi/Low output.
 * It is of course possible to connect directly to the MWS Module and communicate with it via UART (i.e., instead of using the USB board and a PC). 
 * However, the USB board and the MWS Viewer program is provided for demonstration purposes and also to serve as a development tool.
 * You can use the MWS Viewer program to monitor the microwave signal waveforms, alarms, alarm thresholds, and even issue UART commands.
+
+## Monitoring I and Q Signal Waveforms
+
+* The MWS generates I and Q signals.
+* The MWS sample program is PC waveform analysis software that lets you monitor the I and Q signal waveforms as well as communicate with the MWS by using UART commands.
+* Based on principle of Doppler Shift, the I and Q waves will be out of phase depending on whether a person is approaching or moving away from the sensor. So the phase shift can be used to determine direction of motion.
+* In addition, depending on whether person is moving closer or further away, the amplitude of the I and Q signals will change. When the amplitude exceeds a threshold, an alarm is triggered. The MWS module has built-in support for thresholds and alarms in UART mode.
+
+## Thresholds and Alarms
+
+* The MWS sample program displays the I and Q signal waveforms.
+* It also displays 4 alarms (only 1 alarm is audible) corresponding to 4 thresholds.
+* Each threshold corresponds to I/Q signal amplitude which in turn corresponds to human distance from sensor.
+
+
