@@ -56,7 +56,7 @@ The Sharp MWS Module is available as a demo kit consisting of:
 
 1. Sharp DC6S4ZN3101 Microwave Sensor Module
 2. UART-to-USB converter board which connects the MWS Module to a Windows PC
-3. MWS Demo Software (consisting of a PC Waveform display program)
+3. MWS Demo Software (consisting of a PC Waveform Viewer program)
 
 Also required is a **Mini USB Type B cable** for connecting the USB board to your Windows PC. This cable is _not included_ in the demo kit, and your Windows PC must be running **Windows 7 or higher** (Windows XP will not work). If you have a Mac, look into dual-boot options or try using virtual machine software such as Parallels Desktop.
 
@@ -91,6 +91,6 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 ![Select the COM port](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokite.png)
 
-5. Click the **Start** button in the top-right corner. You should start seeing microwave signal waveforms displayed in the MWS Viewer.
+5. Click the **Start** button in the top-right corner. You should start seeing microwave signal waveforms displayed in the **MWS Viewer**.
 
 ![Click the Start button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
