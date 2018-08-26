@@ -16,7 +16,7 @@ This MWS module is a compact, next-generation model with the following features:
 * Built-in RF circuit, analog signal processing, and MCU
 * Digital UART interface
 
-DC6S4ZN3101 is currently available as samples but is not in production yet.
+DC6S4ZN3101 is currently available as samples for evaluation but is not in production yet.
 
 ## Applications
 * General motion sensing for industrial and security applications
