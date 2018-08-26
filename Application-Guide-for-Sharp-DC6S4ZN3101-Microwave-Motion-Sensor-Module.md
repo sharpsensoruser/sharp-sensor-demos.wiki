@@ -73,3 +73,5 @@ Once you've unpacked the demo kit and verified the contents, follow these setup 
 3. Expand **Ports** and you should see a _USB Serial Port (COM7)_ added (or similar).
 
 ![Demo Kit setup](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitb.png)
+
+If you don't see the COM port, try installing the USB FTDI drivers: http://www.ftdichip.com/Drivers/VCP.htm
