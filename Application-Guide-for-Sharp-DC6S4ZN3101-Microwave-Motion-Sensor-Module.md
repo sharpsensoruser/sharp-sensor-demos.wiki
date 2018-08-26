@@ -62,6 +62,8 @@ Also required is a Mini USB Type B cable for connecting the USB board to your Wi
 
 ![Sharp MWS Demo Kit contents](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokita.png)
 
+The MWS Demo Kit is very good way to get familiar with the capabilities of the sensor module. You can use it for demo purposes or as a development tool to help you when you are coding directly against the UART specification (see the Arduino section for more details).
+
 ### Setting up the MWS Demo Kit
 
 Once you've unpacked the demo kit, follow these setup steps:
