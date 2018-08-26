@@ -53,7 +53,7 @@ Passive Infra-Red (PIR) or pyroelectric sensors are commonly used for motion det
 The Sharp MWS Module is available as a demo kit consisting of:
 
 1. Sharp DC6S4ZN3101 Microwave Sensor Module
-2. UART-to-USB board which connects the MWS Module to a Windows PC
+2. UART-to-USB converter board which connects the MWS Module to a Windows PC
 3. MWS Demo Software (consisting of a PC Waveform display program)
 
 Also required is a Mini USB Type B cable for connecting the USB board to your Windows PC. The cable is _not included_ in the demo kit, and your Windows PC must be running **Windows 7 or higher** (Windows XP will not work). If you have a Mac, look into dual-boot options or try to use virtual machine software such as Parallels Desktop.
