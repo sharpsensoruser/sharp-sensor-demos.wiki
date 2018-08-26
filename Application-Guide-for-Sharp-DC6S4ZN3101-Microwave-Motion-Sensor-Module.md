@@ -16,6 +16,7 @@ The MWS module is a compact, next-generation model with the following features:
 * Operating frequency of 24GHz-ISM-Band
 * Supply voltage is 3.3V
 * Detect direction and speed of moving objects or persons
+* Wide angle detection area
 * Detect body motion and walking speed up to 5km/h
 * Built-in RF circuit, analog signal processing, and MCU
 * Digital UART interface
