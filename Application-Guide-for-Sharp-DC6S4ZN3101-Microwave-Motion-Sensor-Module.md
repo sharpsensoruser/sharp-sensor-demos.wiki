@@ -97,7 +97,7 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 ### Using the MWS Viewer Program
 
-* The MWS Module produces UART output as well as optional digital Hi/Low output 
+* The MWS Module produces UART output as well as optional digital Hi/Low output.
 * It is of course possible to connect directly to the MWS Module and communicate with it via UART (i.e., instead of using the USB board and a PC). 
 * However, the USB board and the MWS Viewer program is provided for demonstration purposes and also to serve as a development tool.
-* You can use the MWS Viewer program to monitor the microwave signal waveforms, alarms, alarm thresholds, and even issue UART commands
+* You can use the MWS Viewer program to monitor the microwave signal waveforms, alarms, alarm thresholds, and even issue UART commands.
