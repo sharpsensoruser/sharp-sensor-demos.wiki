@@ -60,7 +60,7 @@ The Sharp MWS Module is available as a demo kit consisting of:
 
 Also required is a Mini USB Type B cable for connecting the USB board to your Windows PC. This cable is _not included_ in the demo kit, and your Windows PC must be running **Windows 7 or higher** (Windows XP will not work). If you have a Mac, look into dual-boot options or try using virtual machine software such as Parallels Desktop.
 
-![Sharp MWS Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokita.png)
+![Sharp MWS Demo Kit contents](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokita.png)
 
 ### Setting up the MWS Demo Kit
 
@@ -68,4 +68,6 @@ Once you've unpacked the demo kit, follow these setup steps:
 
 1. Connect the USB board to your PC using the Mini USB cable.
 2. Open the **Control Panel** in Windows and go to the **Device Manager**. 
-3. Expand **Ports** and you should see a _USB Serial COM Port (COM7)_ added (or similar).
+3. Expand **Ports** and you should see a _USB Serial Port (COM7)_ added (or similar).
+
+![Demo Kit setup](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitb.png)
