@@ -47,3 +47,13 @@ Although microwave sensors are a relatively new technology, microwaves are actua
 Passive Infra-Red (PIR) or pyroelectric sensors are commonly used for motion detection. Instead of directly replacing PIR sensors, you would want to use MWS sensors in applications and scenarios that can take advantage of their strengths, such as good resistance to environmental effects and the ability to be completely hidden within a resin case without the need for a cover or hole.
 
 ![Compare PIR with MWS](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_compare.png)
+
+# Sharp MWS Demo Kit
+
+The Sharp MWS Module is available as a demo kit consisting of:
+
+1. Sharp DC6S4ZN3101 Microwave Sensor Module
+2. UART-to-USB board which connects the MWS Module to a Windows PC
+3. MWS Demo Software (consisting of a PC Waveform display program)
+
+Also required is a Mini USB Type B cable for connecting the USB board to your Windows PC. The cable is _not included_ in the demo kit, and your Windows PC must be running **Windows 7 or higher** (Windows XP will not work). If you have a Mac, look into dual-boot options or virtual machine software like Parallels Desktop.
