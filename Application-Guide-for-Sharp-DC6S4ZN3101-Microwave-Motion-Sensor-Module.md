@@ -48,7 +48,7 @@ Passive Infra-Red (PIR) or pyroelectric sensors are commonly used for motion det
 
 ![Compare PIR with MWS](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_compare.png)
 
-# Sharp MWS Demo Kit
+## Sharp MWS Demo Kit
 
 The Sharp MWS Module is available as a demo kit consisting of:
 
