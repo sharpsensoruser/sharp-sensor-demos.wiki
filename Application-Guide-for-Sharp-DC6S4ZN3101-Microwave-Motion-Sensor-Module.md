@@ -85,4 +85,4 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 3. Once the **MWS Viewer** program is running, click the **Setting** button in the top-right corner.
 
-![Click the Setting button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitc.png)
+![Click the Setting button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitd.png)
