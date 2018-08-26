@@ -16,7 +16,7 @@ Sharp's MWS module is a compact, next-generation model with the following featur
 * Operating frequency of 24GHz-ISM-Band
 * Supply voltage is 3.3V
 * Detect direction and speed of moving objects or persons
-* Wide angle detection area
+* Wide angle detection area (Field of View)
 * Detect body motion and walking speed up to 5km/h
 * Resists the effects of ambient light and temperature
 * Sensor module can be completely enclosed within a resin casing
