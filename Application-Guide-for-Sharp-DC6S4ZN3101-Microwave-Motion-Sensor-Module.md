@@ -21,9 +21,12 @@ The MWS module is a compact, next-generation model with the following features:
 * Digital UART interface
 
 ### Applications
-* General motion sensing for industrial and security applications
+* General motion sensing for home security and industrial applications
+* Human presence or absence detection
 * User detection for ATMs and kiosks
 * Automatic control of lighting
-* Detect hand movement
+* Detecting hand or arm movement
 
-## PIR versus MWS Sensors
+## How does the Microwave Sensor work?
+
+## Compare PIR Sensors with MWS
