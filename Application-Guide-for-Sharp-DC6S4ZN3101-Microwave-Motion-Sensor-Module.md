@@ -20,7 +20,7 @@ The MWS module is a compact, next-generation model with the following features:
 * Built-in RF circuit, analog signal processing, and MCU
 * Digital UART interface
 
-The MWS module can be completely enclosed within a resin casing and is resistant to the effects of ambient light and temperature.
+The sensor module can be completely enclosed within a resin casing and is resistant to the effects of ambient light and temperature.
 
 ### Applications
 * General motion sensing for home security and industrial applications
