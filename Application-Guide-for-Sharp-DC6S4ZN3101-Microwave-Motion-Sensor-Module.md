@@ -30,6 +30,12 @@ Sharp's MWS module is a compact, next-generation model with the following featur
 * Automatic control of lighting
 * Detecting hand or arm movement
 
-## How does the Microwave Sensor work?
+## How does the Sharp Microwave Sensor work?
+
+Sharp's microwave sensor operates using the principles of the **Doppler effect**. The sensor module has 4 transmitting and 4 receiving antenna elements for sending out microwave signals and detecting the reflected signals. The frequency, phase shift, and amplitude of the returned signals can be used to determine the speed and direction of motion.
+
+Sharp uses the following example which uses radio waves to determine the speed of an approaching baseball. As the ball approaches the sensor, the reflected radio waves have a higher frequency than the original transmitted signal. This effect is very much similar to the high pitch of an ambulance siren that you hear as the vehicle approaches you. 
+
+![Speed of baseball example](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_speedball.png)
 
 ## Compare PIR Sensors with MWS
