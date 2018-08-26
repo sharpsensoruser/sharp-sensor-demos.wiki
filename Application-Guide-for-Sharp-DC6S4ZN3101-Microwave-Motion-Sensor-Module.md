@@ -44,6 +44,6 @@ Although microwave sensors are a relatively new technology, microwaves are actua
 
 ## Compare PIR Sensors with MWS
 
-Passive Infra-Red (PIR) or pyroelectric sensors are commonly used as motion detectors. Instead of directly replacing PIR sensors, you would want to use MWS sensors in applications and scenarios that can take advantage of their strengths such as resistance to environmental effects and ability to be completely hidden within a resin case without need for a cover or hole.
+Passive Infra-Red (PIR) or pyroelectric sensors are commonly used for motion detection. Instead of directly replacing PIR sensors, you would want to use MWS sensors in applications and scenarios that can take advantage of their strengths such as good resistance to environmental effects and the ability to be completely hidden within a resin case without the need for a cover or hole.
 
 ![Compare PIR with MWS](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_compare.png)
