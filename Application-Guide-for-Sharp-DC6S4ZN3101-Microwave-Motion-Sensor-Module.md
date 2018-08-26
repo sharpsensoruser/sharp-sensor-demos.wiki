@@ -87,6 +87,10 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 ![Click the Setting button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitd.png)
 
-4. In the Setting dialog, select the last COM port.
+4. In the Setting dialog, select the last COM port. Then click the **X** to close the dialog.
 
 ![Select the COM port](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokite.png)
+
+5. Click the **Start** button in the top-right corner. You should start seeing microwave signal waveforms displayed in the MWS Viewer.
+
+![Click the Start button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
