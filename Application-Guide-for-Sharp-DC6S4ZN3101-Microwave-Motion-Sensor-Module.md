@@ -5,19 +5,18 @@
 ## Overview
 **DC6S4ZN3101** is the new microwave sensor (**MWS**) module from Sharp Corporation. This sensor module transmits and receives microwaves using antennas and digitally outputs a motion signal of a person by using the Doppler effect.
 
-![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_img.png)
+![MWS module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_img.png)
 
-DC6S4ZN3101 is currently available as samples but is not in production yet.
+This MWS module is a compact, next-generation model with the following features:
 
-## Features
-
-* Compact, next-generation model with module size: 50x15x3.8mm
 * Operating frequency of 24GHz-ISM-Band
 * Supply voltage is 3.3V
 * Detect direction and speed of moving objects or persons
 * Detect body motion and walking speed up to 5km/h
 * Built-in RF circuit, analog signal processing, and MCU
 * Digital UART interface
+
+DC6S4ZN3101 is currently available as samples but is not in production yet.
 
 ## Applications
 * General motion sensing for industrial and security applications
