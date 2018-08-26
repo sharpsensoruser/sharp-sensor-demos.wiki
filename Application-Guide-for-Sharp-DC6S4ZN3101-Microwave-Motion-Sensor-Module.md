@@ -76,12 +76,12 @@ Once you've unpacked the demo kit and verified the contents, follow these setup 
 
 If you don't see the COM port, try installing the USB FTDI drivers: http://www.ftdichip.com/Drivers/VCP.htm
 
-### Starting the MWS Demo Program
+### Starting the MWS Viewer Program
 
 1. On your Windows PC, go to the **Sharp MWS Demo Software** folder.
 2. Run the application **MicroWave_sample.exe**.
 
-![Starting the MWS Demo program](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitc.png)
+![Starting the MWS Viewer program](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitc.png)
 
 3. Once the **MWS Viewer** program is running, click the **Setting** button in the top-right corner.
 
@@ -94,3 +94,10 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 5. Click the **Start** button in the top-right corner. You should start seeing microwave signal waveforms displayed in the **MWS Viewer**.
 
 ![Click the Start button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
+
+### Using the MWS Viewer Program
+
+* The MWS Module produces UART output as well as optional digital Hi/Low output 
+* It is of course possible to connect directly to the MWS Module and communicate with it via UART (i.e., instead of using the USB board and a PC). 
+* However, the USB board and the MWS Viewer program is provided for demonstration purposes and also to serve as a development tool.
+* You can use the MWS Viewer program to monitor the microwave signal waveforms, alarms, alarm thresholds, and even issue UART commands
