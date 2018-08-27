@@ -86,6 +86,6 @@ The MWS Module actually has two modes of operation.
 
 ## See also
 
-* [Application Guide for Sharp DC6S4ZN3101 Microwave Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module)
+* [Application Guide for Sharp DC6S4ZN3101 Microwave Motion Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module)
 * [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
 
