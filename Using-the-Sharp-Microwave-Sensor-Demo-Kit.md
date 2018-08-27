@@ -67,4 +67,10 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 * It also displays 4 alarms (only 1 alarm is audible) corresponding to 4 thresholds.
 * Each threshold corresponds to I/Q signal amplitude which in turn corresponds to human distance from the sensor.
 
+![Thresholds and Alarms](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitg.png)
+
+## See also
+
+* [Application Guide for Sharp DC6S4ZN3101 Microwave Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module)
+* [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
 
