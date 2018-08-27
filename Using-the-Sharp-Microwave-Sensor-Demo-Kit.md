@@ -69,6 +69,21 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 ![Thresholds and Alarms](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitg.png)
 
+The following table shows the default alarm and threshold settings.
+
+![Default alarm and threshold settings](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokith.png)
+
+## Two Modes
+
+The MWS Module actually has two modes of operation. 
+
+### UART (TX, RX) Mode
+* 4 kinds of alarm signals are output when corresponding thresholds are exceeded.
+### Comparator Mode
+* An analog voltage (0 to 3.3V) is applied to COMP_TH input terminal.
+* This is compared against IQ signal average.
+* The result is output to the COMP_OUT terminal as digital Hi/Low signal.
+
 ## See also
 
 * [Application Guide for Sharp DC6S4ZN3101 Microwave Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module)
