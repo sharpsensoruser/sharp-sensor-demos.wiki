@@ -80,12 +80,13 @@ The MWS Module actually has two modes of operation.
 ### UART (TX, RX) Mode
 * 4 kinds of alarm signals are output when corresponding thresholds are exceeded.
 ### Comparator Mode
-* An analog voltage (0 to 3.3V) is applied to COMP_TH input terminal.
-* This is compared against IQ signal average.
-* The result is output to the COMP_OUT terminal as digital Hi/Low signal.
+* An analog voltage (0 to 3.3V) is applied to the **COMP_TH** input terminal.
+* This is compared against the IQ signal average.
+* The result is output to the **COMP_OUT** terminal as a digital Hi/Low signal.
 
 ## See also
 
 * [Application Guide for Sharp DC6S4ZN3101 Microwave Motion Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module)
+* [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
 * [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
 
