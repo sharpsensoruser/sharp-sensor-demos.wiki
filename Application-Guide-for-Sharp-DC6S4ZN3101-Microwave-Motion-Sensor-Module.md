@@ -50,8 +50,6 @@ Passive Infra-Red (**PIR**) or pyroelectric sensors are commonly used for motion
 
 ## Sharp MWS Demo Kit
 
-### Demo Kit contents
-
 The Sharp MWS Module is available as a demo kit consisting of:
 
 1. Sharp DC6S4ZN3101 Microwave Sensor Module
@@ -62,42 +60,12 @@ Also required is a **Mini USB Type B cable** for connecting the USB board to you
 
 ![Sharp MWS Demo Kit contents](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokita.png)
 
-Sharp's MWS Demo Kit is a very good way to get familiar with the capabilities of the sensor module. You can use it for demonstration purposes or as a development tool to help you when you are coding directly against the UART specification (see the Arduino section for more details).
-
-### Setting up the MWS Demo Kit
-
-Once you've unpacked the demo kit and verified the contents, follow these setup steps:
-
-1. Connect the USB board to your PC using the Mini USB cable. Make sure you are using a fully functional cable and not a Charge-Only cable.
-2. Open the **Control Panel** in Windows and go to the **Device Manager**. 
-3. Expand **Ports** and you should see a _USB Serial Port (COM7)_ added (or similar).
-
-![Demo Kit setup](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitb.png)
-
-If you don't see the COM port, try installing the USB FTDI drivers: http://www.ftdichip.com/Drivers/VCP.htm
-
-### Starting the MWS Viewer Program
-
-1. On your Windows PC, go to the **Sharp MWS Demo Software** folder.
-2. Run the application **MicroWave_sample.exe**.
-
-![Starting the MWS Viewer program](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitc.png)
-
-3. Once the **MWS Viewer** program is running, click the **Setting** button in the top-right corner.
-
-![Click the Setting button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitd.png)
-
-4. In the Setting dialog, select the last COM port. Then click the **X** to close the dialog.
-
-![Select the COM port](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokite.png)
-
-5. Click the **Start** button in the top-right corner. You should start seeing microwave signal waveforms displayed in the **MWS Viewer**.
+Sharp's MWS Demo Kit is a very good way to get familiar with the capabilities of the sensor module. You can use it for demonstration purposes or as a development tool to help you when you are coding directly against the UART specification.
 
 ![Click the Start button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
 
-### Using the MWS Viewer Program
+## See also
 
-* The MWS Module produces UART output as well as optional digital Hi/Low output.
-* It is of course possible to connect directly to the MWS Module and communicate with it via UART (i.e., instead of using the USB board and a PC). 
-* However, the USB board and the MWS Viewer program is provided for demonstration purposes and also to serve as a development tool.
-* You can use the MWS Viewer program to monitor the microwave signal waveforms, alarms, alarm thresholds, and even issue UART commands.
+* [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
+* [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
+* [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit)
