@@ -45,7 +45,7 @@ The TOF Module is comprised of a PCBA board with MCU and a 6-pin connector. The 
 MTOF171000C0 uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
 
 * Module-side connector: JCTC 11002W00-6P-S-HF
-* Mating connector housing: JCTC 11002H00-6P
+* Mating connector housing: JCTC 11002H00-6P-HF
 * Mating connector terminal: JCTC 11002TOP-2E
 
 ![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_connectorpins.png)
