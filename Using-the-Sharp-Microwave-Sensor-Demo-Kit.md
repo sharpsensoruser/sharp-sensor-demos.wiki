@@ -59,13 +59,13 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 * The MWS Module generates I and Q signals.
 * The MWS Viewer program is PC waveform analysis software that lets you monitor the I and Q signal waveforms as well as communicate with the sensor by using UART commands.
 * Based on the principle of the **Doppler Effect**, the I and Q waves will be out of phase depending on whether a person is approaching or moving away from the sensor. So the phase shift can be used to determine direction of motion.
-* In addition, depending on whether person is moving closer or further away, the amplitude of the I and Q signals will change. When the amplitude exceeds a threshold, an alarm is triggered. The MWS Module has built-in support for thresholds and alarms in UART mode.
+* In addition, depending on whether a person is moving closer or further away, the amplitude of the I and Q signals will change. When the amplitude exceeds a threshold, an alarm is triggered. The MWS Module has built-in support for thresholds and alarms in UART mode.
 
 ## Thresholds and Alarms
 
 * The MWS Viewer program displays the I and Q signal waveforms.
 * It also displays 4 alarms (only 1 alarm is audible) corresponding to 4 thresholds.
-* Each threshold corresponds to I/Q signal amplitude which in turn corresponds to human distance from the sensor.
+* Each threshold corresponds to a specific I/Q signal amplitude which in turn corresponds to human distance from the sensor.
 
 ![Thresholds and Alarms](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitg.png)
 
@@ -80,8 +80,8 @@ The MWS Module actually has two modes of operation.
 ### UART (TX, RX) Mode
 * 4 kinds of alarm signals are output when corresponding thresholds are exceeded.
 ### Comparator Mode
-* An analog voltage (0 to 3.3V) is applied to the **COMP_TH** input terminal.
-* This is compared against the IQ signal average.
+* An analog voltage signal (0 to 3.3V) is applied to the **COMP_TH** input terminal.
+* This is compared against the I/Q signal average.
 * The result is output to the **COMP_OUT** terminal as a digital Hi/Low signal.
 
 ## See also
