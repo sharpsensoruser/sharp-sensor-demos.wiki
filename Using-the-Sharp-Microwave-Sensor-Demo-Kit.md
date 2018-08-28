@@ -20,7 +20,7 @@ Also required is a **Mini USB Type B cable** for connecting the USB board to you
 
 Once you've unpacked the demo kit and verified the contents, follow these setup steps:
 
-1. Connect the USB board to your PC using the Mini USB cable. Make sure you are using a fully functional cable and not a Charge-Only cable.
+1. Connect the USB board to your PC using the Mini USB cable. Make sure you are using a fully functional cable and not a _Charge-Only_ cable.
 2. Open the **Control Panel** in Windows and go to the **Device Manager**. 
 3. Expand **Ports** and you should see a _USB Serial Port (COM7)_ added (or similar).
 
