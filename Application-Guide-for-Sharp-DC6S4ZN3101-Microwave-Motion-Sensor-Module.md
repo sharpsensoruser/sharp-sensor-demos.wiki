@@ -40,7 +40,7 @@ Sharp uses the following example of sending out radio waves to determine the spe
 
 ![Speed of baseball example](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_speedball.png)
 
-Although microwave sensors are a relatively new technology, microwaves are actually just a type of **radio frequency (RF)** wave with a very high frequency. Sharp Corporation has a lot of experience with RF technology. They have been developing RF products such as TV tuners and LNB devices for many years.
+Although microwave sensors are a relatively new technology, microwaves are actually just a type of **radio frequency (RF)** wave with a very high frequency. Sharp Corporation has a lot of experience with RF technology and has been developing RF products such as TV tuners and LNB devices for many years.
 
 ## Compare PIR Sensors with MWS
 
