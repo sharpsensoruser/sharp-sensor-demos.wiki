@@ -78,7 +78,9 @@ The following table shows the default alarm and threshold settings.
 The MWS Module actually has two modes of operation. 
 
 ### UART (TX, RX) Mode
-* 4 kinds of alarm signals are output when corresponding thresholds are exceeded.
+* 4 kinds of alarms are triggered when corresponding thresholds are exceeded.
+* Each alarm is associated with an ON timer and an OFF timer which determines when the alarm should be raised or turned off. For example, by default, an alarm will be set when the IQ signal mean exceeds the alarm's threshold for a duration of 0.1 seconds (or 100 ms).
+
 ### Comparator Mode
 * An analog voltage signal (0 to 3.3V) is applied to the **COMP_TH** input terminal.
 * This is compared against the I/Q signal average.
@@ -87,6 +89,6 @@ The MWS Module actually has two modes of operation.
 ## See also
 
 * [Application Guide for Sharp DC6S4ZN3101 Microwave Motion Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module)
-* [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
+* [Sharp DC6S4ZN3101 Datasheet/Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
 * [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
 
