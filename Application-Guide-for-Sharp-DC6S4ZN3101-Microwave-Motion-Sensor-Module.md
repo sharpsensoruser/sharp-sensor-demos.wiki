@@ -66,6 +66,23 @@ Sharp's MWS Demo Kit is a very good way to get familiar with the capabilities of
 
 See [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit) for more details.
 
+## MWS Module Specifications
+
+### Module Outline
+
+DC6S4ZN3101 is a compact sensor module with dimensions shown in the figure below.
+
+![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_outline.png)
+
+### Module Connector
+
+DC6S4ZN3101 uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
+
+* Module-side connector: JCTC 11002W90-6P-S-5A-HF
+* Mating connector housing: JCTC 11002H00-6P-HF
+
+![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_connectorpins.png)
+
 ## See also
 
 * [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
