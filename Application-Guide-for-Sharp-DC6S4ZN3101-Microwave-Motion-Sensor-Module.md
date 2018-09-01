@@ -70,13 +70,15 @@ See [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensorus
 
 ### Module Outline
 
-DC6S4ZN3101 is a compact sensor module with dimensions shown in the figure below.
+The figure below shows the outline dimensions of the MWS Module DC6S4ZN3101.
 
 ![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_outline.png)
 
+The module board has two holes for application mounting. However, note that the back of the module has wiring so if you are installing onto a metal surface, it is necessary to use a resin spacer so that the module does not touch the metal surface. The spacer is not required if you are installing onto a resin or ceramic surface. Resin screws are recommended for application mounting instead of metal screws to avoid interference with the microwave signals. 
+
 ### Module Connector
 
-DC6S4ZN3101 uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
+The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
 
 * Module-side connector: JCTC 11002W90-6P-S-5A-HF
 * Mating connector housing: JCTC 11002H00-6P-HF
@@ -85,6 +87,6 @@ DC6S4ZN3101 uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Lt
 
 ## See also
 
-* [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
+* [Sharp DC6S4ZN3101 Datasheet/Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
 * [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
 * [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit)
