@@ -54,18 +54,18 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 * However, the USB board and the MWS Viewer program is provided for demonstration purposes and also to serve as a development tool.
 * You can use the MWS Viewer program to monitor the microwave signal waveforms, alarms, alarm thresholds, and even issue UART commands.
 
-## Monitoring I and Q Signal Waveforms
+## Monitoring I and Q Channel Waveforms
 
-* The MWS Module generates I and Q signals.
-* The MWS Viewer program is PC waveform analysis software that lets you monitor the I and Q signal waveforms as well as communicate with the sensor by using UART commands.
+* The MWS Module outputs waveform signals using two channels: I and Q.
+* Using the MWS Viewer program, you can monitor the I and Q waveforms as well as communicate with the sensor by using UART commands.
 * Based on the principle of the **Doppler Effect**, the I and Q waves will be out of phase depending on whether a person is approaching or moving away from the sensor. So the phase shift can be used to determine direction of motion.
-* In addition, depending on whether a person is moving closer or further away, the amplitude of the I and Q signals will change. When the amplitude exceeds a threshold, an alarm is triggered. The MWS Module has built-in support for thresholds and alarms in UART mode.
+* In addition, depending on whether a person is moving closer or further away, the amplitude of the I and Q signals will change. When the mean amplitude exceeds a threshold long enough, an alarm is triggered. The MWS Module has built-in support for thresholds, alarms, and alarm ON/OFF timers in UART mode.
 
 ## Thresholds and Alarms
 
 * The MWS Viewer program displays the I and Q signal waveforms.
 * It also displays 4 alarms (only 1 alarm is audible) corresponding to 4 thresholds.
-* Each threshold corresponds to a specific I/Q signal amplitude which in turn corresponds to human motion and distance from the sensor.
+* Each threshold corresponds to a mean IQ signal amplitude which in turn corresponds to human motion and distance from the sensor.
 
 ![Thresholds and Alarms](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitg.png)
 
