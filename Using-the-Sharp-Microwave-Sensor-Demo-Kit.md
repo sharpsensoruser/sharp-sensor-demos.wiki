@@ -65,7 +65,7 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 * The MWS Viewer program displays the I and Q signal waveforms.
 * It also displays 4 alarms (only 1 alarm is audible) corresponding to 4 thresholds.
-* Each threshold corresponds to a specific I/Q signal amplitude which in turn corresponds to human distance from the sensor.
+* Each threshold corresponds to a specific I/Q signal amplitude which in turn corresponds to human motion and distance from the sensor.
 
 ![Thresholds and Alarms](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitg.png)
 
