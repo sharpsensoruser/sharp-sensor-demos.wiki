@@ -103,13 +103,13 @@ The **Payload** portion of the data packet further consists of a **Type**, **Len
 
 #### Type 1 - Channel I and Q Waveform Data
 
-For Waveform Data, the _Length_ field is set to **4**, which indicates that the _Value_ is 4 bytes long. The first 2 bytes of the Value field correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed short. This means that the Channel I and Q values may be positive or negative.
+For **Waveform Data**, the _Length_ field is set to **4**, which indicates that the _Value_ is 4 bytes long. The first 2 bytes of the Value field correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed short. This means that the Channel I and Q values may be positive or negative.
 
 ![UART payload Type 1 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype1.png)
 
 #### Type 5 - Signal Mean Value
 
-The Signal Mean Value is computed using absolute values as follows:
+The **Signal Mean Value** is computed using absolute values as follows:
 
 1. Calculate the mean of the Channel I signal over a duration of 0.1 seconds.
 2. Calculate the mean of the Channel Q signal over a duration of 0.1 seconds.
@@ -119,7 +119,11 @@ Format-wise, the _Length_ is *2* and so the _Value_ field will be 2 bytes long. 
 
 ![UART payload Type 5 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype5.png)
 
-#### Type 7 - Debug Info
+#### Type 7 - Debug Information
+
+**Debug Information** is simply a debug string of characters with _Length_ from 1 to 32 bytes. The string is not _Null_ terminated. This is used to reply with an "OK" message after a UART command is sent to the MWS Module, or reply with the module firmware version information when the UART command **"ver"** is issued.
+
+![UART payload Type 7 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype7.png)
 
 #### Type 11 - Alarms
 
