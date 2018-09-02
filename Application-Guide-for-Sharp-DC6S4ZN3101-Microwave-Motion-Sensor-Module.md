@@ -68,7 +68,7 @@ The figure below shows the outline dimensions of the Sharp MWS Module DC6S4ZN310
 
 ![MWS module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_outline.png)
 
-The module board has two holes for application mounting. However, note that the back of the module has wiring so if you are installing onto a metal surface, it is necessary to use a resin spacer to prevent contact with the metal surface. The spacer is not required if you are installing onto a resin or ceramic surface. Resin screws are also recommended for application mounting instead of metal screws to avoid interference with the microwave signals. 
+The module board has two holes for application mounting. However, the back of the module has wiring so if you are installing onto a metal surface, it is necessary to use a resin spacer to prevent contact with the metal surface. The spacer is not required if you are installing onto a resin or ceramic surface. Resin screws are also recommended for application mounting instead of metal screws to avoid interference with the microwave signals. 
 
 ### Module Connector
 
