@@ -155,6 +155,10 @@ You can connect the MWS Module directly to your Arduino board without any need f
 
 Alternatively, you can use **Arduino Uno** and communicate with the MWS Module using a **software serial port** instead of Serial1. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) is actually set up to use a software serial port by default (which you can change easily via the provided compilation switch).
 
+![Arduino Circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_circuit.png)
+
+![Arduino Circuit photo](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_circuitphoto.png)
+
 ### Example Serial Monitor output
 
 If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the MWS Module as displayed on the _Arduino Serial Monitor_.
