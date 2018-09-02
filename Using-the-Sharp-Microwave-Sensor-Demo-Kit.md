@@ -43,7 +43,7 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 ![Select the COM port](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokite.png)
 
-5. Click the **Start** button in the top-right corner. You should start seeing microwave signal waveforms displayed in the **MWS Viewer**.
+5. Click the **Start** button in the top-right corner of the MWS Viewer. You should start seeing microwave signal waveforms displayed in the graph area. There are two waveforms corresponding to the sensor's **I and Q channels**.
 
 ![Click the Start button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
 
@@ -51,12 +51,12 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 * The MWS Module DC6S4ZN3101 produces UART output as well as optional digital Hi/Low output.
 * It is of course possible to connect directly to the MWS Module and communicate with it via UART (i.e., instead of using the USB board and a PC). 
-* However, the USB board and the MWS Viewer program is provided for demonstration purposes and also to serve as a development tool.
+* However, the USB board and the MWS Viewer program are provided for demonstration purposes and also to serve as development tools.
 * You can use the MWS Viewer program to monitor the microwave signal waveforms, alarms, alarm thresholds, and even issue UART commands.
 
 ## Monitoring I and Q Channel Waveforms
 
-* The MWS Module outputs waveform signals using two channels: I and Q.
+* The MWS Module outputs waveform signals using two channels: **I** and **Q**.
 * Using the MWS Viewer program, you can monitor the I and Q waveforms as well as communicate with the sensor by using UART commands.
 * Based on the principle of the **Doppler Effect**, the I and Q waves will be out of phase depending on whether a person is approaching or moving away from the sensor. So the phase shift can be used to determine direction of motion.
 * In addition, depending on whether a person is moving closer or further away, the amplitude of the I and Q signals will change. When the mean amplitude exceeds a threshold long enough, an alarm is triggered. The MWS Module has built-in support for thresholds, alarms, and alarm ON/OFF timers in UART mode.
