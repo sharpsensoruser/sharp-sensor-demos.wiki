@@ -145,6 +145,8 @@ Similarly, the first 4 bits of the second byte encode the state of Alarm2. The l
 
 Sending UART commands to the MWS Module is a lot easier than decoding the TX data formats. The commands are simply text values and do not require you to encode sequence numbers or checksums. The table below describes the supported UART commands.
 
+**NOTE**: After sending a command, you must terminate it properly by writing the value 0x0d to the serial port.
+
 ![UART Commands](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_commands.png)
 
 ## See also
