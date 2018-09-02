@@ -99,7 +99,13 @@ Each data packet has a variable-length **Payload**, **Sequence number**, and **C
 
 ![UART data packet format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_datapacket.png)
 
-The **Payload** portion of the data packet further consists of a **Type**, **Length**, and variable-length **Value**. The Value field contains the actual data of importance. There are four types of payloads:
+The **Payload** portion of the data packet further consists of a **Type**, **Length**, and variable-length **Value**. The Value field contains the actual data of importance.
+
+The **Sequence** number in the data packet can be used to check the consistency of the waveform data packets. Sequence numbers cycle through the values from 0 to 127 and continually repeats this cycle. Sequence numbers are only applicable to waveform data and should be equal to zero for all other payload types.
+
+The **Checksum** field in a data packet is calculated by XOR'ing all of the bytes in the _Value_ field, and then XOR'ing the result with 0xff.
+
+Four different types of payloads are supported:
 
 #### Type 1 - Channel I and Q Waveform Data
 
@@ -110,8 +116,6 @@ For **Waveform Data**, the _Length_ field is set to **4**, which indicates that 
 The Channel I and Q waveform data is the same information that is displayed in the graph area of the MWS Viewer program from the [Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit).
 
 By default, the MWS Module does not transmit this information and you must enable it with a UART command. Through UART, you can set the frequency of the waveform data to be 100Hz or 500Hz.
-
-The _Sequence_ number in the data packet can be used to check the consistency of the waveform data packets. Sequence numbers cycle through the values from 0 to 127 and continually repeats this cycle. Sequence numbers are only applicable to waveform data and should be equal to zero for all other payload types.
 
 #### Type 5 - Signal Mean Value
 
@@ -125,11 +129,13 @@ Format-wise, the _Length_ is *2* and so the _Value_ field will be 2 bytes long. 
 
 ![UART payload Type 5 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype5.png)
 
-The _Checksum_ field in a data packet is calculated by XOR'ing all of the bytes in the _Value_ field, and then XOR'ing the result with 0xff.
+
 
 #### Type 7 - Debug Information
 
-**Debug Information** is simply a debug string of characters with _Length_ from 1 to 32 bytes. The string is not _Null_ terminated. This is used to reply with an "OK" message after a UART command is sent to the MWS Module, or reply with the module firmware version information when the UART command **"ver"** is issued.
+**Debug Information** is simply a debug string of characters with _Length_ from 1 to 32 bytes. The string is not _Null_ terminated.
+
+This payload type is used to reply with an "OK" message after a UART command is sent to the MWS Module, or reply with the module firmware version information when the UART command **"ver"** is issued.
 
 ![UART payload Type 7 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype7.png)
 
