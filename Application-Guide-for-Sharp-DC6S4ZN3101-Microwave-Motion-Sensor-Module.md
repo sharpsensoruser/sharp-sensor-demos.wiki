@@ -64,7 +64,7 @@ See [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensorus
 
 ### Module Outline
 
-The figure below shows the outline dimensions of the MWS Module DC6S4ZN3101.
+The figure below shows the outline dimensions of the Sharp MWS Module DC6S4ZN3101.
 
 ![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_outline.png)
 
