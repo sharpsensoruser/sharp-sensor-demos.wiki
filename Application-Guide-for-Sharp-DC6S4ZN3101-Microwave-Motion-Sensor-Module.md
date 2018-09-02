@@ -101,7 +101,7 @@ Each data packet has a variable-length **Payload**, **Sequence number**, and **C
 
 The **Payload** portion of the data packet further consists of a **Type**, **Length**, and variable-length **Value**. The Value field contains the actual data of importance.
 
-The **Sequence** number in the data packet can be used to check the consistency of the waveform data packets. Sequence numbers cycle through the values from 0 to 127 and continually repeats this cycle. Sequence numbers are only applicable to waveform data and should be equal to zero for all other payload types.
+The **Sequence** number in the data packet can be used to check the consistency of Waveform Data packets. Sequence numbers cycle through the values from 0 to 127 and continually repeats this cycle. Sequence numbers are only applicable to waveform data and should be equal to zero for all other payload types.
 
 The **Checksum** field in a data packet is calculated by XOR'ing all of the bytes in the _Value_ field, and then XOR'ing the result with 0xff.
 
