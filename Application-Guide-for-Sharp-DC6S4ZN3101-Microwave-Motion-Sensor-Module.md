@@ -107,6 +107,10 @@ For **Waveform Data**, the _Length_ field is set to **4**, which indicates that 
 
 ![UART payload Type 1 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype1.png)
 
+The Channel I and Q waveform data is the same information that is displayed in the graph area of the MWS Viewer program from [Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit).
+
+By default, the MWS Module does not transmit this information and you must enable it with a UART command. Through UART, you can set the frequency of the waveform data to be 100Hz or 500Hz.
+
 #### Type 5 - Signal Mean Value
 
 The **Signal Mean Value** is computed using absolute values as follows:
