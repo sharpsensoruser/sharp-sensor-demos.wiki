@@ -77,7 +77,13 @@ The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co.
 * Module-side connector: JCTC 11002W90-6P-S-5A-HF
 * Mating connector housing: JCTC 11002H00-6P-HF
 
+The figure and table below shows the pin assignments for the MWS Module.
+
 ![MWS module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_connectorpins.png)
+
+### Field of View
+
+The MWS Module is has a wide detection area of **110 degrees**, which makes it ideal for human presence detection.
 
 ## UART Specification
 
