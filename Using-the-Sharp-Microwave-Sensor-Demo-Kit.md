@@ -65,7 +65,7 @@ If you don't see the COM port, try installing the USB FTDI drivers: http://www.f
 
 ## Thresholds and Alarms
 
-* The MWS Viewer program displays the I and Q signal waveforms.
+* The MWS Viewer program displays the I and Q channel waveforms in the graph area.
 * It also displays 4 alarms (only 1 alarm is audible) corresponding to 4 thresholds.
 * Each threshold corresponds to a mean IQ signal amplitude which in turn corresponds to human motion and distance from the sensor.
 
