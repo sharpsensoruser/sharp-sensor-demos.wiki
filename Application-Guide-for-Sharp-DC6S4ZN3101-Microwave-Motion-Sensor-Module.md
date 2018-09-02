@@ -24,7 +24,7 @@ Sharp's MWS Module is a compact, next-generation model with the following featur
 ### Applications
 * General motion sensing for home and building security
 * Human presence or absence detection
-* Automatic doors opening and closing
+* Automatic door sensors
 * User detection for ATMs and kiosks
 * Automatic control of lighting
 * Washroom facilities automation
