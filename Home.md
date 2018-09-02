@@ -6,12 +6,12 @@ For each sensor, you will find a demo program (sketch) for use with Arduino and 
 
 Everything in this repository is based on information which is already publicly available through various datasheets, specifications, and documents published by Sharp or their suppliers and distributors. I'm basically just summarizing things to help electronics hobbyists, researchers, and engineers get started more efficiently. I'll also be focusing more on the newer sensor models from Sharp.
 
-### Sensors
+## Sensors
+#### PM Dust Sensors
 * Sharp GP2Y1014AU0F Dust Sensor - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-GP2Y1014AU0F-Dust-Sensor) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1014au0f_demo/sharp_gp2y1014au0f_demo.ino)
 * Sharp GP2Y1026AU0F Dust Sensor - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-GP2Y1026AU0F-Dust-Sensor) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo/sharp_gp2y1026au0f_demo.ino)
 * Sharp GP2Y1030AU0F Dust Sensor - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-GP2Y1030AU0F-Dust-Sensor) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo/sharp_gp2y1030au0f_demo.ino)
-
-### Modules
+#### Modules
 * Sharp DC6S4ZN3101 Microwave Sensor Module - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino)
 * Socle MTOF171000C0 TOF Sensor Module - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-MTOF171000C0-Time-of-Flight-Sensor-Module) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000c0_demo/sharp_mtof171000c0_demo.ino)
 
