@@ -4,6 +4,8 @@
 
 Sharp's **Microwave Sensor Demo Kit** is a very good way to get familiar with the capabilities of the [Microwave Sensor (MWS) Module DC6S4ZN3101](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module). You can use it for demonstration purposes or as a development tool to help you when you are coding directly against the sensor's UART specification.
 
+![MWS module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_img.png)
+
 ## Demo Kit contents
 
 The Sharp MWS Module is available as a demo kit consisting of:
