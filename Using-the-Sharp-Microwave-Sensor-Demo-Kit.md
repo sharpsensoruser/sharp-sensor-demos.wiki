@@ -77,11 +77,11 @@ The following table shows the default alarm and threshold settings.
 
 ## Two Modes
 
-The MWS Module actually has two modes of operation. 
+The MWS Module actually has two modes of operation.  The standard mode is UART.
 
 ### UART (TX, RX) Mode
 * 4 kinds of alarms are triggered when corresponding thresholds are exceeded.
-* Each alarm is associated with an ON timer and an OFF timer which determines when the alarm should be raised or turned off. For example, by default, an alarm will be set when the IQ signal mean exceeds the alarm's threshold for a duration of 0.1 seconds (or 100 ms).
+* Each alarm is associated with an ON timer and an OFF timer which determines when the alarm should be raised or turned off. For example, by default, an alarm will be set when the IQ signal mean exceeds the alarm's threshold for a duration of 0.1 seconds (or 100 ms). Likewise, when the IQ signal mean drops below the alarm's threshold for at least 0.1 seconds, the alarm will be turned off. These ON/OFF timer durations are configurable per alarm via UART commands.
 
 ### Comparator Mode
 * An analog voltage signal (0 to 3.3V) is applied to the **COMP_TH** input terminal.
