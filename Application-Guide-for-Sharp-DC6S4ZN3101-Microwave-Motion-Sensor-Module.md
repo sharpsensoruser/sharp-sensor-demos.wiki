@@ -83,7 +83,7 @@ The figure and table below shows the pin assignments for the MWS Module.
 
 ### Field of View
 
-The MWS Module is has a wide detection area of **110 degrees**, which makes it ideal for human presence detection.
+The MWS Module has a wide detection area of **110 degrees**, which makes it ideal for human presence detection.
 
 ## UART Specification
 
@@ -103,11 +103,21 @@ The **Payload** portion of the data packet further consists of a **Type**, **Len
 
 #### Type 1 - Channel I and Q Waveform Data
 
-For Waveform Data, the _Length_ field is set to **4**, which indicates that the _Value_ is 4 bytes long. The first 2 bytes of the Value field correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed short.
+For Waveform Data, the _Length_ field is set to **4**, which indicates that the _Value_ is 4 bytes long. The first 2 bytes of the Value field correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed short. This means that the Channel I and Q values may be positive or negative.
 
 ![UART payload Type 1 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype1.png)
 
 #### Type 5 - Signal Mean Value
+
+The Signal Mean Value is computed using absolute values as follows:
+
+1. Calculate the mean of the Channel I signal over a duration of 0.1 seconds.
+2. Calculate the mean of the Channel Q signal over a duration of 0.1 seconds.
+3. Calculate the Signal Mean Value as the average of the two mean values.
+
+Format-wise, the _Length_ is *2* and so the _Value_ field will be 2 bytes long. The two bytes are encoded as a 16-bit signed short.
+
+![UART payload Type 5 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype5.png)
 
 #### Type 7 - Debug Info
 
