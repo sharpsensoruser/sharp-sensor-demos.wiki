@@ -157,7 +157,17 @@ Alternatively, you can use **Arduino Uno** and communicate with the MWS Module u
 
 ### Example Serial Monitor output
 
-### Demo Issues - Firmware version 0.27
+If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the MWS Module as displayed on the _Arduino Serial Monitor_.
+
+![Serial Monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_monitor.png)
+
+### Demo Issues
+
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) has been coded to Sharp's 2018/06/20 UART specification and MWS Module firmware version 0.27. This firmware version seems to have the issues below:
+
+* The "wave 500" mode basically does not work. Data packet components such as sequence number and checksum are entirely missing.
+* When the "wave 100" mode is enabled, the signal mean value and alarm packets are no longer detected. In addition, the sequence number and checksum components are sometimes missing from the waveform data.
+* The Debug information packets do not have any sequence or checksum component.
 
 ## See also
 
