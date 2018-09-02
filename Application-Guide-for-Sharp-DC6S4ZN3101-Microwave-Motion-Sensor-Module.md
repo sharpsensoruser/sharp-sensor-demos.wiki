@@ -83,13 +83,13 @@ The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co.
 
 ### TX Data Format
 
-The MWS Module will begin transmitting data packets through its TX terminal without any need to send it UART commands (except in the case of I and Q channel waveform values). Each data packet encodes one of the following types of information:
+The MWS Module will begin transmitting **data packets** through its **TX terminal** without any need to send it UART commands (except in the case of I and Q channel waveform values). Each data packet encodes one of the following types of information:
 * I and Q channel waveform values (must be enabled via UART command)
 * Mean IQ signal value
 * Debug output
 * Alarm states
 
-Each data packet has a variable-length payload, sequence, and checksum. 
+Each data packet has a variable-length **payload**, **sequence number**, and **checksum**. 
 
 ![UART data packet format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_datapacket.png)
 
