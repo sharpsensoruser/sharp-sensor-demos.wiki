@@ -107,7 +107,7 @@ For **Waveform Data**, the _Length_ field is set to **4**, which indicates that 
 
 ![UART payload Type 1 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype1.png)
 
-The Channel I and Q waveform data is the same information that is displayed in the graph area of the MWS Viewer program from [Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit).
+The Channel I and Q waveform data is the same information that is displayed in the graph area of the MWS Viewer program from the [Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit).
 
 By default, the MWS Module does not transmit this information and you must enable it with a UART command. Through UART, you can set the frequency of the waveform data to be 100Hz or 500Hz.
 
@@ -130,6 +130,22 @@ Format-wise, the _Length_ is *2* and so the _Value_ field will be 2 bytes long. 
 ![UART payload Type 7 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype7.png)
 
 #### Type 11 - Alarms
+
+The MWS Module is centered around the concept of **threshold detection alarms**. There are four of these alarms which are triggered when the signal mean value exceeds or drops below a certain threshold value for a specific duration of time such as 0.1 seconds. The threshold values and ON/OFF timer durations are configurable per alarm via UART commands.
+
+For **Alarm** payloads, the _Length_ is *2* and so the _Value_ field is 2 bytes long. The first byte encodes the alarm states for **Alarm0** and **Alarm1**. The second byte encodes the alarms states for **Alarm2** and **Alarm3**.
+
+The first 4 bits of the first byte encode the state of Alarm0. This value will be either 0 or 1. The last 4 bits of the first byte encode the state of Alarm1.
+
+Similarly, the first 4 bits of the second byte encode the state of Alarm2. The last 4 bits of the second byte encode the state of Alarm3.
+
+![UART payload Type 11 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype11.png)
+
+### RX Commands
+
+Sending UART commands to the MWS Module is a lot easier than decoding the transmissio data formats. The commands are simply text values and do not require you to encode sequence numbers or checksums. The table below describes the supported UART commands.
+
+![UART Commands](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_commands.png)
 
 ## See also
 
