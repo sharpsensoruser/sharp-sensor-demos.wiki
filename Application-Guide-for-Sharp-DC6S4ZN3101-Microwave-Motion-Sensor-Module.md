@@ -97,7 +97,7 @@ The **Payload** portion of the data packet further consists of a **Type**, **Len
 
 #### Type 1 - Channel I and Q Waveform Data
 
-For Waveform Data, the Length is set to **4**, which indicates that the **Value** is 4 bytes long. The first 2 bytes correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed integer.
+For Waveform Data, the _Length_ field is set to **4**, which indicates that the _Value_ is 4 bytes long. The first 2 bytes of the Value field correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed short.
 
 ![UART payload Type 1 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype1.png)
 
