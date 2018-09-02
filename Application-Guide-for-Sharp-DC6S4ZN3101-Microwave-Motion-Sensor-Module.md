@@ -56,7 +56,7 @@ The Sharp MWS Module is available as a demo kit consisting of:
 
 Sharp's MWS Demo Kit is a very good way to get familiar with the capabilities of the sensor module. You can use it for demonstration purposes or as a development tool to help you when you are coding directly against the UART specification.
 
-![Click the Start button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
+![MWS Viewer program](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
 
 See [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit) for more details.
 
@@ -66,7 +66,7 @@ See [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensorus
 
 The figure below shows the outline dimensions of the Sharp MWS Module DC6S4ZN3101.
 
-![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_outline.png)
+![MWS module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_outline.png)
 
 The module board has two holes for application mounting. However, note that the back of the module has wiring so if you are installing onto a metal surface, it is necessary to use a resin spacer to prevent contact with the metal surface. The spacer is not required if you are installing onto a resin or ceramic surface. Resin screws are recommended for application mounting instead of metal screws to avoid interference with the microwave signals. 
 
@@ -77,7 +77,21 @@ The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co.
 * Module-side connector: JCTC 11002W90-6P-S-5A-HF
 * Mating connector housing: JCTC 11002H00-6P-HF
 
-![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_connectorpins.png)
+![MWS module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_connectorpins.png)
+
+## UART Specification
+
+### TX Data Format
+
+The MWS Module will begin transmitting data packets through its TX terminal without any need to send it UART commands (except in the case of I and Q channel waveform values). Each data packet encodes one of the following types of information:
+* I and Q channel waveform values (must be enabled via UART command)
+* Mean IQ signal value
+* Debug output
+* Alarm states
+
+Each data packet has a variable-length payload, sequence, and checksum. 
+
+![UART data packet format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_datapacket.png)
 
 ## See also
 
