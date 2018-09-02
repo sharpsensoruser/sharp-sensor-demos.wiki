@@ -151,9 +151,9 @@ Sending UART commands to the MWS Module is a lot easier than decoding the TX dat
 
 ## Using the MWS Module with Arduino
 
-You can connect the MWS Module directly to your Arduino board without any need for external circuitry. The circuit figure below shows how to connect to Arduino Mega 2560. In this case, the regular hardware serial port is used to display output to the Arduino Serial Monitor. The hardware **Serial1** port is used for the actual communication with the MWS Module.
+You can connect the MWS Module directly to your Arduino board without any need for external circuitry. The circuit figure below shows how to connect to **Arduino Mega 2560**. In this case, the regular hardware serial port is used to display output to the Arduino Serial Monitor. The hardware **Serial1** port is used for the actual communication with the MWS Module.
 
-Alternatively, you can use Arduino Uno and communicate with the MWS Module using a **software serial port** instead of Serial1. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) is set up to use a software serial port by default (which you can change easily via the provided compilation switch).
+Alternatively, you can use **Arduino Uno** and communicate with the MWS Module using a **software serial port** instead of Serial1. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) is set up to use a software serial port by default (which you can change easily via the provided compilation switch).
 
 ## See also
 
