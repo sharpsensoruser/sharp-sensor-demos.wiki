@@ -85,7 +85,7 @@ The MWS Module actually has two modes of operation.  The standard mode is UART.
 
 ### Comparator Mode
 * An analog voltage signal (0 to 3.3V) is applied to the **COMP_TH** input terminal.
-* This is compared against the I/Q signal average.
+* This is compared against the IQ signal average.
 * The result is output to the **COMP_OUT** terminal as a digital Hi/Low signal.
 
 ## See also
