@@ -54,10 +54,6 @@ The Sharp MWS Module is available as a demo kit consisting of:
 2. UART-to-USB converter board which connects the MWS Module to a Windows PC
 3. Demo Software (consisting of a PC Waveform Viewer program)
 
-Also required is a **Mini USB Type B cable** for connecting the USB board to your Windows PC. This cable is _not included_ in the demo kit, and your Windows PC must be running **Windows 7 or higher** (Windows XP will not work). If you have a Mac, look into dual-boot options or try using virtual machine software such as _Parallels Desktop_.
-
-![Sharp MWS Demo Kit contents](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokita.png)
-
 Sharp's MWS Demo Kit is a very good way to get familiar with the capabilities of the sensor module. You can use it for demonstration purposes or as a development tool to help you when you are coding directly against the UART specification.
 
 ![Click the Start button](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_demokitf.png)
