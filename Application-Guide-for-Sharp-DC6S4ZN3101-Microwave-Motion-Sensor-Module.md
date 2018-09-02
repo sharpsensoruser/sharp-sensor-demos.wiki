@@ -9,7 +9,7 @@ _DC6S4ZN3101 is currently available as a demo kit for evaluation and is schedule
 
 ### Features
 
-Sharp's MWS module is a compact, next-generation model with the following features:
+Sharp's MWS Module is a compact, next-generation model with the following features:
 
 * Operating frequency of 24GHz-ISM-Band
 * Supply voltage is 3.3V
