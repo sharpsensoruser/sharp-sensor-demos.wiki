@@ -103,7 +103,7 @@ The **Payload** portion of the data packet further consists of a **Type**, **Len
 
 The **Sequence** number in the data packet can be used to check the consistency of Waveform Data packets. Sequence numbers cycle through the values from 0 to 127 for waveform data and should be equal to zero for all other payload types.
 
-The **Checksum** field in a data packet is calculated by XOR'ing all of the bytes in the _Value_ field, and then XOR'ing the result with 0xff.
+The **Checksum** field in a data packet is calculated by XOR'ing all of the bytes in the _Value_ field, and then XOR'ing the result with 0xff. See the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) for the checksum calculation details.
 
 Four different types of payloads are supported:
 
@@ -128,8 +128,6 @@ The **Signal Mean Value** is computed using absolute values as follows:
 Format-wise, the _Length_ is *2* and so the _Value_ field will be 2 bytes long. The two bytes are encoded as a 16-bit signed short.
 
 ![UART payload Type 5 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype5.png)
-
-
 
 #### Type 7 - Debug Information
 
