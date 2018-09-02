@@ -89,9 +89,23 @@ The MWS Module will begin transmitting **data packets** through its **TX termina
 * Debug output
 * Alarm states
 
-Each data packet has a variable-length **payload**, **sequence number**, and **checksum**. 
+Each data packet has a variable-length **Payload**, **Sequence number**, and **Checksum**. 
 
 ![UART data packet format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_datapacket.png)
+
+The **Payload** portion of the data packet further consists of a **Type**, **Length**, and variable-length **Value**. The Value field contains the actual data of importance. There are four types of payloads:
+
+#### Type 1 - Channel I and Q Waveform Data
+
+For Waveform Data, the Length is set to **4**, which indicates that the **Value** is 4 bytes long. The first 2 bytes correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed integer.
+
+![UART payload Type 1 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype1.png)
+
+#### Type 5 - Signal Mean Value
+
+#### Type 7 - Debug Info
+
+#### Type 11 - Alarms
 
 ## See also
 
