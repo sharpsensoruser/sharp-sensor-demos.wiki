@@ -44,7 +44,7 @@ Although microwave sensors are a relatively new technology, microwaves are actua
 
 Passive Infra-Red (**PIR**) or pyroelectric sensors are commonly used for motion detection. Instead of directly replacing PIR sensors, you would want to use microwave sensors in applications and scenarios that can take advantage of their strengths, such as good resistance to environmental effects and the ability to be completely hidden within a resin case without the need for a cover or hole.
 
-Microwave sensors are also more sensitive to human motion. They can detect minute body motion or movements at distances of a few metres, leading to the possibility of unique applications beyond security monitoring.
+Microwave sensors are also more sensitive to human motion. They can detect minute body motion or movements at distances of a few meters, leading to the possibility of unique applications beyond security monitoring.
 
 ![Compare PIR with MWS](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_compare.png)
 
