@@ -121,7 +121,7 @@ By default, the MWS Module does not transmit this waveform data and you must ena
 
 #### Type 5 - Signal Mean Value
 
-The **Signal Mean Value** is computed using absolute values as follows:
+The **Signal Mean Value** represents the mean IQ signal value over a certain period of time. It is computed using absolute values as follows:
 
 1. Calculate the mean of the Channel I signal over a duration of 0.1 seconds.
 2. Calculate the mean of the Channel Q signal over a duration of 0.1 seconds.
