@@ -135,7 +135,7 @@ Format-wise, the _Length_ is *2* and so the _Value_ field will be 2 bytes long. 
 
 **Debug Information** is simply a debug string of characters with _Length_ from 1 to 32 bytes. The string is not _Null_ terminated.
 
-This payload type is used to reply with an "OK" message after a UART command is sent to the MWS Module, or reply with the module firmware version information when the UART command **"ver"** is issued.
+This payload type is used to report error or status messages such as "OK" after a UART command is sent to the MWS Module. It is also used to display the module firmware version information when the UART command **"ver"** is issued.
 
 ![UART payload Type 7 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype7.png)
 
