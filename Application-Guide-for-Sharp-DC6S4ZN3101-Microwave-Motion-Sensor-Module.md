@@ -111,13 +111,13 @@ Four different types of payloads are supported:
 
 #### Type 1 - Channel I and Q Waveform Data
 
-For **Waveform Data**, the _Length_ field is set to **4**, which indicates that the _Value_ is 4 bytes long. The first 2 bytes of the Value field correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed short. This means that the Channel I and Q values may be positive or negative.
+The Channel I and Q Waveform Data is the same information that is displayed in the graph area of the MWS Viewer program from the [Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit).
+
+For this type of payload, the _Length_ field is set to **4**, which indicates that the _Value_ is 4 bytes long. The first 2 bytes of the Value field correspond to Channel I, and the last 2 bytes are for Channel Q. Each pair of bytes is encoded as a 16-bit signed short. This means that the Channel I and Q values may be positive or negative.
 
 ![UART payload Type 1 format](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_uart_payloadtype1.png)
 
-The Channel I and Q waveform data is the same information that is displayed in the graph area of the MWS Viewer program from the [Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit).
-
-By default, the MWS Module does not transmit this information and you must enable it with a UART command. Through UART, you can set the frequency of the waveform data to be 100Hz or 500Hz.
+By default, the MWS Module does not transmit this waveform data and you must enable it with a UART command. Through UART, you can set the frequency of the waveform data to be 100Hz or 500Hz.
 
 #### Type 5 - Signal Mean Value
 
