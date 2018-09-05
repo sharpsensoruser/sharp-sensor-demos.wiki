@@ -143,7 +143,7 @@ This payload type is used to reply with an "OK" message after a UART command is 
 
 The MWS Module is centered around the concept of **threshold detection alarms**. There are four of these alarms which are triggered when the signal mean value exceeds or drops below a certain threshold value for a specific duration of time such as 0.1 seconds. The threshold values and ON/OFF timer durations are configurable per alarm via UART commands.
 
-For **Alarm** payloads, the _Length_ is *2* and so the _Value_ field is 2 bytes long. The first byte encodes the alarm states for **Alarm0** and **Alarm1**. The second byte encodes the alarms states for **Alarm2** and **Alarm3**.
+For **Alarm** payloads, the _Length_ is *2* and so the _Value_ field is 2 bytes long. The first byte encodes the alarm states for **Alarm0** and **Alarm1**. The second byte encodes the alarm states for **Alarm2** and **Alarm3**.
 
 The first 4 bits of the first byte encode the state of Alarm0. This value will be either 0 or 1. The last 4 bits of the first byte encode the state of Alarm1.
 
