@@ -15,7 +15,7 @@ GP2Y0AF15 series sensors are an alternative to the popular GP2Y0A51SK0F model (2
 
 ## How do Sharp distance measuring sensors work?
 
-Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0AF15X use **PSD** (Position Sensitive Detector) technology to determine the distance to an object. This type of sensor emits an **IR** (Infra-Red) beam of light which reflects off a target object and is received back at the sensor's PSD. The reflected light is received at a different location on the PSD depending on the distance to the target. These locations on the PSD correspond to different current and output voltage values which can then be used to compute the distance.
+Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0AF15X use **PSD** (Position Sensitive Detector) technology to determine the distance to an object. This type of sensor emits an **IR** (Infra-Red) beam of light which reflects off a target object and is received back at the sensor's PSD. The reflected light is detected at a different location on the PSD depending on the distance to the target. These locations on the PSD correspond to different current and output voltage values which can then be used to compute the distance.
 
 ![Sharp DMS principles of operation](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_principles.png)
 
