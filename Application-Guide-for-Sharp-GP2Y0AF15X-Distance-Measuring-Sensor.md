@@ -3,11 +3,15 @@
 **WORK IN PROGRESS**
 
 ## Overview
-**GP2Y0AF15X** is the newest addition to Sharp's lineup of compact, connector-based Distance Measuring Sensors (**DMS**) which is rated for short distances from **1.5cm to 15cm**. Typical applications include obstacle/step detection for robot vacuum cleaners, automatic soap dispensers, coffee machines, and consumer/toy robotics.
+**GP2Y0AF15X** is the newest addition to Sharp's lineup of compact, analog output Distance Measuring Sensors (**DMS**) which is rated for short distances from **1.5cm to 15cm**. Typical applications include obstacle/step detection for robot vacuum cleaners, automatic soap dispensers, coffee machines, and consumer/toy robotics.
 
 ![Sharp GP2Y0AF15X image](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_img.png)
 
 There are actually several models in the GP2Y0AF15 series, all of which are essentially the same sensor but with different mounting conditions and connector orientations. 
+
+![Sharp GP2Y0AF15X series comparison](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_series_compare.png)
+
+GP2Y0AF15 series sensors are an alternative to the popular GP2Y0A51SK0F model (2cm to 15cm). You might also consider GP2Y0AF15 series as an option against laser-based, I2C proximity sensors which may suffer from performance problems and require significant optical design and calibration effort. 
 
 ## See also
 * [DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
