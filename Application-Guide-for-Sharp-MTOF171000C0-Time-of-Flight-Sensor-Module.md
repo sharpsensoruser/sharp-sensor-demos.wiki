@@ -52,7 +52,7 @@ MTOF171000C0 uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. L
 
 ![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_connectorpins.png)
 
-Pins 5 and 6 are for I2C communication which is not described in this guide. You can find more information about the I2C interface from the [MTOF171000C0 Application Note](http://www.socle-tech.com/doc/IC%20Channel%20Product/ToF%20Module%20MTOF171000C0%20Application%20Notes.pdf).
+Pins 5 and 6 are for **I2C** communication which is not described in this guide. By default, only the UART interface is enabled. I2C support must be enabled via firmware update. You can find more information about the I2C interface from the [MTOF171000C0 Application Note](http://www.socle-tech.com/doc/IC%20Channel%20Product/ToF%20Module%20MTOF171000C0%20Application%20Notes.pdf).
 
 ### Field of View (FOV)
 
