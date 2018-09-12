@@ -36,5 +36,7 @@ Sharp GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology C
 
 Connect the GP2Y0AF15X sensor to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
 
+![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_circuit.png)
+
 ## See also
 * [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
