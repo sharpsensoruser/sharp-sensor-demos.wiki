@@ -54,7 +54,7 @@ Since the GP2Y0AF15X sensor only outputs a voltage value, it is necessary to per
 
 The GP2Y0AF15X sensor is only rated for distances between **1.5cm and 15cm**. Therefore, we can ignore the portions of the graph beyond those distances. The remaining graph looks like a reciprocal function of the form: **y = a/x + b**, where 'a' and 'b' are fixed coefficients that we want to determine, 'x' is the distance in mm, and 'y' is the output voltage in Volts. From the graph, I picked out two points I can use to determine the coefficients: (30mm, 1.84V) and (150mm, 0.39V). This gives me two linear equations in two variables. Using an online calculator, I determined that **a = 54.375** and **b = 0.0275**. These are the values I used in the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y0af15x_demo/sharp_gp2y0af15x_demo.ino).
 
-The graph from Sharp is just an example based on using a white paper target with a 90% reflectance ratio. For your own application, you'll probably want to make your own measurements and customize the distance calibration as needed. In the demo, I used an equation approach but you could also just store a bunch of points and use interpolation instead to derive the distance.
+The graph from Sharp is just an example based on using a white paper target with a 90% reflectance ratio. For your own application, you'll probably want to take your own measurements and customize the distance calibration as needed. In the demo, I used an equation approach but you could also just store a bunch of points and use interpolation instead to derive the distance.
 
 ### Example Serial Monitor Output
 
