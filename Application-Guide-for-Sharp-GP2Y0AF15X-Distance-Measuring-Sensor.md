@@ -1,6 +1,6 @@
 # Application Guide for Sharp GP2Y0AF15X Distance Measuring Sensor
 
-**WORK IN PROGRESS**
+*** **WORK IN PROGRESS** ***
 
 ## Overview
 **GP2Y0AF15X** is the newest addition to Sharp's lineup of compact, analog output Distance Measuring Sensors (**DMS**) which is rated for short distances from **1.5cm to 15cm**. Typical applications include obstacle/step detection for robot vacuum cleaners, automatic soap dispensers, coffee machines, and consumer/toy robotics.
@@ -11,7 +11,7 @@ There are actually several models in the GP2Y0AF15 series, all of which are esse
 
 ![Sharp GP2Y0AF15X series comparison](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_series_compare.png)
 
-GP2Y0AF15 series sensors are an alternative to the popular GP2Y0A51SK0F model (2cm to 15cm). You might also consider GP2Y0AF15 series as an option against laser-based, I2C proximity sensors which may suffer from performance problems and require significant optical design and calibration effort. 
+GP2Y0AF15 series sensors are an alternative to the popular GP2Y0A51SK0F model (2cm to 15cm). You might also consider GP2Y0AF15 series as an option against laser-based, I2C proximity sensors which usually require significant effort for the optical design and calibration/performance tuning. 
 
 ## How do Sharp distance measuring sensors work?
 
@@ -19,5 +19,14 @@ Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0AF15X use **PSD*
 
 ![Sharp DMS principles of operation](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_principles.png)
 
+## Sharp GP2Y0AF15X Connector Cable
+
+GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
+
+* Module-side connector: JCTC 11501W90-3P-1
+* Mating connector housing: JCTC 11501H00-3P
+
+![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_connectorpins.png)
+
 ## See also
-* [DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
+* [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
