@@ -12,7 +12,9 @@ Everything in this repository is based on information which is already publicly 
 * Sharp GP2Y1026AU0F Dust Sensor - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-GP2Y1026AU0F-Dust-Sensor) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1026au0f_demo/sharp_gp2y1026au0f_demo.ino)
 * Sharp GP2Y1030AU0F Dust Sensor - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-GP2Y1030AU0F-Dust-Sensor) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1030au0f_demo/sharp_gp2y1030au0f_demo.ino)
 
-## Sensor Modules
+## Modules
+* A1DU5P2CP005B VOCs Sensor Module (TVOC, CO2, Formaldehyde, Ethanol) - _Coming Soon_
+* ENS210 Humidity Sensor Module (RH, Temperature) - _Coming Soon_
 * DC6S4ZN3101 Microwave Motion Sensor Module - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-DC6S4ZN3101-Microwave-Motion-Sensor-Module) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino)
 * MTOF171000C0 Time-of-Flight Sensor Module - [Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-MTOF171000C0-Time-of-Flight-Sensor-Module) | [Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000c0_demo/sharp_mtof171000c0_demo.ino)
 
