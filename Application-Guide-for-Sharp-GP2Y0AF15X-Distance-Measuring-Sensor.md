@@ -42,6 +42,16 @@ The corresponding [demo source code](https://github.com/sharpsensoruser/sharp-se
 
 ![Arduino circuit photo](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_circuitphoto.png)
 
+When power is applied to the GP2Y0AF15X sensor, it is necessary to wait until the first measurement is completed before starting to read the output voltage from the sensor. Below is the timing chart from the GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) which shows that it takes at least 16.5ms + 3.7ms + 5.0ms = 25.2ms before the output becomes stable.
+
+![Timing chart](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_timing.png)
+
+### Calculating distance from output voltage
+
+Since the GP2Y0AF15X sensor only outputs a voltage value, it is necessary to perform some calculations/calibration in order to determine the actual distance (in millimeters or mm). The GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) provides an example graph which can be used to derive an equation for calculating distance from a voltage. The graph plots output voltage (V) on the Y-axis and distance (mm) on the X-axis.
+
+![Distance graph](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_graph.png)
+
 ### Example Serial Monitor Output
 
 If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y0AF15X sensor as displayed on the Arduino Serial Monitor.
