@@ -23,6 +23,7 @@ Everything in this repository is based on information which is already publicly 
 |MTOF171000C0|Time-of-Flight Sensor Module|[Application Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Sharp-MTOF171000C0-Time-of-Flight-Sensor-Module)|[Demo Source Code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000c0_demo/sharp_mtof171000c0_demo.ino)|
 
 ## Coming Soon
+
 | Part Number | Description |
 |-------------|-------------|
 |A1DU5P2CP005B|VOCs Sensor Module (TVOC, CO2, Formaldehyde, Ethanol)|
