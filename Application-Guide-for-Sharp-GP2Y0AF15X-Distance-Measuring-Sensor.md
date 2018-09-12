@@ -42,7 +42,7 @@ The corresponding [demo source code](https://github.com/sharpsensoruser/sharp-se
 
 ### Sensor timing chart
 
-When power is applied to the GP2Y0AF15X sensor, it is necessary to wait until the first measurement is completed before starting to read the output voltage from the sensor. Below is the timing chart from the GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) which shows that it takes at least 16.5ms + 3.7ms + 5.0ms = 25.2ms before the output becomes stable.
+When power is applied to the GP2Y0AF15X sensor, it is necessary to wait until the first measurement is completed before starting to read the output voltage from the sensor. Below is the timing chart from the GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) which shows that it takes at least 16.5ms + 3.7ms + 5.0ms = **25.2ms** before the output becomes stable.
 
 ![Timing chart](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_timing.png)
 
