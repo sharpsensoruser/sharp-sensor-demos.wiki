@@ -1,7 +1,5 @@
 # Application Guide for Sharp GP2Y0AF15X Distance Measuring Sensor
 
-*** **WORK IN PROGRESS** ***
-
 ## Overview
 **GP2Y0AF15X** is the newest addition to Sharp's lineup of compact, analog output Distance Measuring Sensors (**DMS**) which is rated for short distances from **1.5cm to 15cm**. Typical applications include obstacle/step detection for robot vacuum cleaners, automatic soap dispensers, coffee machines, and consumer/toy robotics.
 
@@ -42,6 +40,8 @@ The corresponding [demo source code](https://github.com/sharpsensoruser/sharp-se
 
 ![Arduino circuit photo](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_circuitphoto.png)
 
+### Sensor timing chart
+
 When power is applied to the GP2Y0AF15X sensor, it is necessary to wait until the first measurement is completed before starting to read the output voltage from the sensor. Below is the timing chart from the GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) which shows that it takes at least 16.5ms + 3.7ms + 5.0ms = 25.2ms before the output becomes stable.
 
 ![Timing chart](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_timing.png)
@@ -51,6 +51,8 @@ When power is applied to the GP2Y0AF15X sensor, it is necessary to wait until th
 Since the GP2Y0AF15X sensor only outputs a voltage value, it is necessary to perform some calculations/calibration in order to determine the actual distance (in millimeters or mm). The GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) provides an example graph which can be used to derive an equation for calculating distance from a voltage. The graph plots output voltage (V) on the Y-axis and distance (mm) on the X-axis.
 
 ![Distance graph](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_graph.png)
+
+The GP2Y0AF15X sensor is only rated for distances between 1.5cm and 15cm. Therefore, we can ignore the portions of the graph beyond those distances. The remaining graph looks like a reciprocal function of the form: y = a/x + b, where 'a' and 'b' are coefficients that we want to determine, 'x' is the distance in mm, and 'y' is the output voltage in Volts.
 
 ### Example Serial Monitor Output
 
