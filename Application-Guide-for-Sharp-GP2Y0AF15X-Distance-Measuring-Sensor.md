@@ -21,7 +21,7 @@ Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0AF15X use **PSD*
 
 Sharp GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
 
-* Module-side connector: JCTC 11501W90-3P-1
+* Sensor-side connector: JCTC 11501W90-3P-1
 * Mating connector housing: JCTC 11501H00-3P
 
 ![GP2Y0AF15X connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_connectorpins.png)
