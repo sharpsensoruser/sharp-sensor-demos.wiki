@@ -48,7 +48,7 @@ When power is applied to the GP2Y0AF15X sensor, it is necessary to wait until th
 
 ### Calculating distance from output voltage
 
-Since the GP2Y0AF15X sensor only outputs a voltage value, it is necessary to perform some calculations/calibration in order to determine the actual distance (in millimeters or mm). The GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) provides an example graph which can be used to derive an equation for calculating distance from voltage. The graph plots output voltage (V) on the Y-axis and distance (mm) on the X-axis.
+Since the GP2Y0AF15X sensor only outputs a voltage value, it is necessary to perform some calculations/calibration in order to determine the actual distance (in millimeters or mm). The GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) provides an example graph which can be used to derive an equation for calculating distance from voltage. The graph plots **output voltage (V)** on the Y-axis versus **distance (mm)** on the X-axis.
 
 ![Distance graph](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_graph.png)
 
