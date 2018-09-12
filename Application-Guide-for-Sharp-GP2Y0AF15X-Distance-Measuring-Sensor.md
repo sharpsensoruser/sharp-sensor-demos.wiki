@@ -63,5 +63,5 @@ If you are switching between different Arduino boards, make sure you go to the A
 ![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_monitor.png)
 
 ## See also
-* Sharp GP2Y0AF15 series specifications: [GP2Y0AF15Q](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15Q.pdf) | [GP2Y0AF15R](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15R.pdf) | [GP2Y0AF15X](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) | [GP2Y0AF15Y](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15Y.pdf)
+* Sharp GP2Y0AF15 specifications: [GP2Y0AF15Q](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15Q.pdf) | [GP2Y0AF15R](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15R.pdf) | [GP2Y0AF15X](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) | [GP2Y0AF15Y](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15Y.pdf)
 * [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
