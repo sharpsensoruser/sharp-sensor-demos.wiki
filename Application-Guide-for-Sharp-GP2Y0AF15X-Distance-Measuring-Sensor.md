@@ -19,14 +19,20 @@ Sharp's **DMS** (Distance Measuring Sensor) models such as GP2Y0AF15X use **PSD*
 
 ![Sharp DMS principles of operation](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_principles.png)
 
-## Sharp GP2Y0AF15X connector cable
+## GP2Y0AF15X connector cable
 
-GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
+Sharp GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
 
 * Module-side connector: JCTC 11501W90-3P-1
 * Mating connector housing: JCTC 11501H00-3P
 
 ![GP2Y0AF15X connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_connectorpins.png)
+
+## Using GP2Y0AF15X with Arduino
+
+### Arduino Circuit
+
+Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
 
 ## See also
 * [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
