@@ -32,7 +32,7 @@ Sharp GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology C
 
 ### Arduino Circuit
 
-Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
+Connect the GP2Y0AF15X sensor to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
 
 ## See also
 * [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
