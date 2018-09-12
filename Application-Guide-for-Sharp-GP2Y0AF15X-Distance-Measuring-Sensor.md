@@ -26,7 +26,7 @@ GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology Co. Ltd
 * Module-side connector: JCTC 11501W90-3P-1
 * Mating connector housing: JCTC 11501H00-3P
 
-![TOF module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_connectorpins.png)
+![GP2Y0AF15X connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_connectorpins.png)
 
 ## See also
 * [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
