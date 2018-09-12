@@ -28,6 +28,8 @@ Sharp GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology C
 
 ![GP2Y0AF15X connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_connectorpins.png)
 
+**Note:** _Previous models of GP2Y0AF15 series used JST B3B-ZR connectors. So if you have old JST connector cables, they may still work with newer production models of these sensors which now use JCTC connectors. This is because JCTC usually guarantees compatibility with JST for these types of connector changes._
+ 
 ## Using GP2Y0AF15X with Arduino
 
 ### Arduino Circuit
