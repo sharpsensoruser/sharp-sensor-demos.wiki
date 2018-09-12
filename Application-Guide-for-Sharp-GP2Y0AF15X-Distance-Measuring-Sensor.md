@@ -38,5 +38,13 @@ Connect the GP2Y0AF15X sensor to your Arduino board as shown in the figure below
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_circuit.png)
 
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y0af15x_demo/sharp_gp2y0af15x_demo.ino) shows how to read the output voltage values from the sensor, convert it to a distance in millimeters, and then display the values using the Serial Monitor.
+
+### Example Serial Monitor Output
+
+If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y0AF15X sensor as displayed on the Arduino Serial Monitor.
+
+![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_monitor.png)
+
 ## See also
 * [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
