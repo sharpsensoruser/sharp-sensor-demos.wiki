@@ -68,7 +68,7 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 You can adjust the **Voc** and **K** values in the source code so that your results correlate better against more accurate reference equipment such as a TSI DustTrak II Monitor.
 
-In the end, what you have is the ***total dust density***. This total includes the concentrations of 1 micron particles, 2.5 micron particles, 10 micron particles, etc. In practice though, when the total dust density/concentration reads very high, such as in the presence of cigarette smoke, most of the detected concentration is due to **PM2.5** particles anyways.
+In the end, what you have is the ***total dust density***. This total includes the concentrations of 1 micron particles, 2.5 micron particles, 10 micron particles, etc. In practice though, when the total dust density/concentration reads very high, such as in the presence of cigarette smoke, most of the detected concentration is due to **PM2.5** particles anyways (_PM2.5 means particles with size < 2.5um_).
 
 ### Example Serial Monitor output
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1014AU0F dust sensor as displayed on the Arduino Serial Monitor.
