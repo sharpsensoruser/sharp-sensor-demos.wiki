@@ -13,6 +13,8 @@ Sharp dust sensors operate on the principle of **light scattering**. A photo-det
 ## Comparing GP2Y1010AU0F and GP2Y1026AU0F 
 ![compare GP2Y1010AU0F and GP2Y1026AU0F](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_comparespec.png)
 
+Both dust sensor models measure the ***total dust density***. This total includes the concentrations of 1 micron particles, 2.5 micron particles, 10 micron particles, etc. In practice though, when the total dust density or concentration reads very high, such as in the presence of cigarette smoke, most of the detected concentration is due to **PM2.5** particles anyways (_PM2.5 means particles with size less than 2.5um_).
+
 You can find the detailed specifications for both dust sensor models [here](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php).
 
 ## Airflow design considerations
@@ -41,7 +43,7 @@ The GP2Y1026AU0F dust sensor outputs 1 byte every **10ms** through its TxD termi
 
 ![data frame](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1026au0f_dataframe.png)
 
-Thus it takes 70ms to output a data frame which is equivalent to **14** frames per second. However, the dust sensor MCU applies **averaging** to the data readings in order to reduce noise and so the output voltage values only change about **once per second**. This means that you will see a lot of consecutive frames with an identical set of bytes (and voltage).
+Thus it takes 70ms to output a data frame which is equivalent to **14** frames per second. However, the dust sensor MCU applies **averaging** internally to the data readings in order to reduce noise and so the output voltage values only change about **once per second**. This means that you will see a lot of consecutive frames with an identical set of bytes (and voltage).
 
 Note that the **checksum** is computed by summing the four voltage components and then taking the lower 8 bits of the sum.
 
@@ -53,8 +55,6 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 For practical applications, you should determine a suitable value for the coefficient yourself by measuring different dust density levels and comparing the results against higher accuracy reference equipment such as a TSI DustTrak II Monitor. For example, on a graph, plot output voltage from the sensor on the Y axis versus dust density on the X axis which you measure simultaneously using a reference dust monitor. Then calculate the coefficient based on the slope of the graph. The coefficient will be different depending on the reference dust monitor used and the type of particulate matter you are testing with.
 
-In the end, what you get from the Sharp sensor is the ***total dust density*** (averaged over a number of samples internally by the sensor MCU). This total includes the concentrations of 1 micron particles, 2.5 micron particles, 10 micron particles, etc. In practice though, when the total dust density or concentration reads very high, such as in the presence of cigarette smoke, most of the detected concentration is due to **PM2.5** particles anyways (_PM2.5 means particles with size less than 2.5um_).
-
 ### Example Serial Monitor output
 If you are switching between different Arduino boards, make sure you go to the **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the GP2Y1026AU0F dust sensor as displayed on the Arduino Serial Monitor.
 
@@ -64,6 +64,7 @@ If you are switching between different Arduino boards, make sure you go to the *
 * [Sharp GP2Y1026AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1026AU0F%20SPECIFICATION.pdf)
 * [Sharp GP2Y1010AU0F Application Note](http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf)
 * [Sharp Dust Sensors Lineup](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php)
+* [PM2.5 Monitor with Portable Battery](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78/quick-solution.html) (search for PM2.5)
 * [Investigating the Use of Commodity Dust Sensors
 for the Embedded Measurement
 of Particulate Matter](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.448.6904&rep=rep1&type=pdf)
