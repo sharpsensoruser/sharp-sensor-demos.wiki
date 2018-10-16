@@ -56,6 +56,30 @@ The key connections to note are:
 * The dust sensor **LED** terminal is connected to Arduino digital **pin 7** which will be used to pulse the sensor LED on or off.
 * The dust sensor **Vo** terminal is connected to Arduino analog input **pin A5** which will be used to read the output voltage from the sensor.
 
+### Sensor Calibration
+
+The GP2Y1014AU0F sensor outputs a voltage reading which varies linearly with PM/dust density. It is necessary to apply a bit of calibration to convert these output voltages to the desired PM/dust density values in units of ug/m3. There are two aspects to this calibration as described below.
+
+#### Offset Correction
+
+Even in a perfectly clean, zero dust environment, the GP2Y1014AU0F sensor will output a non-zero voltage value which is called **Voc**. This behavior is actually useful because you can easily tell whether the sensor is working or not. The GP2Y1014AU0F [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y1014AU0F.pdf) states that the typical value of Voc is **0.6 Volts**. You can see this offset from a graph of Output voltage (V) versus Dust density (ug/m3) for this sensor (see Y-intercept).
+
+![Output voltage versus dust density](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_graph.png)
+
+Offset correction, therefore, involves determining this Voc value, and subtracting it from the uncorrected voltage reading from the sensor. However, determining Voc manually for every dust sensor on a production line may not be practical. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1014au0f_demo/sharp_gp2y1014au0f_demo.ino) shows a simple solution to this problem by hardcoding the typical value of 0.6 Volts initially. Then during runtime, the Voc value is updated dynamically whenever a lower output voltage is sensed.
+
+#### Scalar Coefficient
+
+From the Output voltage versus Dust density graph, you can see that the response of the sensor is linear between roughly 0 ug/m3 and 500 ug/m3. By determining the slope of this graph, you get a **scalar coefficient** value which can be used to calculate **dust density**. In other words, the calibration steps are:
+
+1. Apply offset correction to the output voltage reading.
+2. Multiply the voltage by the scalar coefficient to get dust density.
+
+The graph from the specification is just an example. Part of the calibration process then is to determine your own Output voltage versus Dust density graph by using a reference dust monitor. For example, choose a reference type of particulate matter to test, such as cigarette smoke, and then record two or more dust density readings reported by a highly accurate dust monitor such as a TSI DustTrak II Monitor. There are also some inexpensive monitors you can compare against such as Temptop P200. On a graph, plot the offset-corrected voltages from the Sharp sensor on the Y-axis, and the dust density readings from the reference monitor on the X-axis. From high school math, you know that at least two points are needed to determine the slope of the graph. If you have more than two points, you can use any number of online linear regression tools to calculate the line of best fit. The slope of the graph is the scalar coefficient for converting voltage to dust density.
+
+Sharp's [documentation for the GP2Y1010AU0F dust sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/docs/Sharp%20GP2Y1010AU0F%20-%20Dust%20Density%20Conversion.pdf) (which is very similar to GP2Y1014AU0F) 
+
+
 ### Arduino Sketch (demo source code)
 
 The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1014au0f_demo/sharp_gp2y1014au0f_demo.ino) shows how to:
