@@ -110,7 +110,7 @@ Sharp's [documentation](https://github.com/sharpsensoruser/sharp-sensor-demos/bl
 
 ![Dust density formula from Sharp](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_dustdensity.png)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1014au0f_demo/sharp_gp2y1014au0f_demo.ino) uses a typical value for **K** of **0.5** Volts/(100 ug/m3).
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y1014au0f_demo/sharp_gp2y1014au0f_demo.ino) uses a typical value for **K** of **0.5** Volts/(100 ug/m3). In practice, K should be adjusted according to the calibration procedure described above.
 
 ## See also
 * [Sharp GP2Y1014AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y1014AU0F.pdf)
