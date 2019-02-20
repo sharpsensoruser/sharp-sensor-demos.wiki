@@ -1,0 +1,35 @@
+## Overview
+**A1DU5P2CP006B** is a new **relative humidity** and **temperature** sensor module from Sharp Corporation which incorporates the [ENS210](https://ams.com/ens210) sensor IC made by AMS. Typical applications of A1DU5P2CP006B include:
+
+* Air purifiers and air conditioners
+* Smart home devices and thermostats
+* Room monitoring devices
+* Air quality monitors
+* Portable / wearable devices
+
+ENS210 is a very compact I2C sensor (2.0 x 2.0 x 0.75mm) which has a recommended application circuit consisting of a capacitor and two resistors. Sharp's module format makes the sensor easier to use by incorporating the recommended circuit and providing a connector-based interface.
+ 
+![Sharp A1DU5P2CP006B image](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_img.png)
+
+## A1DU5P2CP006B connector cable
+
+## Using A1DU5P2CP006B with Arduino
+
+### Arduino Circuit
+
+Connect the A1DU5P2CP006B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
+
+![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_circuit.png)
+
+The corresponding [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp006b_demo/sharp_a1du5p2cp006b_demo.ino) for the above circuit shows how to measure the relative humidity and temperature values, and then display both values using the Arduino Serial Monitor.
+
+### Example Serial Monitor Output
+
+If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the A1DU5P2CP006B sensor module as displayed on the Arduino Serial Monitor.
+
+![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_monitor.png)
+
+## See also
+* [Sharp A1DU5P2CP006B Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/A1DU5P2CP006B_SPECIFICATION.pdf)
+* [AMS ENS210 Home Page](https://ams.com/ens210)
+* [AMS ENS210 Datasheet](https://ams.com/documents/20143/36005/ENS210_DS000470_2-00.pdf/be1ecbe3-0707-f127-73ec-970356e2392e)
