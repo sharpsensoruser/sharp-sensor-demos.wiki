@@ -1,4 +1,5 @@
 ## Overview
+<img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_img.png"></img>
 **A1DU5P2CP006B** is a new **relative humidity** and **temperature** sensor module from Sharp Corporation which incorporates the [ENS210](https://ams.com/ens210) sensor IC made by AMS. Typical applications of A1DU5P2CP006B include:
 
 * Air purifiers and air conditioners
@@ -9,8 +10,6 @@
 
 ENS210 is a very compact I2C sensor (2.0 x 2.0 x 0.75mm) which has a recommended application circuit consisting of a capacitor and two resistors. Sharp's module format makes the sensor easier to use by incorporating the recommended circuit and providing a connector-based interface.
  
-![Sharp A1DU5P2CP006B image](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_img.png)
-
 ## A1DU5P2CP006B connector cable
 
 ## Using A1DU5P2CP006B with Arduino
