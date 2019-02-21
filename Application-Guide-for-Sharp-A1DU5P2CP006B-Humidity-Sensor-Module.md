@@ -14,6 +14,12 @@ ENS210 is a very compact I2C sensor (2.0 x 2.0 x 0.75mm) which has a recommended
  
 ## A1DU5P2CP006B connector cable
 
+Sharp A1DU5P2CP006B uses a **4-pin connector** made by [JWT (Jowle Technology Co. Ltd)](http://www.jwt.com.tw/index.asp?web_type=english):
+
+* Module-side connector: [JWT A2001WR2-4P-JT](http://www.jwt.com.tw/pro_pdf/A2001.pdf)
+
+![A1DU5P2CP006B connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_connectorpins.png)
+
 ## Using A1DU5P2CP006B with Arduino
 
 ### Arduino Circuit
