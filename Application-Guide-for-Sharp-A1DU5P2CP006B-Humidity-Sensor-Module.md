@@ -1,6 +1,6 @@
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_img.png"></img>
-**A1DU5P2CP006B** is a new **relative humidity** and **temperature** sensor module from Sharp Corporation which incorporates the [ENS210](https://ams.com/ens210) sensor IC made by AMS. Typical applications of A1DU5P2CP006B include:
+**A1DU5P2CP006B** is a new **relative humidity** and **temperature** sensor module from Sharp which incorporates the [ENS210](https://ams.com/ens210) sensor IC made by AMS. Typical applications of A1DU5P2CP006B include:
 
 * Air purifiers and air conditioners
 * Smart home devices and thermostats
@@ -8,7 +8,7 @@
 * Air quality monitors
 * Portable / wearable devices
 
-ENS210 is a very compact **I2C** sensor (2.0 x 2.0 x 0.75mm) which has a recommended application circuit consisting of a capacitor and two resistors. Sharp's module format makes the sensor easier to use by incorporating the necessary circuitry and providing a connector-based interface. The module also includes a rectangular cover which shields the sensor IC from light and dust. With the cover removed, you can see the actual ENS210 sensor as shown in the center of the picture below.
+ENS210 is a very compact **I2C** sensor (2.0 x 2.0 x 0.75mm) which has a recommended application circuit consisting of a capacitor and two resistors. Sharp's module design makes the sensor easier to use by incorporating the necessary circuitry and providing a connector-based interface. The module also includes a rectangular cover which shields the sensor IC from light and dust. With the cover removed, you can see the actual ENS210 sensor as shown in the center of the picture below.
 
 ![Module with cover removed](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_cover.png)
 
@@ -38,7 +38,7 @@ Connect the A1DU5P2CP006B sensor module to your Arduino board as shown in the fi
 
 The corresponding [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp006b_demo/sharp_a1du5p2cp006b_demo.ino) for the above circuit uses the Arduino [Wire library](https://www.arduino.cc/en/reference/wire) to request the relative humidity and temperature values from the ENS210 sensor over I2C, and then display both values using the Arduino Serial Monitor.
 
-The demo code uses the **Single Shot** mode of ENS210 which takes a measurement and returns the sensor to a low power standy state. The sensor actually supports a wide range of functions and I2C registers. You can easily find more complete source code for ENS210 elsewhere on github. There is also some sample code on the ENS210 datasheet itself from AMS.
+The demo code uses the **Single Shot** mode of ENS210 which takes a single measurement and then returns the sensor to a low-power, standby state. The sensor actually supports a wide range of functions and I2C registers. See the ENS210 datasheet for more details and sample code.
 
 ### Example Serial Monitor Output
 
@@ -46,7 +46,7 @@ If you are switching between different Arduino boards, make sure you go to the A
 
 ![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_monitor.png)
 
-For comparison purposes, I used a third-party humidity and temperature monitor to validate my Arduino output. You can see from the picture that the Arduino output has good correlation with the monitor's displayed values. The third-party monitor I am using costs less than US$20 on Amazon and has the following specs:
+For testing purposes, I used a third-party humidity and temperature monitor to validate my Arduino output. You can see from the picture above that the Arduino output has good correlation with the monitor's displayed values. The third-party monitor shown in the picture costs less than US$20 on Amazon and has the following specs:
 
 * Miaomiaoce Thermo-hygrometer
 * Miaoce Medical Equipment(Tianjin) Co., Ltd.
