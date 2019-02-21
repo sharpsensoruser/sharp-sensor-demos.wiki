@@ -8,7 +8,9 @@
 * Air quality monitors
 * Portable / wearable devices
 
-ENS210 is a very compact I2C sensor (2.0 x 2.0 x 0.75mm) which has a recommended application circuit consisting of a capacitor and two resistors. Sharp's module format makes the sensor easier to use by incorporating the recommended circuit and providing a connector-based interface.
+ENS210 is a very compact I2C sensor (2.0 x 2.0 x 0.75mm) which has a recommended application circuit consisting of a capacitor and two resistors. Sharp's module format makes the sensor easier to use by incorporating the necessary circuitry and providing a connector-based interface. The module also includes a rectangular cover which shields the actual sensor from light and dust. With the cover removed, you can see the actual ENS210 sensor as shown in the picture below.
+
+![Module with cover removed](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_cover.png)
  
 ## A1DU5P2CP006B connector cable
 
