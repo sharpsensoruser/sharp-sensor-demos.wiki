@@ -28,7 +28,7 @@ Everything in this repository is based on information which is already publicly 
 | Part Number | Description |Documentation|
 |-------------|-------------|-------------|
 |A1DU5P2CP005B|VOCs Sensor Module (TVOC, CO2, Formaldehyde, Ethanol)|[Prelim. Spec](http://www.socle-tech.com/SHARP_sensorModule_VoC.php)|
-|GP2Y1040AU0F|Laser Dust Sensor (particle counter, built-in fan, PM1.0/2.5/10)|TBD|
+|GP2Y1040AU0F|Laser Dust Sensor (particle counter, built-in fan, PM1.0/2.5/10, high accuracy)|TBD|
 
 ## See also
 * [Sharp Dust Sensor Connectors - JST S6B-ZR-SM4A and JCTC 11501W90-6P-S-HF](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Sharp-Dust-Sensor-Connectors)
