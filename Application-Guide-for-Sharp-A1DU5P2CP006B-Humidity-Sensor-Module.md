@@ -54,6 +54,6 @@ For testing purposes, I used a third-party humidity and temperature monitor to v
 * Sensor IC brand: Sensirion
 
 ## See also
-* [Sharp A1DU5P2CP006B Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/A1DU5P2CP006B_SPECIFICATION.pdf)
+* [Sharp A1DU5P2CP006B Specification](http://www.socle-tech.com/SHARP_sensorModule_Humidity&Temperature.php)
 * [AMS ENS210 Home Page](https://ams.com/ens210)
 * [AMS ENS210 Datasheet](https://ams.com/documents/20143/36005/ENS210_DS000470_2-00.pdf/be1ecbe3-0707-f127-73ec-970356e2392e)
