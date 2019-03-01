@@ -28,6 +28,8 @@ From the comparison table below, you can see that the key advantage of the TOF s
 
 ![compare PSD with TOF sensor](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_comparepsd.png)
 
+By using a different cover lens, the TOF sensor FOV can be changed as needed. For example, it is possible to configure a narrow FOV of just 7 degrees.
+
 ### TOF Sensor Eye Safety Considerations
 
 The Sharp TOF sensor uses a [Class 1 Laser](https://en.wikipedia.org/wiki/Laser_safety#Class_1) which is safe under conditions of normal use. As per the [specification/datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/TOF%20Sensor/GP2AP01VT10F_Specification(ED-17G005)_final_w_conf%20For%20normal.pdf) for GP2AP01VT10F, the laser output from the TOF sensor is Class 1 laser safety under all reasonably foreseeable including single faults in compliance with IEC 60825-1:2014. The laser output will remain within Class 1 limits as long as the Sharp recommended device settings are used and the operating conditions specified in the GP2AP01VT10F datasheet are respected. The laser output power must not be increased by any means and no optics should be used with the intention of focusing the laser beam.
