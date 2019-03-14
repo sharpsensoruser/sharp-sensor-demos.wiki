@@ -20,17 +20,17 @@ Sharp A1DU5P2CP005B is designed to be used indoors. Avoid exposing the module or
 
 When the module is first powered on, it goes through a pre-heating initialization period lasting up to 3 minutes.
 
-## A1DU5P2CP006B Connector
+## A1DU5P2CP005B Connector
 
-Sharp A1DU5P2CP006B uses a **6-pin connector** made by [Zhejiang Xinfuer Electronics Co., Ltd.)](http://www.xinfuer.com/):
+Sharp A1DU5P2CP005B uses a **6-pin connector** made by [Zhejiang Xinfuer Electronics Co., Ltd.)](http://www.xinfuer.com/):
 
 * Module-side connector: [1.25T-6AWB](http://www.xinfuer.com/en/content/?1497.html)
 
-![A1DU5P2CP006B connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_connectorpins.png)
+![A1DU5P2CP005B connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_connectorpins.png)
 
 ## Using A1DU5P2CP005B with Arduino
 
-### Arduino Circuit - UART Example
+### Arduino Circuit - I2C Example
 
 Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
 
