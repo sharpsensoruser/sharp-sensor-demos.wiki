@@ -8,6 +8,30 @@
 * Air quality monitors
 * Portable / wearable devices
 
-MSNT iS-MM-VOCs-4 is a very compact MEMS sensor which is capable of detecting formaldehyde, CO2, ethanol, and TVOCs. In collaboration with MNST, Sharp has released A1DU5P2CP005B as a specific configuration of the sensor in module packaging which can sense 2 of the 4 substances: formaldehyde and TVOCs. Other configurations of the sensor are possible and if you are interested in volume production you can contact [Socle Technology Corp.](http://www.socle-tech.com/) which is Sharp's agent in North America, China, and Taiwan.
+MSNT iS-MM-VOCs-4 is a very compact MEMS sensor (3.8 x 3.8 x 1.5mm) which is capable of detecting formaldehyde, CO2, ethanol, and TVOCs. In collaboration with MNST, Sharp has released A1DU5P2CP005B as a specific configuration of the sensor in module packaging which can sense 2 of the 4 substances: formaldehyde and TVOCs. Other configurations of the sensor are possible and if you are interested in volume production you can contact [Socle Technology Corp.](http://www.socle-tech.com/) which is Sharp's agent in North America, China, and Taiwan.
 
 You should be able to find the Sharp module at a component distributor under part number A1DU5P2CP005B.
+
+## A1DU5P2CP005B Characteristics
+
+Sharp A1DU5P2CP005B is designed to be used indoors. Avoid exposing the module or sensor to dust, salt, or gases such as SO2, H2S, Cl2 and NH3.
+
+![A1DU5P2CP005B parameters](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_parameters.png)
+
+## A1DU5P2CP006B Connector
+
+Sharp A1DU5P2CP006B uses a **4-pin connector** made by [JWT (Jowle Technology Co. Ltd)](http://www.jwt.com.tw/index.asp?web_type=english):
+
+* Module-side connector: [JWT A2001WR2-4P-JT](http://www.jwt.com.tw/pro_pdf/A2001.pdf)
+
+![A1DU5P2CP006B connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_connectorpins.png)
+
+## Using A1DU5P2CP006B with Arduino
+
+### Arduino Circuit
+
+Connect the A1DU5P2CP006B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
+
+![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_circuit.png)
+
+The corresponding [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp006b_demo/sharp_a1du5p2cp006b_demo.ino) for the above circuit uses the Arduino [Wire library](https://www.arduino.cc/en/reference/wire) to request the relative humidity and temperature values from the ENS210 sensor over I2C, and then display both values using the Arduino Serial Monitor.
