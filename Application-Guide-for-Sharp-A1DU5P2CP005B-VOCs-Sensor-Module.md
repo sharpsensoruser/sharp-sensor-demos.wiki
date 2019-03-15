@@ -24,7 +24,7 @@ When the module is first powered on, it goes through a pre-heating initializatio
 
 Sharp A1DU5P2CP005B uses a **6-pin connector** made by [Zhejiang Xinfuer Electronics Co., Ltd.)](http://www.xinfuer.com/):
 
-* Module-side connector: [1.25T-6AWB](http://www.xinfuer.com/en/content/?1497.html)
+* Module-side connector: [1.25T-6AWB](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/docs/Sharp%20A1DU5P2CP005B%20-%20Connector%20Specs.pdf)
 
 ![A1DU5P2CP005B connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_connectorpins.png)
 
@@ -37,3 +37,17 @@ Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the fi
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_circuit_i2c.png)
 
 The corresponding [I2C demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp006b_demo/sharp_a1du5p2cp005b_demo_i2c.ino) for the above circuit uses the Arduino [Wire library](https://www.arduino.cc/en/reference/wire) to request the formaldehyde and TVOCs concentration data from the sensor over I2C, and then display both values using the Arduino Serial Monitor.
+
+### Arduino Circuit - UART Example
+
+Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
+
+In the circuit, the hardware serial port is used only for printing output distances to the Arduino Serial Monitor. A **software serial port** is used for the actual communication with the A1DU5P2CP005B module (Arduino pins 10 and 11) as shown in the [UART demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp006b_demo/sharp_a1du5p2cp005b_demo_uart.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as **Serial1** for communicating with the A1DU5P2CP005B module.
+
+![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_circuit_uart.png)
+
+The [UART demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp006b_demo/sharp_a1du5p2cp005b_demo_uart.ino) shows how to request the concentration data from the sensor by sending the UART command **0x61**. A 9-byte data record is transmitted back by the sensor module which is then decoded into concentration values and printed to the Arduino Serial Monitor.
+
+## See also
+* [Sharp A1DU5P2CP005B Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_VOCs_A1DU5P2CP005B.pdf)
+* [VOCs Sensor Module Product Page](http://www.socle-tech.com/SHARP_sensorModule_VoC.php)
