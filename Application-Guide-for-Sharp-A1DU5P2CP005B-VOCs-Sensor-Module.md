@@ -1,5 +1,3 @@
-*** Work in Progress ***
-
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_img.png"></img> **A1DU5P2CP005B** is a new sensor module from Sharp Corporation for measuring the concentration of harmful substances in the air such as **formaldehyde** (HCHO) and **TVOCs** (Total Volatile Organic Compounds). The sensor module incorporates the **iS-MM-VOCs-4** sensor IC made by [MNST (Micro & Nano Sensor Technology Co., Ltd)](http://mnsenstech.com). Typical applications of A1DU5P2CP005B include:
 
@@ -14,11 +12,29 @@ You should be able to find the Sharp module at a component distributor under par
 
 ## A1DU5P2CP005B Characteristics
 
-Sharp A1DU5P2CP005B is designed to be used indoors. Avoid exposing the module or sensor to dust, salt, or gases such as SO2, H2S, Cl2 and NH3.
+Sharp A1DU5P2CP005B is designed to be used indoors. Follow the module [specifications](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_VOCs_A1DU5P2CP005B.pdf) and avoid exposing the sensor to dust, salt, or gases such as SO2, H2S, Cl2 and NH3.
 
 ![A1DU5P2CP005B parameters](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_parameters.png)
 
 When the module is first powered on, it goes through a pre-heating initialization period lasting up to 3 minutes.
+
+## Concentration Data Format and Units
+
+Communication with the A1DU5P2CP005B module can be done over **I2C** or **UART** (serial). In either case, the module transmits a **9-byte data record** with the following format.
+
+![A1DU5P2CP005B datarecord](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_datarecord.png)
+
+The module outputs the HCHO and TVOC values using units of **ppb** (parts per billion). However, air quality concentrations are commonly expressed in units of **ug/m3**. The conversion from ppb to ug/m3 depends on temperature, air pressure, and the molecular weight of the substance involved. According to this [reference](https://cfpub.epa.gov/ncer_abstracts/index.cfm/fuseaction/display.files/fileID/14285), if we assume a standard pressure of 1 atmosphere and a temperature of 25 degrees Celsius, the formula for converting ppb to ug/m3 units is as follows:
+
+**Concentration (ug/m3) = 0.0409 x concentration (ppb) x molecular weight**
+
+In the case of formaldehyde (HCHO), the molecular weight is 30 g/mol. So no problem for formaldehyde.
+
+However, TVOC is combination of several VOC substances such as benzene and toluene. So how to determine what molecular weight to use? I contacted the sensor manufacturer MNST directly and put this question to them. They told me that for TVOC, to use a conversion factor of 1.8:
+
+**1 ppb = 1.8 ug/m3**
+ 
+Working backwards with the first formula, I found this corresponds to a molecular weight of 44 g/mol which is quite close to the molecular weight of propane (44.1 g/mol). So I am guessing that MNST derived this 1.8 factor based on propane although I am not entirely certain because while propane is a VOC as well, it is not commonly found in typical indoor environments.
 
 ## A1DU5P2CP005B Connector
 
@@ -38,6 +54,8 @@ Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the fi
 
 The corresponding [I2C demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp005b_demo/sharp_a1du5p2cp005b_demo_i2c.ino) for the above circuit uses the Arduino [Wire library](https://www.arduino.cc/en/reference/wire) to request the formaldehyde and TVOCs concentration data from the sensor over I2C, and then display both values using the Arduino Serial Monitor.
 
+The **I2C slave address** for the module is **0x51** and the register for requesting the 9-byte data record is **0x61**.
+
 ### Arduino Circuit - UART Example
 
 Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
@@ -51,3 +69,5 @@ The [UART demo source code](https://github.com/sharpsensoruser/sharp-sensor-demo
 ## See also
 * [Sharp A1DU5P2CP005B Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_VOCs_A1DU5P2CP005B.pdf)
 * [VOCs Sensor Module Product Page](http://www.socle-tech.com/SHARP_sensorModule_VoC.php)
+* [Understanding Units of Measurement](https://cfpub.epa.gov/ncer_abstracts/index.cfm/fuseaction/display.files/fileID/14285)
+
