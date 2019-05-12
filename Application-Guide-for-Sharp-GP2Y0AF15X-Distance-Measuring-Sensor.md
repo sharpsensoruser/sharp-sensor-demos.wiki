@@ -9,7 +9,7 @@ There are actually several models in the GP2Y0AF15 series, all of which are esse
 
 ![Sharp GP2Y0AF15X series comparison](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_series_compare.png)
 
-GP2Y0AF15 series sensors are an alternative to the popular GP2Y0A51SK0F model (2cm to 15cm) from Sharp. Depending on your application, the volume pricing for GP2Y0AF15 series may be low enough to make it also a viable alternative to I2C proximity sensors which usually require much more effort for the optical design and to calibrate and performance tune properly. 
+GP2Y0AF15 series sensors are an alternative to the popular GP2Y0A51SK0F model (2cm to 15cm) from Sharp. Depending on your application, the volume pricing for GP2Y0AF15 series may be low enough to make it also a viable alternative to I2C proximity sensors which usually require much more effort for the optical design and to calibrate and performance tune properly.
 
 ## How do Sharp distance measuring sensors work?
 
@@ -65,3 +65,4 @@ If you are switching between different Arduino boards, make sure you go to the A
 ## See also
 * Sharp GP2Y0AF15 specifications: [GP2Y0AF15Q](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15Q.pdf) | [GP2Y0AF15R](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15R.pdf) | [GP2Y0AF15X](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) | [GP2Y0AF15Y](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15Y.pdf)
 * [Sharp DMS Product Lineup](http://www.socle-tech.com/SHARP_sensor_Distance%20Measuring%20Sensor.php)
+* [Distance Sensor Selection Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/docs/Distance%20Sensor%20Selection.pdf)
