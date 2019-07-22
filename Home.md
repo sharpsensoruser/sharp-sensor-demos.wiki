@@ -35,3 +35,4 @@ Everything in this repository is based on information which is already publicly 
 ## See also
 * [Sharp Dust Sensor Connectors - JST S6B-ZR-SM4A and JCTC 11501W90-6P-S-HF](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Sharp-Dust-Sensor-Connectors)
 * [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit)
+* [Distance Sensor Selection Guide](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/docs/Distance%20Sensor%20Selection.pdf)
