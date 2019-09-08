@@ -38,7 +38,7 @@ Working backwards using the first formula, I found that this corresponds to a mo
 
 ## A1DU5P2CP005B Connector
 
-Sharp A1DU5P2CP005B uses a **6-pin connector** made by [Zhejiang Xinfuer Electronics Co., Ltd.)](http://www.xinfuer.com/):
+Sharp A1DU5P2CP005B uses a **6-pin connector** made by [Zhejiang Xinfuer Electronics Co., Ltd.](http://www.xinfuer.com/):
 
 * Module-side connector: [1.25T-6AWB](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/docs/Sharp%20A1DU5P2CP005B%20-%20Connector%20Specs.pdf)
 
