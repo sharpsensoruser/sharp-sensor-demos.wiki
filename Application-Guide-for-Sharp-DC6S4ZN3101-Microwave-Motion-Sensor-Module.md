@@ -1,11 +1,16 @@
 # Application Guide for Sharp DC6S4ZN3101 Microwave Motion Sensor Module
 
 ## Overview
-**DC6S4ZN3101** is the new microwave sensor (**MWS**) module from Sharp Corporation. This sensor module transmits and receives microwaves using antennas and digitally outputs a motion signal of a person by using the **Doppler effect**.
+**DC6S4ZN3101** is a new Microwave Sensor (**MWS**) Module from Sharp Corporation. This sensor module transmits and receives microwaves using antennas and digitally outputs a motion signal of a person by using the **Doppler effect**.
 
 ![MWS module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_img.png)
 
-_DC6S4ZN3101 is currently available as a demo kit for evaluation and is scheduled to go into mass production in late 2018 or early 2019_.
+Due to region-specific radio certification requirements, there are actually two different models of the Microwave Sensor Module. 
+
+| Part Number | Region |
+|-------------|-------------|
+|DC6S4ZN3101|US / Canada|
+|DC6S4ZN3102|EU / China / Japan / Korea|
 
 ### Features
 
