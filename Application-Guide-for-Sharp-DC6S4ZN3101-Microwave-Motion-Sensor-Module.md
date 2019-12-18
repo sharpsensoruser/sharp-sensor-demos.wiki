@@ -173,9 +173,11 @@ Sending UART commands to the MWS Module is a lot easier than decoding the TX dat
 
 ## Using the MWS Module with Arduino
 ### Arduino Circuit
-You can connect the MWS Module directly to your Arduino board without any need for external circuitry. The circuit figure below shows how to connect to **Arduino Mega 2560**. In this example, the regular hardware serial port is used to display output to the Arduino Serial Monitor. The hardware **Serial1** port (pins RX1 and TX1) is used for the actual communication with the MWS Module.
+You can connect the MWS Module directly to your Arduino board as follows. The circuit figure below shows how to connect to **Arduino Mega 2560**. In this example, the regular hardware serial port is used to display output to the Arduino Serial Monitor. The hardware **Serial1** port (pins RX1 and TX1) is used for the actual communication with the MWS Module.
 
 Alternatively, you can communicate with the MWS Module using a **software serial port** instead of Serial1. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) is actually set up to use a software serial port by default (which you can easily change via the provided compilation switch). In this case, connect Arduino **pins 10 and 11** to the MWS Module's TX and RX terminals, respectively. By using a software serial port, the demo source code can work with **Arduino Uno** as well.
+
+According to the module [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf), unused pins should be connected to GND via a 10 kΩ resistor (not shown in figure).
 
 ![Arduino Circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_circuit.png)
 
@@ -200,4 +202,5 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 * [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
 * [Sharp DC6S4ZN3101 Preliminary Datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
 * [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf)
+* [Sharp DC6S4ZN3102 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3102.pdf)
 * [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit)
