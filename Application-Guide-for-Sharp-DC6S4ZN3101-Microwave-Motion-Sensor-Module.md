@@ -79,14 +79,21 @@ The module board has two holes for application mounting. However, the back of th
 
 ### Module Connector
 
-The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
+The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx). The [preliminary datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf) for the module indicates it uses the following JCTC connector part numbers:
 
 * Module-side connector: JCTC 11002W90-6P-S-5A-HF
 * Mating connector housing: JCTC 11002H00-6P-HF
 
+However, the latest [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf) for DC6S4ZN3101 indicates the module uses slightly different [JCTC part numbers](http://www.jctc.com.cn/Product/detail/id/243.html):
+
+* Module-side connector: JCTC 11002W90-6P-S-R
+* Mating connector housing: JCTC 11002H00-6P-2-HF
+
 The figure and table below shows the pin assignments for the MWS Module.
 
 ![MWS module connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_connectorpins.png)
+
+Note that JCTC connectors may be difficult to source in North America. As an alternative, try the [JST SH series 1.0mm pitch 6-pin connector](http://www.jst-mfg.com/product/pdf/eng/eSH.pdf) which should be compatible with JCTC. JST connectors are easy to find on ebay and you can purchase a set of 10 JST cable assemblies for just a few dollars.
 
 ### Field of View
 
@@ -190,6 +197,7 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 ## See also
 
-* [Sharp DC6S4ZN3101 Datasheet/Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
 * [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
+* [Sharp DC6S4ZN3101 Preliminary Datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
+* [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf)
 * [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit)
