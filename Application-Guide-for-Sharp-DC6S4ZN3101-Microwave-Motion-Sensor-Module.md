@@ -97,7 +97,7 @@ Note that JCTC connectors may be difficult to source in North America. As an alt
 
 ### Field of View
 
-The MWS Module has a wide detection area of **110 degrees**, which makes it ideal for human presence detection.
+The MWS Module has a wide detection area of **140 degrees** in the horizontal plane and **70 degrees** in the vertical/elevation plane. This makes it ideal for applications such as human presence detection.
 
 ## UART Specification
 
