@@ -5,7 +5,7 @@
 
 ![MWS module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_dc6s4zn3101_img.png)
 
-Due to region-specific radio certification requirements, there are actually two different models of the Microwave Sensor Module. 
+Due to region-specific RF certification requirements, there are actually two different models of the Microwave Sensor Module. The two models have similar performance, identical UART interface, and the same connector. However, there are small differences in circuitry.
 
 | Part Number | Region |
 |-------------|-------------|
@@ -193,9 +193,7 @@ If you are switching between different Arduino boards, make sure you go to the A
 
 The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) has been coded to Sharp's 2018/06/20 UART specification and MWS Module firmware version 0.27. This firmware version seems to have the issues below:
 
-* The "wave 500" mode basically does not work yet. Data packet components such as sequence number and checksum are entirely missing.
-* When the "wave 100" mode is enabled, the signal mean value and alarm packets are no longer detected. In addition, the sequence number and checksum components are sometimes missing from the waveform data.
-* The Debug information packets do not have any sequence or checksum component.
+* Avoid using the "wave 500" mode which sends IQ waveform packets at a frequency of 500 Hz. The Arduino demo cannot keep up and the serial port buffer will overflow.
 
 ## See also
 
