@@ -197,8 +197,9 @@ The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blo
 
 ## See also
 
+* [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit)
+* [Sharp Microwave Sensor Demo Application (C#/.NET Windows Forms)](https://github.com/sharpsensoruser/sharp-sensor-demos/tree/master/sharp_dc6s4zn3101_demo_csharp)
 * [Sharp Microwave Sensor Module Lineup](http://www.socle-tech.com/SHARP_sensorModule_NoncontactBodyMotionSensorModule.php)
 * [Sharp DC6S4ZN3101 Preliminary Datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf)
 * [Sharp DC6S4ZN3101 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf)
 * [Sharp DC6S4ZN3102 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3102.pdf)
-* [Using the Sharp Microwave Sensor Demo Kit](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Using-the-Sharp-Microwave-Sensor-Demo-Kit)
