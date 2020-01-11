@@ -37,7 +37,7 @@ Sharp's MWS Module is a compact, next-generation model with the following featur
 
 ## How does the Sharp Microwave Sensor work?
 
-Sharp's microwave sensor operates using the principles of the **Doppler effect**. The sensor module has 4 transmitting and 4 receiving antenna elements for sending out microwave signals and detecting the reflected signals. The frequency, phase shift, and amplitude of the returned signals can be used to determine the speed and direction of motion.
+Sharp's microwave sensor operates using the principles of the **Doppler effect**. The sensor module has up to 4 transmitting and 4 receiving antenna elements for sending out microwave signals and detecting the reflected signals. The frequency, phase shift, and amplitude of the returned signals can be used to determine the speed and direction of motion.
 
 Sharp uses the following example of sending out radio waves to determine the speed of an approaching baseball. As the ball approaches the sensor, the reflected radio waves have a higher frequency than the original transmitted signal. This effect is very much similar to the high pitch of an ambulance siren that you hear as the vehicle approaches you. 
 
