@@ -10,7 +10,7 @@ However, since the beginning of 2018, Sharp has been effecting a running change 
 
 ## JCTC Connector
 
-Almost all Sharp dust sensor models currently in production now use the 6-pin **11501W90-6P-S-HF** connector made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx). If you happen to have an old JST cable harness (mating connector/plug with cable) for a Sharp dust sensor, it should still work with the new JCTC connectors because JCTC has guaranteed compatibility with JST. The following Sharp dust sensors use the JCTC connector:
+Almost all Sharp dust sensor models currently in production now use the 6-pin **11501W90-6P-S-HF** connector made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/). If you happen to have an old JST cable harness (mating connector/plug with cable) for a Sharp dust sensor, it should still work with the new JCTC connectors because JCTC has guaranteed compatibility with JST. The following Sharp dust sensors use the JCTC connector:
 
 * GP2Y1010AU0F - _Popular analog output model_
 * GP2Y1014AU0F - _Higher accuracy version of GP2Y1010AU0F_
@@ -42,7 +42,6 @@ Below is the specification for the JCTC **connector terminal**.
 * **Address**: 10 Industrial Park Drive, Oxford, Mississippi 38655, USA
 * **Tel**: +1-662-234-1410
 * **URL**: http://www.hayakawaus.com/ 
-* **URL**: http://hdk-corp.com/bbp02.php?itemid=14
 
 ## See also
 
