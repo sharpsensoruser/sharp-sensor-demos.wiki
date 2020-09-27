@@ -59,7 +59,7 @@ The following are the serial port settings for communicating with the TOF module
 
 ### UART Data Packet Format
 
-Command and data bytes are transmitted to (or received from) the TOF module using the following data packet format.
+Command codes and data bytes are transmitted to (or received from) the TOF module using the following data packet format.
 
 | Field Offset (bytes) | Field Length (bytes)|Field Type | Description |
 |-------------|-------------|-------------|---------|
