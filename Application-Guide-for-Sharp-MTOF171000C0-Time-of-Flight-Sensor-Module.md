@@ -46,7 +46,7 @@ The TOF Module is comprised of a PCBA board with MCU and a 6-pin connector. The 
 
 ### Module Connector
 
-MTOF171000C0 uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx):
+MTOF171000C0 uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/):
 
 * Module-side connector: JCTC 11002W00-6P-S-HF
 * Mating connector housing: JCTC 11002H00-6P-HF
