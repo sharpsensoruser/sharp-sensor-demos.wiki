@@ -31,7 +31,7 @@ The Sharp TOF sensor uses a [Class 1 Laser](https://en.wikipedia.org/wiki/Laser_
 
 ### Module Appearance
 
-The TOF Module is comprised of a PCBA board with MCU and a 4-pin connector. On the opposite side of the connector is the actual TOF sensor which is encased behind an oval cover and lens.
+The TOF Module is comprised of a PCBA board with MCU and a 4-pin connector. On the opposite side of the connector is the actual TOF sensor which is encased behind a rectangular cover and lens.
 
 ![TOF module outline](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2002c0u_appearance.png)
 
