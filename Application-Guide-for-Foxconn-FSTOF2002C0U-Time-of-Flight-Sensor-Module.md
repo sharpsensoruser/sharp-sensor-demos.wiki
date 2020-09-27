@@ -51,4 +51,47 @@ Note that JCTC connectors may be difficult to source in North America. As an alt
 
 The FSTOF2002C0U cover lens gives it a standard Field-of-View (FOV) of **25 degrees**, which is suitable for a wide range of applications such as user or object detection. 
 
+### Serial Port Protocol Settings
+
+The following are the serial port settings for communicating with the TOF module through its UART interface.
+
+![TOF module serial port protocol settings](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_serialportsettings.png)
+
+### UART Data Packet Format
+
+Command and data bytes are transmitted to (or received from) the TOF module using the following data packet format.
+
+| Field Offset (bytes) | Field Length (bytes)|Field Type | Description |
+|-------------|-------------|-------------|---------|
+|0|2|uint16_t|Packet header: 0x55 0xAA|
+|2|1|uint8_t|Command Code|
+|3|1|uint8_t|The length of the following parameter|
+|4|N|Array of uint8_t|Parameter, N =Data Length, N+4 < 32, depending on the TOF Module buf size|
+|L|1|uint8_t|End flag: 0xFA, Offset computatioonal formula is L = Data Length + 4|
+
+### UART Command Codes
+
+The following table shows the available UART command instructions which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the **CMD_RD_MM** (0xD3) instruction. The TOF module will return a distance in units of MM = millimetres using the Data Packet Format described in the previous section.
+
+| Command Code | Description |
+|-------------|-------------|
+| 0x81 | Measuring distance, Unit: mm |
+| 0x82 | Crosstalk calibration |
+| 0x83 | Offset calibration |
+| 0x84 | Reset Tof module |
+| 0x85 | Read factory data |
+| 0x86 | Read version information |
+| 0x8A | Read debug parameter section 1 |
+| 0x8B | Read debug parameter section 2 |
+| 0x8C | Read debug parameter section 3 |
+| 0x91 | Set the threshold of interrupt output |
+| 0x92 | Set the ranging mode |
+
+Here are some examples of sending various command codes, and the received data.
+
+| Command Description| Send Data | Receive Data
+|-------------|-------------|-------------|
+| Measure a distance of 50cm | 0x55 0xAA 0x81 0x00 0xFA | 0x55 0xAA 0x81 0x03 0x01 0xF4 0x00 0xFA
+| Read version info | 0x55 0xAA 0x86 0x00 0xFA | 0x55 0xAA 0x86 0x03 0x02 0x41 0x05
+
 (Work In Progress)
