@@ -1,0 +1,30 @@
+## Overview
+**FSFTOF2002C0U** is the new **module** version of Sharp's **GP2AP02VT00F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 10cm to 240cm (white card). Sharp GP2AP02VT00F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
+
+![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2002c0u_tofsensor.png)
+
+The **TOF Module** has an on-board MCU, includes a cover lens for the TOF sensor, and provides a digital **UART** interface. The FSTOF2002C0U module can be used in a variety of distance ranging applications such as:
+* Automatic faucets and flush valves
+* User detection for ATMs and kiosks
+* Robotics obstacle detection
+* Copier and vending machines
+* Automatic control of lighting
+* Factory automation
+* Robotic vacuums
+
+The TOF Module is also available in an I2C version instead of UART. The following table summarizes the different versions of the TOF module that are available.
+
+| TOF Module | Distance Range|TOF Sensor|Interface|
+|-------------|-------------|-------------|---------|
+|FSTOF2002C0U|10cm to 240cm (white card)|Sharp GP2AP02VT00F|UART|
+|FSTOF2002C0I|10cm to 240cm (white card)|Sharp GP2AP02VT00F|I2C|
+|FSTOF2003C0U|1cm to 30cm (white card)|Sharp GP2AP03VT00F|UART|
+|FSTOF2003C0I|1cm to 30cm (white card)|Sharp GP2AP03VT00F|I2C|
+
+### TOF Sensor Eye Safety Considerations
+
+The Sharp TOF sensor uses a [Class 1 Laser](https://en.wikipedia.org/wiki/Laser_safety#Class_1) which is safe under conditions of normal use. As per the [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2AP02VT00F_Specification.pdf) for Sharp GP2AP02VT00F, the laser output from the TOF sensor is Class 1 laser safety under all reasonably foreseeable including single faults in compliance with IEC 60825-1:2014. The laser output will remain within Class 1 limits as long as the Sharp recommended device settings are used and the operating conditions specified in the Sharp GP2AP02VT00F specification are respected. The laser output power must not be increased by any means and no optics should be used with the intention of focusing the laser beam.
+
+![TOF sensor Class 1 laser safety](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_mtof171000c0_lasersafety.png)
+
+(Work In Progress)
