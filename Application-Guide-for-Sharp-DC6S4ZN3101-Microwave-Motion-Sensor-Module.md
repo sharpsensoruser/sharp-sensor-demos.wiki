@@ -79,12 +79,12 @@ The module board has two holes for application mounting. However, the back of th
 
 ### Module Connector
 
-The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/index_en.aspx). The [preliminary datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf) for the module indicates it uses the following JCTC connector part numbers:
+The MWS Module uses a **6-pin connector** made by [JCTC (Shenglan Technology Co. Ltd)](http://www.jctc.com.cn/). The [preliminary datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4XN31XX.pdf) for the module indicates it uses the following JCTC connector part numbers:
 
 * Module-side connector: JCTC 11002W90-6P-S-5A-HF
 * Mating connector housing: JCTC 11002H00-6P-HF
 
-However, the latest [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf) for DC6S4ZN3101 indicates the module uses slightly different [JCTC part numbers](http://www.jctc.com.cn/Product/detail/id/243.html):
+However, the latest [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf) for DC6S4ZN3101 indicates the module uses slightly different JCTC part numbers:
 
 * Module-side connector: JCTC 11002W90-6P-S-R
 * Mating connector housing: JCTC 11002H00-6P-2-HF
