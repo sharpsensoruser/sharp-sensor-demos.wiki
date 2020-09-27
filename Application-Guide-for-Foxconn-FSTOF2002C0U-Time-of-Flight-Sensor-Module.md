@@ -67,15 +67,15 @@ Command and data bytes are transmitted to (or received from) the TOF module usin
 |2|1|uint8_t|Command Code|
 |3|1|uint8_t|The length of the following parameter|
 |4|N|Array of uint8_t|Parameter, N =Data Length, N+4 < 32, depending on the TOF Module buf size|
-|L|1|uint8_t|End flag: 0xFA, Offset computatioonal formula is L = Data Length + 4|
+|L|1|uint8_t|End flag: 0xFA, Offset computational formula is L = Data Length + 4|
 
 ### UART Command Codes
 
-The following table shows the available UART command instructions which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the **CMD_RD_MM** (0xD3) instruction. The TOF module will return a distance in units of MM = millimetres using the Data Packet Format described in the previous section.
+The following table shows the available UART command codes which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the 0x81 command code. The TOF module will return a distance in units of MM = millimetres using the Data Packet Format described in the previous section.
 
 | Command Code | Description |
 |-------------|-------------|
-| 0x81 | Measuring distance, Unit: mm |
+| 0x81 | Measure distance in units of mm |
 | 0x82 | Crosstalk calibration |
 | 0x83 | Offset calibration |
 | 0x84 | Reset Tof module |
@@ -94,4 +94,29 @@ Here are some examples of sending various command codes, and the received data.
 | Measure a distance of 50cm | 0x55 0xAA 0x81 0x00 0xFA | 0x55 0xAA 0x81 0x03 0x01 0xF4 0x00 0xFA
 | Read version info | 0x55 0xAA 0x86 0x00 0xFA | 0x55 0xAA 0x86 0x03 0x02 0x41 0x05
 
-(Work In Progress)
+## Using FSTOF2002C0U with Arduino
+
+### Arduino Circuit
+
+Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. Note that the TOF module requires a power supply voltage between **3.0V and 3.6V**.
+
+In the circuit, the hardware serial port is used only for printing output distances to the Arduino Serial Monitor. A **software serial port** is used for the actual communication with the TOF module (Arduino pins 10 and 11) as shown in the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/foxconn_fstof2002c0u_demo/foxconn_fstof2002c0u_demo.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as **Serial1** for communicating with the TOF module.
+
+![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2002c0u_circuit.png)
+
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/foxconn_fstof2002c0u_demo/foxconn_fstof2002c0u_demo.ino) shows how to request a distance measurement by sending the **0x81** command code to the TOF module, process the returned data from the module, and then display the distance in millimetre units on the Serial Monitor.
+
+![Arduino circuit photo](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2002c0u_circuitphoto.png)
+
+### Example Serial Monitor Output
+
+If you are switching between different Arduino boards, make sure you go to the Arduino IDE **Tools** menu and set **Board** and **Port** appropriately before compiling or uploading the code. The following screen capture shows example output from the TOF module as displayed on the Arduino Serial Monitor.
+
+![Example serial monitor output](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2002c0u_monitor.png)
+
+## See also
+* [TOF Module Product Page](http://www.socle-tech.com/Socle_ToF_Module%20.php)
+* [MTOF171000C0 Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/FSTOF2002C0U%20ToF%20module.pdf)
+* [MTOF171000C0 Application Note](http://www.socle-tech.com/doc/IC%20Channel%20Product/FSTOF200xC0x%20ToF%20module%20Preliminary%20application%20guide%20.pdf)
+* [GP2AP02VT00F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2AP02VT00F_Specification.pdf)
+
