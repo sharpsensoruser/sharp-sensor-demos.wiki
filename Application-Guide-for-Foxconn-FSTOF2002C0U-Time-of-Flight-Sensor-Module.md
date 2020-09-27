@@ -66,19 +66,19 @@ Command codes and data bytes are transmitted to (or received from) the TOF modul
 |0|2|uint16_t|Packet header: 0x55 0xAA|
 |2|1|uint8_t|Command Code|
 |3|1|uint8_t|The length of the following parameter|
-|4|N|Array of uint8_t|Parameter, N =Data Length, N+4 < 32, depending on the TOF Module buf size|
+|4|N|Array of uint8_t|Parameter, N = Data Length, N+4 < 32, depending on the TOF Module buf size|
 |L|1|uint8_t|End flag: 0xFA, Offset computational formula is L = Data Length + 4|
 
 ### UART Command Codes
 
-The following table shows the available UART command codes which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the 0x81 command code. The TOF module will return a distance in units of MM = millimetres using the Data Packet Format described in the previous section.
+The following table shows the available UART command codes which can be transmitted to the TOF module. For example, to request a distance measurement/reading, send the **0x81** command code. The TOF module will return a distance in units of MM = millimetres using the Data Packet Format described in the previous section.
 
 | Command Code | Description |
 |-------------|-------------|
 | 0x81 | Measure distance in units of mm |
 | 0x82 | Crosstalk calibration |
 | 0x83 | Offset calibration |
-| 0x84 | Reset Tof module |
+| 0x84 | Reset TOF module |
 | 0x85 | Read factory data |
 | 0x86 | Read version information |
 | 0x8A | Read debug parameter section 1 |
@@ -92,7 +92,7 @@ Here are some examples of sending various command codes, and the received data.
 | Command Description| Send Data | Receive Data
 |-------------|-------------|-------------|
 | Measure a distance of 50cm | 0x55 0xAA 0x81 0x00 0xFA | 0x55 0xAA 0x81 0x03 0x01 0xF4 0x00 0xFA
-| Read version info | 0x55 0xAA 0x86 0x00 0xFA | 0x55 0xAA 0x86 0x03 0x02 0x41 0x05
+| Read version info | 0x55 0xAA 0x86 0x00 0xFA | 0x55 0xAA 0x86 0x03 0x02 0x41 0x05 0xFA
 
 ## Using FSTOF2002C0U with Arduino
 
