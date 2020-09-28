@@ -1,5 +1,5 @@
 ## Overview
-**FSTOF2003C0U** is the new **module** version of Sharp's **GP2AP03VT00F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 1cm to 30cm (white card). Sharp GP2AP02VT00F is a very compact I2C sensor designed for short distance ranging applications.
+**FSTOF2003C0I** is the new **module** version of Sharp's **GP2AP03VT00F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 1cm to 30cm (white card). Sharp GP2AP02VT00F is a very compact I2C sensor designed for short distance ranging applications.
 
 ![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2003c0i_tofsensor.png)
 
