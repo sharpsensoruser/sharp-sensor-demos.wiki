@@ -3,7 +3,7 @@
 
 ![TOF sensor and module](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2003c0i_tofsensor.png)
 
-The **TOF Module** has an on-board MCU, includes a cover lens for the TOF sensor, and provides a digital **I2C** interface. The FSTOF2003C0U module can be used in a variety of distance ranging applications such as:
+The **TOF Module** has an on-board MCU, includes a cover lens for the TOF sensor, and provides a digital **I2C** interface. The FSTOF2003C0I module can be used in a variety of distance ranging applications such as:
 * Automatic faucets and dispensers
 * Wall and floor detection for robot vacuums
 
