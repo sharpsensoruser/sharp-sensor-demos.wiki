@@ -1,4 +1,5 @@
 # Application Guide for Sharp GP2Y1014AU0F Dust Sensor
+Sharp GP2Y1014AU0F Application Guide
 
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y1014au0f_img.png"></img>
