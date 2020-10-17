@@ -100,11 +100,11 @@ Here are some examples of sending various command codes, and the received data.
 
 Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. Note that the TOF module requires a power supply voltage between **3.0V and 3.6V**.
 
-In the circuit, the hardware serial port is used only for printing output distances to the Arduino Serial Monitor. A **software serial port** is used for the actual communication with the TOF module (Arduino pins 10 and 11) as shown in the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/foxconn_fstof2002c0u_demo/foxconn_fstof2002c0u_demo.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as **Serial1** for communicating with the TOF module.
+In the circuit, the hardware serial port is used only for printing output distances to the Arduino Serial Monitor. A **software serial port** is used for the actual communication with the TOF module (Arduino pins 10 and 11) as shown in the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/FSTOF2002C0U/foxconn_fstof2002c0u_demo.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as **Serial1** for communicating with the TOF module.
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2002c0u_circuit.png)
 
-The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/foxconn_fstof2002c0u_demo/foxconn_fstof2002c0u_demo.ino) shows how to request a distance measurement by sending the **0x81** command code to the TOF module, process the returned data from the module, and then display the distance in millimetre units on the Serial Monitor.
+The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/FSTOF2002C0U/foxconn_fstof2002c0u_demo.ino) shows how to request a distance measurement by sending the **0x81** command code to the TOF module, process the returned data from the module, and then display the distance in millimetre units on the Serial Monitor.
 
 ![Arduino circuit photo](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2002c0u_circuitphoto.png)
 
