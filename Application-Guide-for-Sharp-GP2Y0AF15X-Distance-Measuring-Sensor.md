@@ -34,6 +34,8 @@ Sharp GP2Y0AF15X uses a **3-pin connector** made by [JCTC (Shenglan Technology C
 
 Connect the GP2Y0AF15X sensor to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
 
+**Note:** I haven't done it in my demo, but Sharp recommends that a by-pass capacitor of 10μF or more be connected between Vcc and GND near this sensor to stabilize the power supply line. See the GP2Y0AF15X [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y0AF15X.pdf) Section 7-8.
+
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_gp2y0af15x_circuit.png)
 
 The corresponding [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_gp2y0af15x_demo/sharp_gp2y0af15x_demo.ino) for the above circuit shows how to read the output voltage values from the GP2Y0AF15X sensor, convert the voltage to a distance in millimeters, and then display both values using the Arduino Serial Monitor.
