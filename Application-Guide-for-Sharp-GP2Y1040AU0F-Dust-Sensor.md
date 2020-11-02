@@ -29,7 +29,7 @@ the corresponding dust density values such as PM1, PM2.5 and PM10.
 
 ## Compare Sharp GP2Y1030AU0F and GP2Y1040AU0F
 
-| Specification | GP2Y1030AU0F | GP2Y1040AU0F |
+| Specification Paramter | GP2Y1030AU0F | GP2Y1040AU0F |
 |---------------|--------------|--------------|
 | Light emitting element | LED | VCSEL laser diode |
 | Method of operation | Particle counter | Particle counter |
