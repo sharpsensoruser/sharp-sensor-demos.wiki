@@ -48,7 +48,7 @@ Sharp A1DU5P2CP005B uses a **6-pin connector** made by [Zhejiang Xinfuer Electro
 
 ### Arduino Circuit - I2C Example
 
-Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
+Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. The sensor module requires a supply voltage of 3.3V and its SDA and SCL pins operate on 3.3V logic as well. Therefore, it is necessary to use a logic level converter to convert between 3.3V and the 5V that Arduino uses.
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_circuit_i2c.png)
 
@@ -61,6 +61,8 @@ The **I2C slave address** for the module is **0x51** and the register for reques
 Connect the A1DU5P2CP005B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
 
 In the circuit, the hardware serial port is used only for printing output concentration values to the Arduino Serial Monitor. A **software serial port** is used for the actual communication with the A1DU5P2CP005B module (Arduino pins 10 and 11) as shown in the [UART demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_a1du5p2cp005b_demo/sharp_a1du5p2cp005b_demo_uart.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as **Serial1** for communicating with the A1DU5P2CP005B module.
+
+The sensor module requires a supply voltage of 3.3V and its TX and RX pins operate on 3.3V logic as well. Therefore, it is necessary to use a logic level converter to convert between 3.3V and the 5V that Arduino uses.
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp005b_circuit_uart.png)
 
