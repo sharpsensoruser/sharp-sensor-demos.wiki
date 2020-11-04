@@ -1,3 +1,6 @@
+# Application Guide for Sharp A1DU5P2CP006B Humidity Sensor Module
+Sharp A1DU5P2CP006B Humidity Sensor Module Application Guide
+
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_img.png"></img>
 **A1DU5P2CP006B** is a new **relative humidity** and **temperature** sensor module from Sharp which incorporates the [ENS210](https://ams.com/ens210) sensor IC made by AMS. Typical applications of A1DU5P2CP006B include:
@@ -32,7 +35,7 @@ Sharp A1DU5P2CP006B uses a **4-pin connector** made by [JWT (Jowle Technology Co
 
 ### Arduino Circuit
 
-Connect the A1DU5P2CP006B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**.
+Connect the A1DU5P2CP006B sensor module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. The sensor module requires a supply voltage of 3.3V and its SDA and SCL pins operate on 3.3V logic as well. Therefore, it is necessary to use a logic level converter to convert between 3.3V and the 5V that Arduino uses.
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_circuit.png)
 
