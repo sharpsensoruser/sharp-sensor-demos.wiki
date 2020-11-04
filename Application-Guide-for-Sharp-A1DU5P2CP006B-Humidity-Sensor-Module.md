@@ -3,7 +3,7 @@ Sharp A1DU5P2CP006B Humidity Sensor Module Application Guide
 
 ## Overview
 <img align="right" src="https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_img.png"></img>
-**A1DU5P2CP006B** is a new **relative humidity** and **temperature** sensor module from Sharp which incorporates the [ENS210](https://ams.com/ens210) sensor IC made by AMS. Typical applications of A1DU5P2CP006B include:
+**A1DU5P2CP006B** is a new **relative humidity** and **temperature** sensor module from Sharp which incorporates the ENS210 sensor IC made by AMS/ScioSense. Typical applications of A1DU5P2CP006B include:
 
 * Air purifiers and air conditioners
 * Smart home devices and thermostats
@@ -58,5 +58,4 @@ For testing purposes, I used a third-party humidity and temperature monitor to v
 
 ## See also
 * [Sharp A1DU5P2CP006B Specification](http://www.socle-tech.com/SHARP_sensorModule_Humidity&Temperature.php)
-* [AMS ENS210 Home Page](https://ams.com/ens210)
-* [AMS ENS210 Datasheet](https://ams.com/documents/20143/36005/ENS210_DS000470_2-00.pdf/be1ecbe3-0707-f127-73ec-970356e2392e)
+* [ENS210 Datasheet](https://www.sciosense.com/wp-content/uploads/2019/12/ENS210-Datasheet.pdf)
