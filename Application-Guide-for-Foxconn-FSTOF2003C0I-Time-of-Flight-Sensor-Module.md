@@ -88,7 +88,7 @@ Here are some examples of sending various command codes, and the received data.
 
 ### Arduino Circuit
 
-Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. Note that the TOF module requires a power supply voltage between **3.0V and 3.6V**.
+Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. Note that the TOF module requires a power supply voltage between **3.0V and 3.6V**. In addition, the SDA and SCL pins of the TOF module operate on **3.3V logic**, so it is necessary to use a logic level converter to convert between 3.3V and the 5V that the Arduino digital pins use.
 
 ![Arduino circuit](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/foxconn_fstof2003c0i_circuit.png)
 
@@ -102,6 +102,7 @@ If you are switching between different Arduino boards, make sure you go to the A
 
 ## See also
 * [TOF Module Product Page](http://www.socle-tech.com/Socle_ToF_Module%20.php)
+* [FSTOF2003C0I Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/FSTOF2003C0x%20ToF%20module%20Preliminary%20V3_EN.pdf)
 * [FSTOF2003C0I Application Note](http://www.socle-tech.com/doc/IC%20Channel%20Product/FSTOF200xC0x%20ToF%20module%20Preliminary%20application%20guide%20.pdf)
 * [GP2AP03VT00F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2AP03VT00F_Specification.pdf)
 
