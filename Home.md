@@ -1,4 +1,4 @@
-# Sharp Sensor Demos for Arduino
+## Sharp Sensor Demos for Arduino
 
 The purpose of this repository is to help Arduino users get started with using sensor components from Sharp Corporation. You may know Sharp as the maker of consumer electronics products such as flatscreen TVs, calculators, and smartphones. But Sharp also manufactures optoelectronic components and sensors which are widely used by other companies to build their own products such as air purifiers, robotic vacuums, automatic faucets, and much more.
 
