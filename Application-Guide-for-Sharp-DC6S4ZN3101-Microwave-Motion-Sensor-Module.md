@@ -1,4 +1,5 @@
 # Application Guide for Sharp DC6S4ZN3101 Microwave Motion Sensor Module
+Sharp DC6S4ZN3101 Microwave Motion Sensor Module Application Guide
 
 ## Overview
 **DC6S4ZN3101** is a new Microwave Sensor (**MWS**) Module from Sharp Corporation. This sensor module transmits and receives microwaves using antennas and digitally outputs a motion signal of a person by using the **Doppler effect**.
@@ -176,6 +177,8 @@ Sending UART commands to the MWS Module is a lot easier than decoding the TX dat
 You can connect the MWS Module directly to your Arduino board as follows. The circuit figure below shows how to connect to **Arduino Mega 2560**. In this example, the regular hardware serial port is used to display output to the Arduino Serial Monitor. The hardware **Serial1** port (pins RX1 and TX1) is used for the actual communication with the MWS Module.
 
 Alternatively, you can communicate with the MWS Module using a **software serial port** instead of Serial1. The [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_dc6s4zn3101_demo/sharp_dc6s4zn3101_demo.ino) is actually set up to use a software serial port by default (which you can easily change via the provided compilation switch). In this case, connect Arduino **pins 10 and 11** to the MWS Module's TX and RX terminals, respectively. By using a software serial port, the demo source code can work with **Arduino Uno** as well.
+
+Note that the TX and RX pins of the MWS Module operate on 3.3V logic, so it is necessary to use a logic level converter to convert between 3.3V and the 5V that Arduino uses.
 
 According to the module [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_DC6S4ZN3101.pdf), unused pins should be connected to GND via a 10 kΩ resistor (not shown in figure).
 
