@@ -1,4 +1,5 @@
 # Application Guide for Sharp MTOF171000C0 Time-of-Flight Sensor Module
+Sharp MTOF171000C0 Time-of-Flight Sensor Module Application Guide
 
 ## Overview
 **MTOF171000C0** is the new **module** version of Sharp's **GP2AP01VT10F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 2cm to 120cm. GP2AP01VT10F is a very compact I2C sensor commonly used in smartphone applications such as camera auto-focus.
@@ -92,7 +93,7 @@ Here are some examples of sending various command instructions, and the received
 
 ### Arduino Circuit
 
-Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. Note that the TOF module requires a power supply voltage between **3.0V and 3.6V**.
+Connect the TOF module to your Arduino board as shown in the figure below. This example uses **Arduino Uno** but it should work the same with Arduino **Mega 2560**. Note that the TOF module requires a power supply voltage between **3.0V and 3.6V**. In addition, the TXD and RXD pins of the TOF module operate on 3.3V logic, so it is necessary to use a logic level converter to convert between 3.3V and the 5V that Arduino uses.
 
 In the circuit, the hardware serial port is used only for printing output distances to the Arduino Serial Monitor. A **software serial port** is used for the actual communication with the TOF module (Arduino pins 10 and 11) as shown in the [demo source code](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/sharp_mtof171000c0_demo/sharp_mtof171000c0_demo.ino). If you're using Arduino Mega, you can use one of the other hardware serial ports instead such as **Serial1** for communicating with the TOF module.
 
