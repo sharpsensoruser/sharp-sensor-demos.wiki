@@ -1,4 +1,5 @@
 # Application Guide for Sharp GP2Y0AF15X Distance Measuring Sensor
+Sharp GP2Y0AF15X Distance Measuring Sensor Application Guide
 
 ## Overview
 **GP2Y0AF15X** is the newest addition to Sharp's lineup of compact, analog output Distance Measuring Sensors (**DMS**) which is rated for short distances from **1.5cm to 15cm**. Typical applications include obstacle/step detection for robot vacuum cleaners, automatic soap dispensers, coffee machines, and consumer/toy robotics.
