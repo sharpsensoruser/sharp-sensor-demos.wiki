@@ -55,6 +55,20 @@ Note that JCTC connectors may be difficult to source in North America. As an alt
 
 The FSTOF2002C0D cover lens gives it a standard Field-of-View (FOV) of **25 degrees**, which is suitable for a wide range of applications such as user or object detection. 
 
+## UART Specification
+
+The UART Specification for FSTOF2002C0D is exactly the same as for the 4-pin connector model FSTOF2002C0U. The same Arduino UART code and Windows applications apply to both models. Refer to the _Using FSTOF2002C0U with Arduino_ section of the application guide below.
+* [Application Guide for Foxconn FSTOF2002C0U Time of Flight Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Foxconn-FSTOF2002C0U-Time-of-Flight-Sensor-Module) (see section _Using FSTOF2002C0U with Arduino_)
+* [Arduino demo code for FSTOF2002C0D / FSTOF2002C0U](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/FSTOF2002C0U/foxconn_fstof2002c0u_demo.ino)
+* [Windows application #1 - TofDemoShow](https://github.com/sharpsensoruser/sharp-sensor-demos/tree/master/bin)
+* [Windows application #2 - FoxconnTofModuleDemo with C#/.NET source code](https://github.com/sharpsensoruser/sharp-sensor-demos/tree/master/FSTOF2002C0U/foxconn_fstof2002c0u_demo_csharp)
+
+## I2C Specification
+
+The I2C Specification for FSTOF2002C0D is almost exactly the same as for the 4-pin connector model FSTOF2003C0I. The only difference is the SDA and SCL pins for FSTOF2002C0D are pins 5 and 6, respectively. The same Arduino I2C code applies to both models. Refer to the _Using FSTOF2003C0I with Arduino_ section of the application guide below.
+* [Application Guide for Foxconn FSTOF2003C0I Time of Flight Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Foxconn-FSTOF2003C0I-Time-of-Flight-Sensor-Module) (see section _Using FSTOF2003C0I with Arduino_)
+* [Arduino demo code for FSTOF2002C0D / FSTOF2003C0I](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/FSTOF2002C0U/foxconn_fstof2003c0i_demo.ino)
+
 ## See also
 * [TOF Module Product Page](http://www.socle-tech.com/Socle_ToF_Module%20.php)
 * [FSTOF2002C0D Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/FSTOF2002C0D%20ToF%20module%20Preliminary%20V1.0.pdf)
