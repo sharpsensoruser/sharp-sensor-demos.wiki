@@ -1,5 +1,5 @@
-# Foxconn FSTOF2002C0D Time of Flight Sensor Module
-Foxconn FSTOF2002C0U Time of Flight Sensor Module
+# Application Guide for Foxconn FSTOF2002C0D Time of Flight Sensor Module
+Application Guide for Foxconn FSTOF2002C0D Time of Flight Sensor Module
 
 ## Overview
 **FSTOF2002C0D** is the new **module** version of Sharp's **GP2AP02VT00F** Time-of-Flight (**TOF**) sensor which is designed to measure absolute distances from 10cm to 240cm (white card). Sharp GP2AP02VT00F is a very compact I2C sensor which can be used in mid-range applications such as camera auto-focus.
