@@ -12,13 +12,13 @@ The **TOF Module** has an on-board MCU, includes a cover lens for the TOF sensor
 
 The TOF Module is also available in a UART version instead of I2C. The following table summarizes the different versions of the TOF module that are available.
 
-| TOF Module | Distance Range|TOF Sensor|Interface|
-|-------------|-------------|-------------|---------|
-|FSTOF2002C0U|10cm to 240cm (white card)|Sharp GP2AP02VT00F|UART|
-|FSTOF2002C0I|10cm to 240cm (white card)|Sharp GP2AP02VT00F|I2C|
-|FSTOF2002C0D|10cm to 240cm (white card)|Sharp GP2AP02VT00F|UART / I2C|
-|FSTOF2003C0U|1cm to 30cm (white card)|Sharp GP2AP03VT00F|UART|
-|FSTOF2003C0I|1cm to 30cm (white card)|Sharp GP2AP03VT00F|I2C|
+| TOF Module | Distance Range|TOF Sensor|Connector|Interface|
+|------------|---------------|----------|---------|---------|
+|FSTOF2002C0U|10cm to 240cm (white card)|Sharp GP2AP02VT00F|4-pin|UART|
+|FSTOF2002C0I|10cm to 240cm (white card)|Sharp GP2AP02VT00F|4-pin|I2C|
+|FSTOF2002C0D|10cm to 240cm (white card)|Sharp GP2AP02VT00F|6-pin|UART / I2C|
+|FSTOF2003C0U|1cm to 30cm (white card)|Sharp GP2AP03VT00F|4-pin|UART|
+|FSTOF2003C0I|1cm to 30cm (white card)|Sharp GP2AP03VT00F|4-pin|I2C|
 
 *FSTOF2002C0D is a new model with mounting holes and 6-pin connector to support both UART and I2C interface.*
 
@@ -51,6 +51,10 @@ Note that JCTC connectors may be difficult to source in North America. As an alt
 ### Field of View (FOV)
 
 The FSTOF2003C0I cover lens gives it a standard Field-of-View (FOV) of **25 degrees**, which is suitable for a wide range of applications such as user or object detection. 
+
+### I2C Slave Address
+
+The I2C slave address of the TOF module is 0x36 (54 decimal).
 
 ### I2C Data Packet Format
 
@@ -108,4 +112,3 @@ If you are switching between different Arduino boards, make sure you go to the A
 * [FSTOF2003C0I Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/FSTOF2003C0x%20ToF%20module%20Preliminary%20V4_EN.pdf)
 * [FSTOF2003C0I Application Note](http://www.socle-tech.com/doc/IC%20Channel%20Product/FSTOF200xC0x%20ToF%20module%20Preliminary%20application%20guide_EN.pdf)
 * [GP2AP03VT00F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2AP03VT00F_Specification.pdf)
-
