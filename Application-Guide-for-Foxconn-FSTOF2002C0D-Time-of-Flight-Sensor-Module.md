@@ -67,7 +67,7 @@ The UART Specification for FSTOF2002C0D is exactly the same as for the 4-pin con
 
 The I2C Specification for FSTOF2002C0D is almost exactly the same as for the 4-pin connector model FSTOF2003C0I. The only difference is the SDA and SCL pins for FSTOF2002C0D are pins 5 and 6, respectively. The same Arduino I2C code applies to both models. Refer to the _Using FSTOF2003C0I with Arduino_ section of the application guide below.
 * [Application Guide for FSTOF2003C0I Time of Flight Sensor Module](https://github.com/sharpsensoruser/sharp-sensor-demos/wiki/Application-Guide-for-Foxconn-FSTOF2003C0I-Time-of-Flight-Sensor-Module) (see section _Using FSTOF2003C0I with Arduino_)
-* [Arduino demo code for FSTOF2003C0I / FSTOF2002C0D](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/FSTOF2002C0U/foxconn_fstof2003c0i_demo.ino)
+* [Arduino demo code for FSTOF2003C0I / FSTOF2002C0D](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/FSTOF2003C0I/foxconn_fstof2003c0i_demo.ino)
 
 ## See also
 * [TOF Module Product Page](http://www.socle-tech.com/Socle_ToF_Module%20.php)
