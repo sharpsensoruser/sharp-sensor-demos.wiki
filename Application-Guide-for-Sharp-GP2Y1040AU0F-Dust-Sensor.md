@@ -138,7 +138,7 @@ Commands to change settings on the sensor such as MAVE or TCLEAN require you to 
 
 ### UART commands specification change ###
 
-In the latest GP2Y1040AU0F [specification](http://www.socle-tech.com.tw/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_spec.pdf) and [application note](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_ApplicationNote_Ref1d1.pdf), the first start byte of a UART command is changed from **0x42** to **0xA1**. As explained by Sharp, this is just a documentation change and there has been no change to the sensor firmware. So you should be able to continue using 0x42 without any issue. The formula for calculating the UART command checksum is unchanged : **CheckSum = 0x42 + 0x4D + CMD + DATAH + DATAL**.
+In the latest GP2Y1040AU0F [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_spec.pdf) and [application note](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_ApplicationNote_Ref1d1.pdf), the first start byte of a UART command is changed from **0x42** to **0xA1**. As explained by Sharp, this is just a documentation change and there has been no change to the sensor firmware. So you should be able to continue using 0x42 without any issue. The formula for calculating the UART command checksum is unchanged : **CheckSum = 0x42 + 0x4D + CMD + DATAH + DATAL**.
 
 However, the checksum can also be expressed in a different way using the new start byte : **CheckSum = 0xA1 + 0x4D + CMD + DATAH + DATAL - 0x5F**. Mathematically, this way of expressing the checksum is identical to the original formula (because 0xA1 - 0x5F = 0x42).
 
@@ -169,7 +169,7 @@ The application has various options for logging the UART data to a log file and 
 The I2C Slave Address of GP2Y1040AU0F is 0x69 (or 105 decimal).
 
 ### I2C Registers / Commands
-GP2Y1040AU0F supports the following I2C commands. For more details, refer to the official [specification](http://www.socle-tech.com.tw/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_spec.pdf).
+GP2Y1040AU0F supports the following I2C commands. For more details, refer to the official [specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_spec.pdf).
 
 | Address | R/W | Data Length | Cmd Name | Description |
 |---------|-----|-------------|----------|-------------|
@@ -197,7 +197,8 @@ Note that the sensor's READ command returns a data record of 72 bytes in length.
 You should be able to find small quantities in stock at authorized Sharp distributor Mouser Electronics (mouser.com). You can also try to send inquiry directly to official Sharp supplier, [Socle Technology](mailto:Socle_Sales_NA@socle-tech.com).
 
 ## See also
-* [Sharp GP2Y1040AU0F Specification](http://www.socle-tech.com.tw/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_spec.pdf)
+* [Sharp GP2Y1040AU0F Datasheet](https://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/datasheet_GP2Y1040AU0F.pdf)
+* [Sharp GP2Y1040AU0F Specification](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_spec.pdf)
 * [Sharp GP2Y1040AU0F Application Note - Rev 1.1](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Dust%20Sensor/GP2Y1040AU0F_ApplicationNote_Ref1d1.pdf)
-* [Sharp GP2Y1040AU0F Application Note - Rev 1.0](http://www.socle-tech.com.tw/doc/IC%20Channel%20Product/SHARP_GP2Y1040AU0F_ApplicationNote_20201204.pdf)
-* [Sharp Dust Sensors Lineup](http://www.socle-tech.com.tw/SHARP_sensor_Dust%20Sensor.php)
+* [Sharp GP2Y1040AU0F Application Note - Rev 1.0](http://www.socle-tech.com/doc/IC%20Channel%20Product/SHARP_GP2Y1040AU0F_ApplicationNote_20201204.pdf)
+* [Sharp Dust Sensors Lineup](http://www.socle-tech.com/SHARP_sensor_Dust%20Sensor.php)
