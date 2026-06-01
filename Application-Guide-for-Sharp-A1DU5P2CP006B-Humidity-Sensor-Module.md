@@ -25,9 +25,9 @@ Sharp A1DU5P2CP006B is designed to be used indoors. Avoid exposing the module to
 
 ## A1DU5P2CP006B Connector
 
-Sharp A1DU5P2CP006B uses a **4-pin connector** made by [JWT (Jowle Technology Co. Ltd)](http://www.jwt.com.tw/index.asp?web_type=english):
+Sharp A1DU5P2CP006B uses a **4-pin connector** made by [JWT (Jowle Technology Co. Ltd)](http://www.jwt.com/index.asp?web_type=english):
 
-* Module-side connector: [JWT A2001WR2-4P-JT](http://www.jwt.com.tw/pro_pdf/A2001.pdf)
+* Module-side connector: [JWT A2001WR2-4P-JT](http://www.jwt.com/pro_pdf/A2001.pdf)
 
 ![A1DU5P2CP006B connector pins](https://github.com/sharpsensoruser/sharp-sensor-demos/blob/master/images/sharp_a1du5p2cp006b_connectorpins.png)
 
@@ -57,5 +57,5 @@ For testing purposes, I used a third-party humidity and temperature monitor to v
 * Sensor IC brand: Sensirion
 
 ## See also
-* [Sharp A1DU5P2CP006B Specification](http://www.socle-tech.com.tw/SHARP_sensorModule_Humidity&Temperature.php)
+* [Sharp A1DU5P2CP006B Specification](http://www.socle-tech.com/SHARP_sensorModule_Humidity&Temperature.php)
 * [ENS210 Datasheet](https://www.sciosense.com/wp-content/uploads/documents/SC-000897-DS-7-ENS210-Datasheet.pdf)
